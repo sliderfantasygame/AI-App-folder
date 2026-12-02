@@ -1,0 +1,20 @@
+[
+  {
+    "page": "regolamento",
+    "plainTextMatchesExtract": true,
+    "scriptFree": true,
+    "sha256Content": "27bd9f0903c285f06dc922352c6cb7aeda027d0399c8aac9616efb71a0c8dd45"
+  },
+  {
+    "page": "privacy-policy",
+    "plainTextMatchesExtract": true,
+    "scriptFree": true,
+    "sha256Content": "79d15b386d51781a656e146c680de57cc1b678da60e15d77e39dec8ab8195951"
+  },
+  {
+    "page": "termini-e-condizioni",
+    "plainTextMatchesExtract": true,
+    "scriptFree": true,
+    "sha256Content": "7d88ae6310ca904ceb6cd7b4ab94a749ec3616c2261df39ee37933aff08b6c0e"
+  }
+]

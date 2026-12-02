@@ -1,0 +1,27 @@
+[
+  {
+    "asset": "assets/native/moto-red.png",
+    "sha256": "a51b518f648ee5df11fad3d40f73e515bc5ce70df4b2dd037a5480fae42af8e9",
+    "matchesSwiftOriginal": true
+  },
+  {
+    "asset": "assets/native/moto-blue.png",
+    "sha256": "628fa9a435d1675e2c29258e6a0204e41b74fba97aed24f26e9f418052ce80d0",
+    "matchesSwiftOriginal": true
+  },
+  {
+    "asset": "assets/native/moto-green.png",
+    "sha256": "2fcb6ab8ff702bdc0d87be501075c473d5b47da1567040c10514bbbf33c2029a",
+    "matchesSwiftOriginal": true
+  },
+  {
+    "asset": "assets/native/moto-orange.png",
+    "sha256": "1f38ceaf288698c03cbc2fe4a9d67c1ef2532d944bcd130f35827e8e4ea9f72c",
+    "matchesSwiftOriginal": true
+  },
+  {
+    "asset": "assets/native/moto-yellow.png",
+    "sha256": "352cd74cb0ca677525bb61e1a43cc8386f70ff5ff4055b6d55751a527e771aa6",
+    "matchesSwiftOriginal": true
+  }
+]

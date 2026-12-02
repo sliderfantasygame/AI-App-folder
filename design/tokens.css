@@ -1,0 +1,7 @@
+:root{
+ --blue:rgb(0% 56.88244048% 96.86274529%);--purple:rgb(67.60926863% 54.05423641% 100%);
+ --ink:#0b1220;--muted:#53617e;--line:#e0eaf5;--tint:#eff6fd;--green:#087a35;--body:#fcfdff;
+ --disabled:#e8edf4;--font-ui:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+ --page-inset:16px;--card-radius:14px;--action-radius:13px;--touch-target:48px;
+ --header-height:106px;--tabbar-height:88px;--hero-height:206px;
+}

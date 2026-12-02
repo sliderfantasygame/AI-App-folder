@@ -1,0 +1,23 @@
+[
+  {
+    "buttons": [
+      "Chiudi"
+    ],
+    "footerTop": 582.2000122070312,
+    "large": true,
+    "lastBottom": 582.2000312805176,
+    "maxScroll": 98,
+    "scrollTop": 98,
+    "state": "winner",
+    "width": 320
+  },
+  {
+    "footerTop": 582.2000122070312,
+    "large": true,
+    "lastBottom": 582.2000389099121,
+    "maxScroll": 176,
+    "scrollTop": 176,
+    "state": "teamPoints",
+    "width": 320
+  }
+]

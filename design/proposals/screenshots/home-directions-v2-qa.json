@@ -1,0 +1,47 @@
+{
+  "reference430": [
+    {
+      "broken": 0,
+      "clearance": 0.7440032958984375,
+      "overflow": 0,
+      "variant": "action"
+    },
+    {
+      "broken": 0,
+      "clearance": 2.9759979248046875,
+      "overflow": 0,
+      "variant": "softGarage"
+    },
+    {
+      "broken": 0,
+      "clearance": 2.9759979248046875,
+      "overflow": 0,
+      "variant": "studio"
+    }
+  ],
+  "small320LargeLong": [
+    {
+      "broken": 0,
+      "clearance": 14.760017395019531,
+      "overflow": 0,
+      "variant": "action"
+    },
+    {
+      "broken": 0,
+      "clearance": 17.220008850097656,
+      "overflow": 0,
+      "variant": "softGarage"
+    },
+    {
+      "broken": 0,
+      "clearance": 17.220008850097656,
+      "overflow": 0,
+      "variant": "studio"
+    }
+  ],
+  "redAction": {
+    "label": "Pilota e moto rossa · proposta scena dinamica",
+    "loaded": true,
+    "src": "http://127.0.0.1:8965/assets/design-proposals/home-race-bike-r2.png"
+  }
+}

@@ -1,0 +1,678 @@
+[
+  {
+    "actions": [
+      {
+        "action": "league",
+        "disabled": false,
+        "h": 48,
+        "label": "Generale",
+        "w": 90
+      },
+      {
+        "action": "lineup-edit",
+        "disabled": false,
+        "h": 48,
+        "label": "Modifica lineup",
+        "w": 380
+      },
+      {
+        "action": "results",
+        "disabled": false,
+        "h": 48,
+        "label": "Mostra risultati",
+        "w": 380
+      },
+      {
+        "action": "rider:demo-izan",
+        "disabled": false,
+        "h": 68,
+        "label": "1\nIzan Guevara\n36,0",
+        "w": 398
+      },
+      {
+        "action": "rider:demo-marco",
+        "disabled": false,
+        "h": 68,
+        "label": "2\nMarco Bezzecchi\n32,0",
+        "w": 398
+      },
+      {
+        "action": "tab:Home",
+        "disabled": false,
+        "h": 55,
+        "label": "Home",
+        "w": 82
+      },
+      {
+        "action": "tab:Classifiche",
+        "disabled": false,
+        "h": 55,
+        "label": "Classifiche",
+        "w": 82
+      },
+      {
+        "action": "tab:Leghe",
+        "disabled": false,
+        "h": 55,
+        "label": "Leghe",
+        "w": 82
+      },
+      {
+        "action": "tab:News",
+        "disabled": false,
+        "h": 55,
+        "label": "News",
+        "w": 82
+      },
+      {
+        "action": "tab:Impostazioni",
+        "disabled": false,
+        "h": 55,
+        "label": "Impostazioni",
+        "w": 82
+      }
+    ],
+    "clientWidth": 430,
+    "headerButtons": 0,
+    "missing": [],
+    "scrollWidth": 430,
+    "state": "upcoming",
+    "width": 430
+  },
+  {
+    "actions": [
+      {
+        "action": "league",
+        "disabled": false,
+        "h": 48,
+        "label": "Generale",
+        "w": 90
+      },
+      {
+        "action": "lineup-readonly",
+        "disabled": false,
+        "h": 48,
+        "label": "Visualizza lineup",
+        "w": 380
+      },
+      {
+        "action": "results",
+        "disabled": false,
+        "h": 48,
+        "label": "Mostra risultati",
+        "w": 380
+      },
+      {
+        "action": "rider:demo-izan",
+        "disabled": false,
+        "h": 68,
+        "label": "1\nIzan Guevara\n36,0",
+        "w": 398
+      },
+      {
+        "action": "rider:demo-marco",
+        "disabled": false,
+        "h": 68,
+        "label": "2\nMarco Bezzecchi\n32,0",
+        "w": 398
+      },
+      {
+        "action": "tab:Home",
+        "disabled": false,
+        "h": 55,
+        "label": "Home",
+        "w": 82
+      },
+      {
+        "action": "tab:Classifiche",
+        "disabled": false,
+        "h": 55,
+        "label": "Classifiche",
+        "w": 82
+      },
+      {
+        "action": "tab:Leghe",
+        "disabled": false,
+        "h": 55,
+        "label": "Leghe",
+        "w": 82
+      },
+      {
+        "action": "tab:News",
+        "disabled": false,
+        "h": 55,
+        "label": "News",
+        "w": 82
+      },
+      {
+        "action": "tab:Impostazioni",
+        "disabled": false,
+        "h": 55,
+        "label": "Impostazioni",
+        "w": 82
+      }
+    ],
+    "banner": null,
+    "clientWidth": 430,
+    "headerButtons": 0,
+    "missing": [],
+    "scrollWidth": 430,
+    "state": "live",
+    "width": 430
+  },
+  {
+    "actions": [
+      {
+        "action": "league",
+        "disabled": false,
+        "h": 48,
+        "label": "Generale",
+        "w": 90
+      },
+      {
+        "action": "lineup-edit",
+        "disabled": true,
+        "h": 68,
+        "label": "Modifica lineup\nIn attesa dei risultati precedenti",
+        "w": 380
+      },
+      {
+        "action": "results",
+        "disabled": true,
+        "h": 68,
+        "label": "Mostra risultati\nRisultati in elaborazione",
+        "w": 380
+      },
+      {
+        "action": "tab:Home",
+        "disabled": false,
+        "h": 55,
+        "label": "Home",
+        "w": 82
+      },
+      {
+        "action": "tab:Classifiche",
+        "disabled": false,
+        "h": 55,
+        "label": "Classifiche",
+        "w": 82
+      },
+      {
+        "action": "tab:Leghe",
+        "disabled": false,
+        "h": 55,
+        "label": "Leghe",
+        "w": 82
+      },
+      {
+        "action": "tab:News",
+        "disabled": false,
+        "h": 55,
+        "label": "News",
+        "w": 82
+      },
+      {
+        "action": "tab:Impostazioni",
+        "disabled": false,
+        "h": 55,
+        "label": "Impostazioni",
+        "w": 82
+      }
+    ],
+    "banner": null,
+    "clientWidth": 430,
+    "headerButtons": 0,
+    "missing": [],
+    "scrollWidth": 430,
+    "state": "waiting",
+    "width": 430
+  },
+  {
+    "actions": [
+      {
+        "action": "league",
+        "disabled": false,
+        "h": 48,
+        "label": "Generale",
+        "w": 90
+      },
+      {
+        "action": "lineup-edit",
+        "disabled": false,
+        "h": 48,
+        "label": "Modifica lineup",
+        "w": 380
+      },
+      {
+        "action": "tab:Home",
+        "disabled": false,
+        "h": 55,
+        "label": "Home",
+        "w": 82
+      },
+      {
+        "action": "tab:Classifiche",
+        "disabled": false,
+        "h": 55,
+        "label": "Classifiche",
+        "w": 82
+      },
+      {
+        "action": "tab:Leghe",
+        "disabled": false,
+        "h": 55,
+        "label": "Leghe",
+        "w": 82
+      },
+      {
+        "action": "tab:News",
+        "disabled": false,
+        "h": 55,
+        "label": "News",
+        "w": 82
+      },
+      {
+        "action": "tab:Impostazioni",
+        "disabled": false,
+        "h": 55,
+        "label": "Impostazioni",
+        "w": 82
+      }
+    ],
+    "banner": null,
+    "clientWidth": 430,
+    "headerButtons": 0,
+    "missing": [],
+    "scrollWidth": 430,
+    "state": "previousAbsent",
+    "width": 430
+  },
+  {
+    "actions": [
+      {
+        "action": "league",
+        "disabled": false,
+        "h": 48,
+        "label": "Generale",
+        "w": 90
+      },
+      {
+        "action": "lineup-edit",
+        "disabled": false,
+        "h": 48,
+        "label": "Modifica lineup",
+        "w": 380
+      },
+      {
+        "action": "results",
+        "disabled": false,
+        "h": 48,
+        "label": "Mostra risultati",
+        "w": 380
+      },
+      {
+        "action": "tab:Home",
+        "disabled": false,
+        "h": 55,
+        "label": "Home",
+        "w": 82
+      },
+      {
+        "action": "tab:Classifiche",
+        "disabled": false,
+        "h": 55,
+        "label": "Classifiche",
+        "w": 82
+      },
+      {
+        "action": "tab:Leghe",
+        "disabled": false,
+        "h": 55,
+        "label": "Leghe",
+        "w": 82
+      },
+      {
+        "action": "tab:News",
+        "disabled": false,
+        "h": 55,
+        "label": "News",
+        "w": 82
+      },
+      {
+        "action": "tab:Impostazioni",
+        "disabled": false,
+        "h": 55,
+        "label": "Impostazioni",
+        "w": 82
+      }
+    ],
+    "banner": null,
+    "clientWidth": 430,
+    "headerButtons": 0,
+    "missing": [],
+    "scrollWidth": 430,
+    "state": "empty",
+    "width": 430
+  },
+  {
+    "actions": [
+      {
+        "action": "league",
+        "disabled": false,
+        "h": 48,
+        "label": "Generale",
+        "w": 90
+      },
+      {
+        "action": "tab:Home",
+        "disabled": false,
+        "h": 55,
+        "label": "Home",
+        "w": 82
+      },
+      {
+        "action": "tab:Classifiche",
+        "disabled": false,
+        "h": 55,
+        "label": "Classifiche",
+        "w": 82
+      },
+      {
+        "action": "tab:Leghe",
+        "disabled": false,
+        "h": 55,
+        "label": "Leghe",
+        "w": 82
+      },
+      {
+        "action": "tab:News",
+        "disabled": false,
+        "h": 55,
+        "label": "News",
+        "w": 82
+      },
+      {
+        "action": "tab:Impostazioni",
+        "disabled": false,
+        "h": 55,
+        "label": "Impostazioni",
+        "w": 82
+      }
+    ],
+    "banner": null,
+    "clientWidth": 430,
+    "headerButtons": 0,
+    "missing": [],
+    "scrollWidth": 430,
+    "state": "loading",
+    "width": 430
+  },
+  {
+    "actions": [
+      {
+        "action": "league",
+        "disabled": false,
+        "h": 48,
+        "label": "Generale",
+        "w": 90
+      },
+      {
+        "action": "retry",
+        "disabled": false,
+        "h": 48,
+        "label": "Riprova",
+        "w": 360
+      },
+      {
+        "action": "tab:Home",
+        "disabled": false,
+        "h": 55,
+        "label": "Home",
+        "w": 82
+      },
+      {
+        "action": "tab:Classifiche",
+        "disabled": false,
+        "h": 55,
+        "label": "Classifiche",
+        "w": 82
+      },
+      {
+        "action": "tab:Leghe",
+        "disabled": false,
+        "h": 55,
+        "label": "Leghe",
+        "w": 82
+      },
+      {
+        "action": "tab:News",
+        "disabled": false,
+        "h": 55,
+        "label": "News",
+        "w": 82
+      },
+      {
+        "action": "tab:Impostazioni",
+        "disabled": false,
+        "h": 55,
+        "label": "Impostazioni",
+        "w": 82
+      }
+    ],
+    "banner": null,
+    "clientWidth": 430,
+    "headerButtons": 0,
+    "missing": [],
+    "scrollWidth": 430,
+    "state": "error",
+    "width": 430
+  },
+  {
+    "actions": [
+      {
+        "action": "league",
+        "disabled": false,
+        "h": 48,
+        "label": "Generale",
+        "w": 90
+      },
+      {
+        "action": "tab:Home",
+        "disabled": false,
+        "h": 55,
+        "label": "Home",
+        "w": 82
+      },
+      {
+        "action": "tab:Classifiche",
+        "disabled": false,
+        "h": 55,
+        "label": "Classifiche",
+        "w": 82
+      },
+      {
+        "action": "tab:Leghe",
+        "disabled": false,
+        "h": 55,
+        "label": "Leghe",
+        "w": 82
+      },
+      {
+        "action": "tab:News",
+        "disabled": false,
+        "h": 55,
+        "label": "News",
+        "w": 82
+      },
+      {
+        "action": "tab:Impostazioni",
+        "disabled": false,
+        "h": 55,
+        "label": "Impostazioni",
+        "w": 82
+      }
+    ],
+    "banner": null,
+    "clientWidth": 430,
+    "headerButtons": 0,
+    "missing": [],
+    "scrollWidth": 430,
+    "state": "noCircuit",
+    "width": 430
+  },
+  {
+    "actions": [
+      {
+        "action": "league",
+        "disabled": false,
+        "h": 48,
+        "label": "Generale",
+        "w": 90
+      },
+      {
+        "action": "results",
+        "disabled": false,
+        "h": 48,
+        "label": "Mostra risultati",
+        "w": 380
+      },
+      {
+        "action": "rider:demo-izan",
+        "disabled": false,
+        "h": 68,
+        "label": "1\nIzan Guevara\n36,0",
+        "w": 398
+      },
+      {
+        "action": "rider:demo-marco",
+        "disabled": false,
+        "h": 68,
+        "label": "2\nMarco Bezzecchi\n32,0",
+        "w": 398
+      },
+      {
+        "action": "tab:Home",
+        "disabled": false,
+        "h": 55,
+        "label": "Home",
+        "w": 82
+      },
+      {
+        "action": "tab:Classifiche",
+        "disabled": false,
+        "h": 55,
+        "label": "Classifiche",
+        "w": 82
+      },
+      {
+        "action": "tab:Leghe",
+        "disabled": false,
+        "h": 55,
+        "label": "Leghe",
+        "w": 82
+      },
+      {
+        "action": "tab:News",
+        "disabled": false,
+        "h": 55,
+        "label": "News",
+        "w": 82
+      },
+      {
+        "action": "tab:Impostazioni",
+        "disabled": false,
+        "h": 55,
+        "label": "Impostazioni",
+        "w": 82
+      }
+    ],
+    "banner": null,
+    "clientWidth": 430,
+    "headerButtons": 0,
+    "missing": [],
+    "scrollWidth": 430,
+    "state": "afterLastGP",
+    "width": 430
+  },
+  {
+    "actions": [
+      {
+        "action": "league",
+        "disabled": false,
+        "h": 48,
+        "label": "Generale",
+        "w": 90
+      },
+      {
+        "action": "lineup-readonly",
+        "disabled": false,
+        "h": 48,
+        "label": "Visualizza lineup",
+        "w": 380
+      },
+      {
+        "action": "results",
+        "disabled": false,
+        "h": 48,
+        "label": "Mostra risultati",
+        "w": 380
+      },
+      {
+        "action": "rider:demo-izan",
+        "disabled": false,
+        "h": 68,
+        "label": "1\nIzan Guevara\n36,0",
+        "w": 398
+      },
+      {
+        "action": "rider:demo-marco",
+        "disabled": false,
+        "h": 68,
+        "label": "2\nMarco Bezzecchi\n32,0",
+        "w": 398
+      },
+      {
+        "action": "tab:Home",
+        "disabled": false,
+        "h": 55,
+        "label": "Home",
+        "w": 82
+      },
+      {
+        "action": "tab:Classifiche",
+        "disabled": false,
+        "h": 55,
+        "label": "Classifiche",
+        "w": 82
+      },
+      {
+        "action": "tab:Leghe",
+        "disabled": false,
+        "h": 55,
+        "label": "Leghe",
+        "w": 82
+      },
+      {
+        "action": "tab:News",
+        "disabled": false,
+        "h": 55,
+        "label": "News",
+        "w": 82
+      },
+      {
+        "action": "tab:Impostazioni",
+        "disabled": false,
+        "h": 55,
+        "label": "Impostazioni",
+        "w": 82
+      }
+    ],
+    "banner": null,
+    "clientWidth": 430,
+    "headerButtons": 0,
+    "missing": [],
+    "scrollWidth": 430,
+    "state": "liveCreated",
+    "width": 430
+  }
+]

@@ -1,0 +1,701 @@
+[
+  {
+    "broken": [],
+    "buttons": [
+      "MotoGP | Domenicali: \"Siamo molto felici con Marquez e continueremo con lui\"Motorsport.com · 23 novembre 2026",
+      "MotoGP | \"Il grande cambiamento di Marquez è avvenuto ad Austin, lì ha deciso di dare priorità alla sua felicità\"Motorsport.com · 23 novembre 2026",
+      "MotoGP | Marquez fa la storia, Rossi continua a riviverlaMotorsport.com · 23 novembre 2026",
+      "Home",
+      "Classifiche",
+      "Leghe",
+      "News",
+      "Impostazioni"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "news"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Home",
+      "Classifiche",
+      "Leghe",
+      "News",
+      "Impostazioni"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "newsLoading"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Home",
+      "Classifiche",
+      "Leghe",
+      "News",
+      "Impostazioni"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "newsEmpty"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Riprova",
+      "Home",
+      "Classifiche",
+      "Leghe",
+      "News",
+      "Impostazioni"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "newsError"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro"
+    ],
+    "overflow": 20,
+    "small": [],
+    "state": "article"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "articleLoading"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Riprova"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "articleError"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Cambia immagine",
+      "Modifica stileNome, immagine e moto delle tue squadre",
+      "Gestisci leghe",
+      "Regolamento",
+      "Feedback",
+      "Informazioni",
+      "Esci",
+      "Home",
+      "Classifiche",
+      "Leghe",
+      "News",
+      "Impostazioni"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "settings"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Cambia immagine",
+      "Modifica stileNome, immagine e moto delle tue squadre",
+      "Gestisci leghe",
+      "Regolamento",
+      "Feedback",
+      "Informazioni",
+      "Esci",
+      "Home",
+      "Classifiche",
+      "Leghe",
+      "News",
+      "Impostazioni"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "settingsLoading"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Cambia immagine",
+      "Modifica stileNome, immagine e moto delle tue squadre",
+      "Gestisci leghe",
+      "Regolamento",
+      "Feedback",
+      "Informazioni",
+      "Esci",
+      "Home",
+      "Classifiche",
+      "Leghe",
+      "News",
+      "Impostazioni"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "settingsError"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Annulla"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "profilePhoto"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Annulla"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "profilePhotoDenied"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Cambia immagine",
+      "Modifica stileNome, immagine e moto delle tue squadre",
+      "Gestisci leghe",
+      "Regolamento",
+      "Feedback",
+      "Informazioni",
+      "Esci",
+      "Home",
+      "Classifiche",
+      "Leghe",
+      "News",
+      "Impostazioni"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "profilePhotoSaving"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Cambia immagine",
+      "Modifica stileNome, immagine e moto delle tue squadre",
+      "Gestisci leghe",
+      "Regolamento",
+      "Feedback",
+      "Informazioni",
+      "Esci",
+      "Home",
+      "Classifiche",
+      "Leghe",
+      "News",
+      "Impostazioni"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "profilePhotoError"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "PordenoneAmici del paddock",
+      "Azioni per Pordenone",
+      "PordenoneGenerale",
+      "Azioni per Pordenone"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "myTeams"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "myTeamsEmpty"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "myTeamsLoading"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "PordenoneAmici del paddock",
+      "Elimina",
+      "PordenoneGenerale",
+      "Azioni per Pordenone"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "myTeamSwipe"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Cambia immagine",
+      "Colore motoRossa",
+      "Modifica"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "editTeam"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Cambia immagine",
+      "Colore motoRossa",
+      "Modifica"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "editNoChanges"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Cambia immagine",
+      "Colore motoRossa",
+      "Modifica"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "editInvalidName"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Cambia immagine",
+      "Colore motoRossa",
+      "Modifica"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "editImageTooLarge"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Cambia immagine",
+      "Colore motoRossa",
+      "Modifica in corso…"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "editSaving"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Cambia immagine",
+      "Colore motoRossa",
+      "Modifica"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "editError"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Cambia immagine",
+      "Colore motoRossa",
+      "Modifica"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "editUnknown"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Annulla"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "teamPhoto"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Cambia immagine",
+      "Colore motoRossa",
+      "Modifica",
+      "Annulla scelta colore",
+      "Rossa",
+      "Blu",
+      "Verde",
+      "Arancione",
+      "Gialla"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "motoSheet"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Cambia immagine",
+      "Modifica stileNome, immagine e moto delle tue squadre",
+      "Gestisci leghe",
+      "Regolamento",
+      "Feedback",
+      "Informazioni",
+      "Esci",
+      "Home",
+      "Classifiche",
+      "Leghe",
+      "News",
+      "Impostazioni"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "editSuccess"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Amici del paddockAmministratore",
+      "Azioni per Amici del paddock",
+      "GeneraleMembro",
+      "Moto ClubMembro"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "manageLeagues"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Amici del paddockAmministratore",
+      "Azioni per Amici del paddock",
+      "GeneraleMembro",
+      "Moto ClubMembro",
+      "OK"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "leagueMemberDenied"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Amici del paddockAmministratore",
+      "Elimina",
+      "GeneraleMembro",
+      "Moto ClubMembro"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "leagueSwipe"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "manageLeaguesEmpty"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Azioni per Pordenone",
+      "Azioni per Apex Racing"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "adminTeams"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "adminTeamsLoading"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "adminTeamsEmpty"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Riprova"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "adminTeamsError"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Azioni per Pordenone",
+      "Elimina"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "adminTeamSwipe"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "PordenoneAmici del paddock",
+      "Azioni per Pordenone",
+      "PordenoneGenerale",
+      "Azioni per Pordenone"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "teamDeleting"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "PordenoneAmici del paddock",
+      "Azioni per Pordenone",
+      "PordenoneGenerale",
+      "Azioni per Pordenone"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "teamDeleteError"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "PordenoneAmici del paddock",
+      "Azioni per Pordenone",
+      "PordenoneGenerale",
+      "Azioni per Pordenone"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "teamDeleteUnknown"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Amici del paddockAmministratore",
+      "Azioni per Amici del paddock",
+      "GeneraleMembro",
+      "Moto ClubMembro"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "leagueDeleting"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Amici del paddockAmministratore",
+      "Azioni per Amici del paddock",
+      "GeneraleMembro",
+      "Moto ClubMembro"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "leagueDeleteError"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Amici del paddockAmministratore",
+      "Azioni per Amici del paddock",
+      "GeneraleMembro",
+      "Moto ClubMembro"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "leagueDeleteUnknown"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Privacy policy",
+      "Termini e condizioni",
+      "Crediti risorse",
+      "Elimina account"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "info"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "credits"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "rules"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "privacy"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "terms"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "legalLoading"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Riprova"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "legalError"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Annulla",
+      "Invia"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "feedback"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Riprova"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "feedbackUnavailable"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "logoutLoading"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Riprova"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "logoutError"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Privacy policy",
+      "Termini e condizioni",
+      "Crediti risorse",
+      "Elimina account",
+      "Cancella",
+      "Sono sicuro"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "deleteAccount"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "deleteAccountLoading"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Riprova"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "deleteAccountError"
+  }
+]

@@ -1,0 +1,259 @@
+[
+  {
+    "broken": [],
+    "disabled": [],
+    "overflow": 0,
+    "smallTargets": [],
+    "state": "createEmpty",
+    "width": 430
+  },
+  {
+    "broken": [],
+    "disabled": [],
+    "overflow": 0,
+    "smallTargets": [],
+    "state": "createSelected",
+    "width": 430
+  },
+  {
+    "broken": [],
+    "disabled": [],
+    "overflow": 0,
+    "smallTargets": [],
+    "state": "edit",
+    "width": 430
+  },
+  {
+    "broken": [],
+    "disabled": [],
+    "overflow": 0,
+    "smallTargets": [],
+    "state": "readonly",
+    "width": 430
+  },
+  {
+    "broken": [],
+    "disabled": [
+      "Aggiungi pilota MotoGP, posto 1",
+      "Aggiungi pilota MotoGP, posto 2",
+      "Aggiungi pilota Moto2, posto 1",
+      "Aggiungi pilota Moto2, posto 2",
+      "Aggiungi pilota Moto3, posto 1",
+      "Aggiungi pilota Moto3, posto 2"
+    ],
+    "overflow": 0,
+    "smallTargets": [],
+    "state": "winter",
+    "width": 430
+  },
+  {
+    "broken": [],
+    "disabled": [],
+    "overflow": 0,
+    "smallTargets": [],
+    "state": "pickerCreate",
+    "width": 430
+  },
+  {
+    "broken": [],
+    "disabled": [
+      "Pedro Acosta, 22,6 crediti, attuale",
+      "Ai Ogura, 22,3 crediti, già in formazione",
+      "Pilota demo MotoGP 4, 30 crediti, crediti insufficienti"
+    ],
+    "overflow": 0,
+    "smallTargets": [],
+    "state": "pickerReplacement",
+    "width": 430
+  },
+  {
+    "broken": [],
+    "disabled": [],
+    "overflow": 0,
+    "smallTargets": [],
+    "state": "pickerLoading",
+    "width": 430
+  },
+  {
+    "broken": [],
+    "disabled": [],
+    "overflow": 0,
+    "smallTargets": [],
+    "state": "pickerEmpty",
+    "width": 430
+  },
+  {
+    "broken": [],
+    "disabled": [],
+    "overflow": 0,
+    "smallTargets": [],
+    "state": "pickerError",
+    "width": 430
+  },
+  {
+    "broken": [],
+    "disabled": [
+      "Avanti"
+    ],
+    "overflow": 0,
+    "smallTargets": [],
+    "state": "incomplete",
+    "width": 430
+  },
+  {
+    "broken": [],
+    "disabled": [
+      "Salva lineup"
+    ],
+    "overflow": 0,
+    "smallTargets": [],
+    "state": "duplicate",
+    "width": 430
+  },
+  {
+    "broken": [],
+    "disabled": [
+      "Salva lineup"
+    ],
+    "overflow": 0,
+    "smallTargets": [],
+    "state": "overBudget",
+    "width": 430
+  },
+  {
+    "broken": [],
+    "disabled": [],
+    "overflow": 0,
+    "smallTargets": [],
+    "state": "twoChanges",
+    "width": 430
+  },
+  {
+    "broken": [],
+    "disabled": [
+      "Salva lineup"
+    ],
+    "overflow": 0,
+    "smallTargets": [],
+    "state": "tooManyChanges",
+    "width": 430
+  },
+  {
+    "broken": [],
+    "disabled": [],
+    "overflow": 0,
+    "smallTargets": [],
+    "state": "noBaseline",
+    "width": 430
+  },
+  {
+    "broken": [],
+    "disabled": [
+      "Sostituisci Pedro Acosta",
+      "Sostituisci Ai Ogura",
+      "Sostituisci Barry Baltus",
+      "Sostituisci Tony Arbolino",
+      "Sostituisci Marco Morelli",
+      "Sostituisci Alvaro Carpe",
+      "Salvataggio in corso…"
+    ],
+    "overflow": 0,
+    "smallTargets": [],
+    "state": "saving",
+    "width": 430
+  },
+  {
+    "broken": [],
+    "disabled": [
+      "Sostituisci Pedro Acosta",
+      "Sostituisci Ai Ogura",
+      "Sostituisci Barry Baltus",
+      "Sostituisci Tony Arbolino",
+      "Sostituisci Marco Morelli",
+      "Sostituisci Alvaro Carpe"
+    ],
+    "overflow": 0,
+    "smallTargets": [],
+    "state": "saved",
+    "width": 430
+  },
+  {
+    "broken": [],
+    "disabled": [],
+    "overflow": 0,
+    "smallTargets": [],
+    "state": "rejected",
+    "width": 430
+  },
+  {
+    "broken": [],
+    "disabled": [
+      "Sostituisci Pedro Acosta",
+      "Sostituisci Ai Ogura",
+      "Sostituisci Barry Baltus",
+      "Sostituisci Tony Arbolino",
+      "Sostituisci Marco Morelli",
+      "Sostituisci Alvaro Carpe"
+    ],
+    "overflow": 0,
+    "smallTargets": [],
+    "state": "unknown",
+    "width": 430
+  },
+  {
+    "broken": [],
+    "disabled": [],
+    "overflow": 0,
+    "smallTargets": [],
+    "state": "result",
+    "width": 430
+  },
+  {
+    "broken": [],
+    "disabled": [],
+    "overflow": 0,
+    "smallTargets": [],
+    "state": "stats2026",
+    "width": 430
+  },
+  {
+    "broken": [],
+    "disabled": [],
+    "overflow": 0,
+    "smallTargets": [],
+    "state": "stats2025",
+    "width": 430
+  },
+  {
+    "broken": [],
+    "disabled": [],
+    "overflow": 0,
+    "smallTargets": [],
+    "state": "statsOnly",
+    "width": 430
+  },
+  {
+    "broken": [],
+    "disabled": [],
+    "overflow": 0,
+    "smallTargets": [],
+    "state": "statsError",
+    "width": 430
+  },
+  {
+    "broken": [],
+    "disabled": [],
+    "overflow": 0,
+    "smallTargets": [],
+    "state": "statsEmpty",
+    "width": 430
+  },
+  {
+    "broken": [],
+    "disabled": [],
+    "overflow": 0,
+    "smallTargets": [],
+    "state": "statsDemo",
+    "width": 430
+  }
+]

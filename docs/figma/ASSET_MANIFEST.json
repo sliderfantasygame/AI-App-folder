@@ -1,0 +1,166 @@
+{
+  "date": "2026-11-05",
+  "assets": [
+    {
+      "path": "assets/badges/chrono-new.png",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "a44929e38817e973d6eb30bdc8c4acd298aabf7fe8940e153b709450f6715b07",
+      "role": "original asset"
+    },
+    {
+      "path": "assets/badges/crash-new2.png",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "9374eaefc3ac26fe173141ff649aa4548af817891612df443f0ad0dbcf74ee56",
+      "role": "original asset"
+    },
+    {
+      "path": "assets/badges/finished-new.png",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "1d7602780bc97ecd1610444b73e4ab27aee84298673719cca3779da90e7424a9",
+      "role": "original asset"
+    },
+    {
+      "path": "assets/badges/injured-new.png",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "748aca263e80a2b84975d3fadaa4b87c9855ec6b8ed9fd812b6c3bbaea661722",
+      "role": "original asset"
+    },
+    {
+      "path": "assets/badges/overtake-mew.png",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "2df65a452840cb4032c0fff088205f3268bf1d4aa336e61e0c68648722f1c984",
+      "role": "original asset"
+    },
+    {
+      "path": "assets/badges/red-helmet-new.png",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "4011a4a1717d9bf40200317fd430944ce2c2ffac041d133688698d847e5bbc6b",
+      "role": "original asset"
+    },
+    {
+      "path": "assets/badges-drive-selected/chrono.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "fe55b103f1cfc8c2a76ff0a9e8c8232c88c56eb0d946a68d80605297fbcac522",
+      "role": "original asset"
+    },
+    {
+      "path": "assets/badges-drive-selected/crash.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "1dfd67958db22588e77f1869c2c3ced37e081d5dfb1d1a30c592935d458460c1",
+      "role": "original asset"
+    },
+    {
+      "path": "assets/badges-drive-selected/finished.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "3a4a55a43bef87fbea5738e9bfd5eea9b7f90b2173c0d9182a47cfa2a0a0ee16",
+      "role": "original asset"
+    },
+    {
+      "path": "assets/badges-drive-selected/injured.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "7c802bf6829ec05c3a1ecaf71df09f4ad9d596110752dcd9b140f86d3a2b2a84",
+      "role": "original asset"
+    },
+    {
+      "path": "assets/badges-drive-selected/motorcycle.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "d685f5a97f6332a4afe82d97056b7830d826c72ce673250aaa207cbd8db5c59a",
+      "role": "original asset"
+    },
+    {
+      "path": "assets/badges-drive-selected/overtake.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "5e7a1fd0a75e473800e1893da8c594b7719132dfc42cb0ca3f1d257298e58ca4",
+      "role": "original asset"
+    },
+    {
+      "path": "assets/badges-drive-selected/red-helmet.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "2a94b6c530958b4f53b0cb95a0d9a0257886571aed8643fd877dcb0437b7ec12",
+      "role": "original asset"
+    },
+    {
+      "path": "assets/brand/slider-logo-original.png",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "5784514526342490b96c7eadeca04e3455b68c7779c4ae0cd4d2a8821e1f386f",
+      "role": "original asset"
+    },
+    {
+      "path": "assets/circuits/slider-mandalika.png",
+      "width": 995,
+      "height": 990,
+      "sha256": "1244c12afed30e2223b01cc5777c914bc279354ee7f5dcc1ed4842d448076a61",
+      "role": "original asset"
+    },
+    {
+      "path": "assets/circuits/slider-sepang.png",
+      "width": 370,
+      "height": 319,
+      "sha256": "a6e21d8e34c5f5a5b5780da54746838fd508f9de615d23377412d923f2de6aa4",
+      "role": "original asset"
+    },
+    {
+      "path": "assets/design-proposals/helmet-blue-demo.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "cf55205aed6e0984a4b0b7f6afecc2b2130656af9b4bb604548f37e646816973",
+      "role": "illustrative proposal"
+    },
+    {
+      "path": "assets/design-proposals/helmet-orange-demo.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "412508ad4da34fc75bd66cf76be64438c35cbe47296140d5813cc2f53e3b333c",
+      "role": "illustrative proposal"
+    },
+    {
+      "path": "assets/design-proposals/helmet-red-demo.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "beddfcb6d46212f2dcdc6c31a986faf22d2557218085cdefdf3fd580c5aea88a",
+      "role": "illustrative proposal"
+    },
+    {
+      "path": "assets/design-proposals/helmet-yellow-demo.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "1241d591eab0cd8282a5b505b8d69a069148fb97bae23c65e0606d2dd9cf2df7",
+      "role": "illustrative proposal"
+    },
+    {
+      "path": "assets/design-proposals/home-race-bike-r2.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "710c6672905e1bf6699af2c670bcc08652d15788f300ad283c309bf4499bad74",
+      "role": "illustrative proposal"
+    },
+    {
+      "path": "assets/design-proposals/home-track-background-r2.png",
+      "width": 2172,
+      "height": 724,
+      "sha256": "77384fc3a7de42747d59455cd03234454720d7f2c488e1f86ddb570b6940266c",
+      "role": "illustrative proposal"
+    },
+    {
+      "path": "assets/design-proposals/team-mountain-demo.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "19a04bbcbb0c12472389472bcf7348b4f9701fbaa53c3039a9a6ec2a801a7f66",
+      "role": "illustrative proposal"
+    }
+  ]
+}

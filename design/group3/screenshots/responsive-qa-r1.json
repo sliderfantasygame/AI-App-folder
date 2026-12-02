@@ -1,0 +1,542 @@
+[
+  {
+    "broken": 0,
+    "clientHeight": 546,
+    "large": false,
+    "overflow": 0,
+    "scrollHeight": 630,
+    "small": [],
+    "state": "classic",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "clientHeight": 604,
+    "large": false,
+    "overflow": 0,
+    "scrollHeight": 738,
+    "small": [],
+    "state": "lastGp",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "clientHeight": 604,
+    "large": false,
+    "overflow": 0,
+    "scrollHeight": 768,
+    "small": [],
+    "state": "teamPoints",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "clientHeight": 546,
+    "large": false,
+    "overflow": 0,
+    "scrollHeight": 606,
+    "small": [],
+    "state": "teams",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "clientHeight": 604,
+    "large": false,
+    "overflow": 0,
+    "scrollHeight": 810,
+    "small": [],
+    "state": "roster",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "clientHeight": 604,
+    "large": false,
+    "overflow": 0,
+    "scrollHeight": 604,
+    "small": [],
+    "state": "leaguePicker",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "clientHeight": 648,
+    "large": false,
+    "overflow": 0,
+    "scrollHeight": 697,
+    "small": [],
+    "state": "winner",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "clientHeight": 604,
+    "large": false,
+    "overflow": 0,
+    "scrollHeight": 738,
+    "small": [],
+    "state": "latecomer",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "clientHeight": 546,
+    "large": false,
+    "overflow": 0,
+    "scrollHeight": 606,
+    "small": [],
+    "state": "emptyTeam",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "clientHeight": 546,
+    "large": true,
+    "overflow": 0,
+    "scrollHeight": 823,
+    "small": [],
+    "state": "classic",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "clientHeight": 604,
+    "large": true,
+    "overflow": 0,
+    "scrollHeight": 838,
+    "small": [],
+    "state": "lastGp",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "clientHeight": 604,
+    "large": true,
+    "overflow": 0,
+    "scrollHeight": 780,
+    "small": [],
+    "state": "teamPoints",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "clientHeight": 546,
+    "large": true,
+    "overflow": 0,
+    "scrollHeight": 670,
+    "small": [],
+    "state": "teams",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "clientHeight": 604,
+    "large": true,
+    "overflow": 0,
+    "scrollHeight": 1060,
+    "small": [],
+    "state": "roster",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "clientHeight": 604,
+    "large": true,
+    "overflow": 0,
+    "scrollHeight": 604,
+    "small": [],
+    "state": "leaguePicker",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "clientHeight": 648,
+    "large": true,
+    "overflow": 0,
+    "scrollHeight": 746,
+    "small": [],
+    "state": "winner",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "clientHeight": 604,
+    "large": true,
+    "overflow": 0,
+    "scrollHeight": 838,
+    "small": [],
+    "state": "latecomer",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "clientHeight": 546,
+    "large": true,
+    "overflow": 0,
+    "scrollHeight": 670,
+    "small": [],
+    "state": "emptyTeam",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "clientHeight": 650,
+    "large": false,
+    "overflow": 0,
+    "scrollHeight": 650,
+    "small": [],
+    "state": "classic",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "clientHeight": 708,
+    "large": false,
+    "overflow": 0,
+    "scrollHeight": 746,
+    "small": [],
+    "state": "lastGp",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "clientHeight": 708,
+    "large": false,
+    "overflow": 0,
+    "scrollHeight": 836,
+    "small": [],
+    "state": "teamPoints",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "clientHeight": 650,
+    "large": false,
+    "overflow": 0,
+    "scrollHeight": 650,
+    "small": [],
+    "state": "teams",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "clientHeight": 708,
+    "large": false,
+    "overflow": 0,
+    "scrollHeight": 818,
+    "small": [],
+    "state": "roster",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "clientHeight": 708,
+    "large": false,
+    "overflow": 0,
+    "scrollHeight": 708,
+    "small": [],
+    "state": "leaguePicker",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "clientHeight": 752,
+    "large": false,
+    "overflow": 0,
+    "scrollHeight": 752,
+    "small": [],
+    "state": "winner",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "clientHeight": 708,
+    "large": false,
+    "overflow": 0,
+    "scrollHeight": 746,
+    "small": [],
+    "state": "latecomer",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "clientHeight": 650,
+    "large": false,
+    "overflow": 0,
+    "scrollHeight": 650,
+    "small": [],
+    "state": "emptyTeam",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "clientHeight": 650,
+    "large": true,
+    "overflow": 0,
+    "scrollHeight": 650,
+    "small": [],
+    "state": "classic",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "clientHeight": 708,
+    "large": true,
+    "overflow": 0,
+    "scrollHeight": 746,
+    "small": [],
+    "state": "lastGp",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "clientHeight": 708,
+    "large": true,
+    "overflow": 0,
+    "scrollHeight": 836,
+    "small": [],
+    "state": "teamPoints",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "clientHeight": 650,
+    "large": true,
+    "overflow": 0,
+    "scrollHeight": 678,
+    "small": [],
+    "state": "teams",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "clientHeight": 708,
+    "large": true,
+    "overflow": 0,
+    "scrollHeight": 818,
+    "small": [],
+    "state": "roster",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "clientHeight": 708,
+    "large": true,
+    "overflow": 0,
+    "scrollHeight": 708,
+    "small": [],
+    "state": "leaguePicker",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "clientHeight": 752,
+    "large": true,
+    "overflow": 0,
+    "scrollHeight": 752,
+    "small": [],
+    "state": "winner",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "clientHeight": 708,
+    "large": true,
+    "overflow": 0,
+    "scrollHeight": 746,
+    "small": [],
+    "state": "latecomer",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "clientHeight": 650,
+    "large": true,
+    "overflow": 0,
+    "scrollHeight": 678,
+    "small": [],
+    "state": "emptyTeam",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "clientHeight": 762,
+    "large": false,
+    "overflow": 0,
+    "scrollHeight": 762,
+    "small": [],
+    "state": "classic",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "clientHeight": 820,
+    "large": false,
+    "overflow": 0,
+    "scrollHeight": 820,
+    "small": [],
+    "state": "lastGp",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "clientHeight": 820,
+    "large": false,
+    "overflow": 0,
+    "scrollHeight": 836,
+    "small": [],
+    "state": "teamPoints",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "clientHeight": 762,
+    "large": false,
+    "overflow": 0,
+    "scrollHeight": 762,
+    "small": [],
+    "state": "teams",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "clientHeight": 820,
+    "large": false,
+    "overflow": 0,
+    "scrollHeight": 820,
+    "small": [],
+    "state": "roster",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "clientHeight": 820,
+    "large": false,
+    "overflow": 0,
+    "scrollHeight": 820,
+    "small": [],
+    "state": "leaguePicker",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "clientHeight": 864,
+    "large": false,
+    "overflow": 0,
+    "scrollHeight": 864,
+    "small": [],
+    "state": "winner",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "clientHeight": 820,
+    "large": false,
+    "overflow": 0,
+    "scrollHeight": 820,
+    "small": [],
+    "state": "latecomer",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "clientHeight": 762,
+    "large": false,
+    "overflow": 0,
+    "scrollHeight": 762,
+    "small": [],
+    "state": "emptyTeam",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "clientHeight": 762,
+    "large": true,
+    "overflow": 0,
+    "scrollHeight": 762,
+    "small": [],
+    "state": "classic",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "clientHeight": 820,
+    "large": true,
+    "overflow": 0,
+    "scrollHeight": 820,
+    "small": [],
+    "state": "lastGp",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "clientHeight": 820,
+    "large": true,
+    "overflow": 0,
+    "scrollHeight": 836,
+    "small": [],
+    "state": "teamPoints",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "clientHeight": 762,
+    "large": true,
+    "overflow": 0,
+    "scrollHeight": 762,
+    "small": [],
+    "state": "teams",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "clientHeight": 820,
+    "large": true,
+    "overflow": 0,
+    "scrollHeight": 820,
+    "small": [],
+    "state": "roster",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "clientHeight": 820,
+    "large": true,
+    "overflow": 0,
+    "scrollHeight": 820,
+    "small": [],
+    "state": "leaguePicker",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "clientHeight": 864,
+    "large": true,
+    "overflow": 0,
+    "scrollHeight": 864,
+    "small": [],
+    "state": "winner",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "clientHeight": 820,
+    "large": true,
+    "overflow": 0,
+    "scrollHeight": 820,
+    "small": [],
+    "state": "latecomer",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "clientHeight": 762,
+    "large": true,
+    "overflow": 0,
+    "scrollHeight": 762,
+    "small": [],
+    "state": "emptyTeam",
+    "width": 430
+  }
+]

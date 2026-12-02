@@ -1,0 +1,771 @@
+[
+  {
+    "broken": [],
+    "buttons": [],
+    "overflow": 32,
+    "passwords": [],
+    "small": [],
+    "state": "splash"
+  },
+  {
+    "broken": [],
+    "buttons": [],
+    "overflow": 32,
+    "passwords": [],
+    "small": [],
+    "state": "bootstrap"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Aggiorna"
+    ],
+    "overflow": 32,
+    "passwords": [],
+    "small": [],
+    "state": "updateRequired"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Riprova"
+    ],
+    "overflow": 32,
+    "passwords": [],
+    "small": [],
+    "state": "bootstrapError"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Accedi con Apple",
+      "Mostra password",
+      "Accedi",
+      "Hai dimenticato la password?",
+      "Registrati"
+    ],
+    "overflow": 38,
+    "passwords": [
+      {
+        "autocomplete": "off",
+        "valueEmpty": true
+      }
+    ],
+    "small": [],
+    "state": "login"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Accedi con Apple",
+      "Mostra password",
+      "Accedi",
+      "Hai dimenticato la password?",
+      "Registrati"
+    ],
+    "overflow": 38,
+    "passwords": [
+      {
+        "autocomplete": "off",
+        "valueEmpty": true
+      }
+    ],
+    "small": [],
+    "state": "loginKeyboard"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Accedi con Apple",
+      "Mostra password",
+      "Attendi…",
+      "Hai dimenticato la password?",
+      "Registrati"
+    ],
+    "overflow": 38,
+    "passwords": [
+      {
+        "autocomplete": "off",
+        "valueEmpty": true
+      }
+    ],
+    "small": [],
+    "state": "loginLoading"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Accedi con Apple",
+      "Mostra password",
+      "Accedi",
+      "Hai dimenticato la password?",
+      "Registrati"
+    ],
+    "overflow": 38,
+    "passwords": [
+      {
+        "autocomplete": "off",
+        "valueEmpty": true
+      }
+    ],
+    "small": [],
+    "state": "loginError"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Mostra password",
+      "Registrati",
+      "Accedi"
+    ],
+    "overflow": 0,
+    "passwords": [
+      {
+        "autocomplete": "off",
+        "valueEmpty": true
+      }
+    ],
+    "small": [],
+    "state": "signup"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Mostra password",
+      "Registrati",
+      "Accedi"
+    ],
+    "overflow": 0,
+    "passwords": [
+      {
+        "autocomplete": "off",
+        "valueEmpty": true
+      }
+    ],
+    "small": [],
+    "state": "signupKeyboard"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Mostra password",
+      "Registrati",
+      "Accedi"
+    ],
+    "overflow": 0,
+    "passwords": [
+      {
+        "autocomplete": "off",
+        "valueEmpty": true
+      }
+    ],
+    "small": [],
+    "state": "signupInvalidPassword"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Mostra password",
+      "Attendi…",
+      "Accedi"
+    ],
+    "overflow": 0,
+    "passwords": [
+      {
+        "autocomplete": "off",
+        "valueEmpty": true
+      }
+    ],
+    "small": [],
+    "state": "signupLoading"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Mostra password",
+      "Registrati",
+      "Accedi"
+    ],
+    "overflow": 0,
+    "passwords": [
+      {
+        "autocomplete": "off",
+        "valueEmpty": true
+      }
+    ],
+    "small": [],
+    "state": "signupError"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Invia email",
+      "Torna all’accesso"
+    ],
+    "overflow": 0,
+    "passwords": [],
+    "small": [],
+    "state": "recovery"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Attendi…",
+      "Torna all’accesso"
+    ],
+    "overflow": 0,
+    "passwords": [],
+    "small": [],
+    "state": "recoveryLoading"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Invia email",
+      "Torna all’accesso"
+    ],
+    "overflow": 0,
+    "passwords": [],
+    "small": [],
+    "state": "recoverySuccess"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Invia email",
+      "Torna all’accesso"
+    ],
+    "overflow": 0,
+    "passwords": [],
+    "small": [],
+    "state": "recoveryError"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Accedi con Apple",
+      "Mostra password",
+      "Accedi",
+      "Hai dimenticato la password?",
+      "Registrati",
+      "OK"
+    ],
+    "overflow": 38,
+    "passwords": [
+      {
+        "autocomplete": "off",
+        "valueEmpty": true
+      }
+    ],
+    "small": [],
+    "state": "verifyEmailSent"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Accedi con Apple",
+      "Mostra password",
+      "Accedi",
+      "Hai dimenticato la password?",
+      "Registrati",
+      "OK"
+    ],
+    "overflow": 38,
+    "passwords": [
+      {
+        "autocomplete": "off",
+        "valueEmpty": true
+      }
+    ],
+    "small": [],
+    "state": "emailUnverified"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Accedi con Apple",
+      "Mostra password",
+      "Accedi",
+      "Hai dimenticato la password?",
+      "Registrati",
+      "OK"
+    ],
+    "overflow": 38,
+    "passwords": [
+      {
+        "autocomplete": "off",
+        "valueEmpty": true
+      }
+    ],
+    "small": [],
+    "state": "verificationSendError"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Annulla"
+    ],
+    "overflow": 0,
+    "passwords": [],
+    "small": [],
+    "state": "appleSystem"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Accedi con Apple",
+      "Mostra password",
+      "Accedi",
+      "Hai dimenticato la password?",
+      "Registrati"
+    ],
+    "overflow": 38,
+    "passwords": [
+      {
+        "autocomplete": "off",
+        "valueEmpty": true
+      }
+    ],
+    "small": [],
+    "state": "appleCancelled"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Annulla"
+    ],
+    "overflow": 0,
+    "passwords": [],
+    "small": [],
+    "state": "appleError"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Campionato GeneraleIl campionato aperto a tutti",
+      "Crea una legaInvita gli amici nel tuo campionato",
+      "Entra in una legaUsa i dati condivisi con te"
+    ],
+    "overflow": 0,
+    "passwords": [],
+    "small": [],
+    "state": "chooseLeague"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Campionato GeneraleIl campionato aperto a tutti",
+      "Crea una legaInvita gli amici nel tuo campionato",
+      "Entra in una legaUsa i dati condivisi con te"
+    ],
+    "overflow": 0,
+    "passwords": [],
+    "small": [],
+    "state": "chooseLeagueStarted"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Mostra password lega",
+      "Crea lega",
+      "Copia dati della lega"
+    ],
+    "overflow": 0,
+    "passwords": [
+      {
+        "autocomplete": "off",
+        "valueEmpty": true
+      }
+    ],
+    "small": [],
+    "state": "createLeagueOnboarding"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Mostra password lega",
+      "Attendi…",
+      "Copia dati della lega"
+    ],
+    "overflow": 0,
+    "passwords": [
+      {
+        "autocomplete": "off",
+        "valueEmpty": true
+      }
+    ],
+    "small": [],
+    "state": "createLeagueOnboardingLoading"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Mostra password lega",
+      "Crea lega",
+      "Copia dati della lega"
+    ],
+    "overflow": 0,
+    "passwords": [
+      {
+        "autocomplete": "off",
+        "valueEmpty": true
+      }
+    ],
+    "small": [],
+    "state": "createLeagueOnboardingError"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Mostra password lega",
+      "Entra",
+      "Partecipa al Generale"
+    ],
+    "overflow": 0,
+    "passwords": [
+      {
+        "autocomplete": "off",
+        "valueEmpty": true
+      }
+    ],
+    "small": [],
+    "state": "joinLeagueOnboarding"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Mostra password lega",
+      "Attendi…",
+      "Partecipa al Generale"
+    ],
+    "overflow": 0,
+    "passwords": [
+      {
+        "autocomplete": "off",
+        "valueEmpty": true
+      }
+    ],
+    "small": [],
+    "state": "joinLeagueOnboardingLoading"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Mostra password lega",
+      "Entra",
+      "Partecipa al Generale"
+    ],
+    "overflow": 0,
+    "passwords": [
+      {
+        "autocomplete": "off",
+        "valueEmpty": true
+      }
+    ],
+    "small": [],
+    "state": "joinLeagueOnboardingError"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Mostra password lega",
+      "Crea lega",
+      "Copia dati della lega"
+    ],
+    "overflow": 0,
+    "passwords": [
+      {
+        "autocomplete": "off",
+        "valueEmpty": true
+      }
+    ],
+    "small": [],
+    "state": "createLeagueFromLeagues"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Mostra password lega",
+      "Attendi…",
+      "Copia dati della lega"
+    ],
+    "overflow": 0,
+    "passwords": [
+      {
+        "autocomplete": "off",
+        "valueEmpty": true
+      }
+    ],
+    "small": [],
+    "state": "createLeagueFromLeaguesLoading"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Mostra password lega",
+      "Crea lega",
+      "Copia dati della lega"
+    ],
+    "overflow": 0,
+    "passwords": [
+      {
+        "autocomplete": "off",
+        "valueEmpty": true
+      }
+    ],
+    "small": [],
+    "state": "createLeagueFromLeaguesError"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Mostra password lega",
+      "Entra",
+      "Partecipa al Generale"
+    ],
+    "overflow": 0,
+    "passwords": [
+      {
+        "autocomplete": "off",
+        "valueEmpty": true
+      }
+    ],
+    "small": [],
+    "state": "joinLeagueFromLeagues"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Mostra password lega",
+      "Attendi…",
+      "Partecipa al Generale"
+    ],
+    "overflow": 0,
+    "passwords": [
+      {
+        "autocomplete": "off",
+        "valueEmpty": true
+      }
+    ],
+    "small": [],
+    "state": "joinLeagueFromLeaguesLoading"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Mostra password lega",
+      "Entra",
+      "Partecipa al Generale"
+    ],
+    "overflow": 0,
+    "passwords": [
+      {
+        "autocomplete": "off",
+        "valueEmpty": true
+      }
+    ],
+    "small": [],
+    "state": "joinLeagueFromLeaguesError"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Mostra password lega",
+      "Crea lega",
+      "Copia dati della lega"
+    ],
+    "overflow": 0,
+    "passwords": [
+      {
+        "autocomplete": "off",
+        "valueEmpty": true
+      }
+    ],
+    "small": [],
+    "state": "createLeagueInvalid"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Mostra password lega",
+      "Crea lega",
+      "Copia dati della lega"
+    ],
+    "overflow": 0,
+    "passwords": [
+      {
+        "autocomplete": "off",
+        "valueEmpty": true
+      }
+    ],
+    "small": [],
+    "state": "createLeagueCopied"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Scegli immagine",
+      "Moto precedente",
+      "Moto successiva",
+      "Moto rossa",
+      "Moto blu",
+      "Moto verde",
+      "Moto arancione",
+      "Moto gialla",
+      "Procedi"
+    ],
+    "overflow": 0,
+    "passwords": [],
+    "small": [],
+    "state": "createTeam"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Scegli immagine",
+      "Moto precedente",
+      "Moto successiva",
+      "Moto rossa",
+      "Moto blu",
+      "Moto verde",
+      "Moto arancione",
+      "Moto gialla",
+      "Procedi"
+    ],
+    "overflow": 0,
+    "passwords": [],
+    "small": [],
+    "state": "createTeamKeyboard"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Scegli immagine",
+      "Moto precedente",
+      "Moto successiva",
+      "Moto rossa",
+      "Moto blu",
+      "Moto verde",
+      "Moto arancione",
+      "Moto gialla",
+      "Procedi"
+    ],
+    "overflow": 0,
+    "passwords": [],
+    "small": [],
+    "state": "createTeamInvalid"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Annulla"
+    ],
+    "overflow": 0,
+    "passwords": [],
+    "small": [],
+    "state": "photoPermission"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Annulla"
+    ],
+    "overflow": 0,
+    "passwords": [],
+    "small": [],
+    "state": "photoPicker"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Scegli immagine",
+      "Moto precedente",
+      "Moto successiva",
+      "Moto rossa",
+      "Moto blu",
+      "Moto verde",
+      "Moto arancione",
+      "Moto gialla",
+      "Procedi"
+    ],
+    "overflow": 0,
+    "passwords": [],
+    "small": [],
+    "state": "photoDenied"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Scegli immagine",
+      "Moto precedente",
+      "Moto successiva",
+      "Moto rossa",
+      "Moto blu",
+      "Moto verde",
+      "Moto arancione",
+      "Moto gialla",
+      "Procedi"
+    ],
+    "overflow": 0,
+    "passwords": [],
+    "small": [],
+    "state": "photoCancelled"
+  },
+  {
+    "broken": [],
+    "buttons": [
+      "Indietro",
+      "Scegli immagine",
+      "Moto precedente",
+      "Moto successiva",
+      "Moto rossa",
+      "Moto blu",
+      "Moto verde",
+      "Moto arancione",
+      "Moto gialla",
+      "Procedi"
+    ],
+    "overflow": 0,
+    "passwords": [],
+    "small": [],
+    "state": "photoTooLarge"
+  }
+]

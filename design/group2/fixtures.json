@@ -1,0 +1,1174 @@
+{
+  "version": 1,
+  "purpose": "Design locale: non payload API; nessuna quotazione corrente. P=proposta/sintetico C=sorgente R=tour.",
+  "team": {
+    "name": "Pordenone",
+    "league": "Generale"
+  },
+  "slotCategories": [
+    "MotoGP",
+    "MotoGP",
+    "Moto2",
+    "Moto2",
+    "Moto3",
+    "Moto3"
+  ],
+  "riders": [
+    {
+      "id": "pedro",
+      "name": "Pedro Acosta",
+      "category": "MotoGP",
+      "price": 22.6,
+      "helmet": "../../assets/design-proposals/helmet-red-demo.png",
+      "evidence": "R nome/costo tour; illustrazione casco demo non equipaggiamento reale",
+      "number": 37,
+      "numberEvidence": "R docs/screenshots/05-roster-selected.png"
+    },
+    {
+      "id": "ai",
+      "name": "Ai Ogura",
+      "category": "MotoGP",
+      "price": 22.3,
+      "helmet": "../../assets/design-proposals/helmet-blue-demo.png",
+      "evidence": "R nome/costo tour; illustrazione casco demo non equipaggiamento reale",
+      "number": 79,
+      "numberEvidence": "R docs/screenshots/05-roster-selected.png"
+    },
+    {
+      "id": "barry",
+      "name": "Barry Baltus",
+      "category": "Moto2",
+      "price": 16.5,
+      "helmet": "../../assets/design-proposals/helmet-yellow-demo.png",
+      "evidence": "R nome/costo tour; illustrazione casco demo non equipaggiamento reale",
+      "number": 7,
+      "numberEvidence": "R docs/screenshots/05-roster-selected.png"
+    },
+    {
+      "id": "tony",
+      "name": "Tony Arbolino",
+      "category": "Moto2",
+      "price": 15.4,
+      "helmet": "../../assets/design-proposals/helmet-orange-demo.png",
+      "evidence": "R nome/costo tour; illustrazione casco demo non equipaggiamento reale",
+      "number": 14,
+      "numberEvidence": "R docs/screenshots/05-roster-selected.png"
+    },
+    {
+      "id": "marco",
+      "name": "Marco Morelli",
+      "category": "Moto3",
+      "price": 18.1,
+      "helmet": "../../assets/design-proposals/helmet-red-demo.png",
+      "evidence": "R nome/costo tour; illustrazione casco demo non equipaggiamento reale",
+      "number": 97,
+      "numberEvidence": "R docs/screenshots/05-roster-selected.png"
+    },
+    {
+      "id": "alvaro",
+      "name": "Alvaro Carpe",
+      "category": "Moto3",
+      "price": 23.6,
+      "helmet": "../../assets/design-proposals/helmet-blue-demo.png",
+      "evidence": "R nome/costo tour; illustrazione casco demo non equipaggiamento reale",
+      "number": 83,
+      "numberEvidence": "R docs/screenshots/05-roster-selected.png"
+    },
+    {
+      "id": "alt-gp",
+      "name": "Pilota demo MotoGP 1",
+      "category": "MotoGP",
+      "price": 20,
+      "helmet": "../../assets/design-proposals/helmet-red-demo.png",
+      "evidence": "P alternativa sintetica per verifica layout e vincoli, non quotazione reale"
+    },
+    {
+      "id": "alt-gp2",
+      "name": "Pilota demo MotoGP 2",
+      "category": "MotoGP",
+      "price": 21,
+      "helmet": "../../assets/design-proposals/helmet-blue-demo.png",
+      "evidence": "P alternativa sintetica per verifica layout e vincoli, non quotazione reale"
+    },
+    {
+      "id": "alt-m2",
+      "name": "Pilota demo Moto2 3",
+      "category": "Moto2",
+      "price": 14,
+      "helmet": "../../assets/design-proposals/helmet-yellow-demo.png",
+      "evidence": "P alternativa sintetica per verifica layout e vincoli, non quotazione reale"
+    },
+    {
+      "id": "expensive-gp",
+      "name": "Pilota demo MotoGP 4",
+      "category": "MotoGP",
+      "price": 30,
+      "helmet": "../../assets/design-proposals/helmet-orange-demo.png",
+      "evidence": "P alternativa sintetica per verifica layout e vincoli, non quotazione reale"
+    },
+    {
+      "id": "izan",
+      "name": "Izan Guevara",
+      "category": "Moto2",
+      "price": 33.5,
+      "number": 28,
+      "helmet": "../../assets/design-proposals/helmet-red-demo.png",
+      "evidence": "R screenshot19; casco illustrativo demo"
+    }
+  ],
+  "roster": [
+    "pedro",
+    "ai",
+    "barry",
+    "tony",
+    "marco",
+    "alvaro"
+  ],
+  "baseline": [
+    "pedro",
+    "ai",
+    "barry",
+    "tony",
+    "marco",
+    "alvaro"
+  ],
+  "budget": 120,
+  "result": {
+    "riderId": "izan",
+    "total": 36,
+    "breakdown": [
+      {
+        "label": "Punti gara",
+        "value": 25,
+        "badge": "motorcycle"
+      },
+      {
+        "label": "Pole position",
+        "value": 10,
+        "badge": "chrono"
+      },
+      {
+        "label": "Gara conclusa",
+        "value": 1,
+        "badge": "finished"
+      }
+    ],
+    "evidence": "R screenshot18; 36=25+10+1"
+  },
+  "seasons": [
+    2026,
+    2025
+  ],
+  "stats": {
+    "2026": {
+      "metrics": {
+        "avgGamePoints": 22.29,
+        "numberOfPolePosition": 5,
+        "numberOfFastestLap": 1,
+        "avgOvertakes": 2.18,
+        "numberOfCrash": 0
+      },
+      "charts": [
+        {
+          "key": "gamePoints",
+          "label": "Punti Slider",
+          "data": null
+        },
+        {
+          "key": "creditsValue",
+          "label": "Valore crediti",
+          "data": null
+        },
+        {
+          "key": "position",
+          "label": "Risultati in gara",
+          "data": null
+        }
+      ],
+      "evidence": "R metriche screenshot19; C tre serie da RiderGpResultDetailVC; serie non trascritte né inventate"
+    },
+    "2025": {
+      "metrics": null,
+      "charts": null,
+      "evidence": "R opzione selettore; dati non osservati"
+    },
+    "demo2026": {
+      "metrics": {
+        "avgGamePoints": 22.33,
+        "numberOfPolePosition": 1,
+        "numberOfFastestLap": 1,
+        "avgOvertakes": 3,
+        "numberOfCrash": 0
+      },
+      "charts": [
+        {
+          "key": "gamePoints",
+          "label": "Punti Slider",
+          "data": [
+            {
+              "label": "GP demo 1",
+              "value": 20
+            },
+            {
+              "label": "GP demo 2",
+              "value": 36
+            },
+            {
+              "label": "GP demo 3",
+              "value": 18
+            },
+            {
+              "label": "GP demo 4",
+              "value": 24
+            },
+            {
+              "label": "GP demo 5",
+              "value": 16
+            },
+            {
+              "label": "GP demo 6",
+              "value": 20
+            }
+          ],
+          "evidence": "P serie sintetica"
+        },
+        {
+          "key": "creditsValue",
+          "label": "Valore crediti",
+          "data": [
+            {
+              "label": "GP demo 1",
+              "value": 28
+            },
+            {
+              "label": "GP demo 2",
+              "value": 30
+            },
+            {
+              "label": "GP demo 3",
+              "value": 30.5
+            },
+            {
+              "label": "GP demo 4",
+              "value": 32
+            },
+            {
+              "label": "GP demo 5",
+              "value": 31.5
+            },
+            {
+              "label": "GP demo 6",
+              "value": 33
+            }
+          ],
+          "evidence": "P serie sintetica"
+        },
+        {
+          "key": "position",
+          "label": "Risultati in gara",
+          "data": [
+            {
+              "label": "GP demo 1",
+              "value": 4
+            },
+            {
+              "label": "GP demo 2",
+              "value": 1
+            },
+            {
+              "label": "GP demo 3",
+              "value": 5
+            },
+            {
+              "label": "GP demo 4",
+              "value": 2
+            },
+            {
+              "label": "GP demo 5",
+              "value": 6
+            },
+            {
+              "label": "GP demo 6",
+              "value": 3
+            },
+            {
+              "label": "GP demo 7",
+              "value": 0
+            }
+          ],
+          "evidence": "P serie sintetica"
+        }
+      ],
+      "events": [
+        {
+          "label": "GP demo 1",
+          "gamePoints": 20,
+          "creditsValue": 28,
+          "position": 4,
+          "polePosition": false,
+          "isFastestOfCategory": false,
+          "overtakes": 6,
+          "dittaDemolizioni": false
+        },
+        {
+          "label": "GP demo 2",
+          "gamePoints": 36,
+          "creditsValue": 30,
+          "position": 1,
+          "polePosition": true,
+          "isFastestOfCategory": false,
+          "overtakes": 0,
+          "dittaDemolizioni": false
+        },
+        {
+          "label": "GP demo 3",
+          "gamePoints": 18,
+          "creditsValue": 30.5,
+          "position": 5,
+          "polePosition": false,
+          "isFastestOfCategory": true,
+          "overtakes": 1,
+          "dittaDemolizioni": false
+        },
+        {
+          "label": "GP demo 4",
+          "gamePoints": 24,
+          "creditsValue": 32,
+          "position": 2,
+          "polePosition": false,
+          "isFastestOfCategory": false,
+          "overtakes": 3,
+          "dittaDemolizioni": false
+        },
+        {
+          "label": "GP demo 5",
+          "gamePoints": 16,
+          "creditsValue": 31.5,
+          "position": 6,
+          "polePosition": false,
+          "isFastestOfCategory": false,
+          "overtakes": 5,
+          "dittaDemolizioni": false
+        },
+        {
+          "label": "GP demo 6",
+          "gamePoints": 20,
+          "creditsValue": 33,
+          "position": 3,
+          "polePosition": false,
+          "isFastestOfCategory": false,
+          "overtakes": 3,
+          "dittaDemolizioni": false
+        }
+      ],
+      "evidence": "P dataset sintetico di6GP, nessun risultato attribuito alla stagione reale; metriche calcolate sulle stesse6righe"
+    }
+  },
+  "states": [
+    {
+      "id": "createEmpty",
+      "label": "Creazione: sei slot vuoti",
+      "view": "lineup",
+      "mode": "create",
+      "status": "ready",
+      "inventory": [
+        "10"
+      ],
+      "roster": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "baseline": null,
+      "budget": 120,
+      "spent": 0,
+      "balance": 120,
+      "changes": null,
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato"
+    },
+    {
+      "id": "createSelected",
+      "label": "Creazione: formazione completa",
+      "view": "lineup",
+      "mode": "create",
+      "status": "ready",
+      "inventory": [
+        "10"
+      ],
+      "roster": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "baseline": null,
+      "budget": 120,
+      "spent": 118.5,
+      "balance": 1.5,
+      "changes": null,
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato"
+    },
+    {
+      "id": "edit",
+      "label": "Modifica formazione",
+      "view": "lineup",
+      "mode": "edit",
+      "status": "ready",
+      "inventory": [
+        "12"
+      ],
+      "roster": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "baseline": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "budget": 120,
+      "spent": 118.5,
+      "balance": 1.5,
+      "changes": 0,
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato"
+    },
+    {
+      "id": "readonly",
+      "label": "Formazione durante GP",
+      "view": "lineup",
+      "mode": "readonly",
+      "status": "ready",
+      "inventory": [
+        "13"
+      ],
+      "roster": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "baseline": null,
+      "budget": 120,
+      "spent": 118.5,
+      "balance": 1.5,
+      "changes": null,
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "canSave": false
+    },
+    {
+      "id": "winter",
+      "label": "Creazione in pausa invernale",
+      "view": "lineup",
+      "mode": "winter",
+      "status": "ready",
+      "inventory": [
+        "14"
+      ],
+      "roster": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "baseline": null,
+      "budget": 120,
+      "spent": 0,
+      "balance": 120,
+      "changes": null,
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "canSelect": false,
+      "canSave": false,
+      "message": "Stiamo aggiornando piloti e quotazioni, verrai reindirizzato alla home 🚀",
+      "winterProceedAfterAlert": true,
+      "messageEvidence": "C Localizable.strings109, alert confermato chiama moveForward"
+    },
+    {
+      "id": "pickerCreate",
+      "label": "Selezione pilota: creazione",
+      "view": "picker",
+      "mode": "create",
+      "status": "ready",
+      "inventory": [
+        "11"
+      ],
+      "roster": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "baseline": null,
+      "budget": 120,
+      "spent": 0,
+      "balance": 120,
+      "changes": null,
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "category": "MotoGP",
+      "slotIndex": 0,
+      "replacingId": null,
+      "availableCredits": 120
+    },
+    {
+      "id": "pickerReplacement",
+      "label": "Selezione pilota: sostituzione",
+      "view": "picker",
+      "mode": "edit",
+      "status": "ready",
+      "inventory": [
+        "11"
+      ],
+      "roster": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "baseline": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "budget": 120,
+      "spent": 118.5,
+      "balance": 1.5,
+      "changes": 0,
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "category": "MotoGP",
+      "slotIndex": 0,
+      "replacingId": "pedro",
+      "availableCredits": 24.1
+    },
+    {
+      "id": "pickerLoading",
+      "label": "Caricamento piloti",
+      "view": "picker",
+      "mode": "edit",
+      "status": "loading",
+      "inventory": [
+        "11"
+      ],
+      "roster": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "baseline": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "budget": 120,
+      "spent": 118.5,
+      "balance": 1.5,
+      "changes": 0,
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "category": "MotoGP",
+      "replacingId": "pedro",
+      "availableCredits": 24.1
+    },
+    {
+      "id": "pickerEmpty",
+      "label": "Nessun pilota ricevuto",
+      "view": "picker",
+      "mode": "edit",
+      "status": "empty",
+      "inventory": [
+        "11"
+      ],
+      "roster": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "baseline": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "budget": 120,
+      "spent": 118.5,
+      "balance": 1.5,
+      "changes": 0,
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "category": "MotoGP",
+      "replacingId": null,
+      "availableCredits": 1.5
+    },
+    {
+      "id": "pickerError",
+      "label": "Errore elenco piloti",
+      "view": "picker",
+      "mode": "edit",
+      "status": "error",
+      "inventory": [
+        "11"
+      ],
+      "roster": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "baseline": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "budget": 120,
+      "spent": 118.5,
+      "balance": 1.5,
+      "changes": 0,
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "category": "MotoGP",
+      "replacingId": "pedro",
+      "availableCredits": 24.1
+    },
+    {
+      "id": "incomplete",
+      "label": "Formazione incompleta",
+      "view": "lineup",
+      "mode": "create",
+      "status": "ready",
+      "inventory": [
+        "10"
+      ],
+      "roster": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        null
+      ],
+      "baseline": null,
+      "budget": 120,
+      "spent": 94.9,
+      "balance": 25.1,
+      "changes": null,
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "validation": "incomplete",
+      "message": "Completa la formazione con sei piloti."
+    },
+    {
+      "id": "duplicate",
+      "label": "Pilota duplicato",
+      "view": "lineup",
+      "mode": "edit",
+      "status": "ready",
+      "inventory": [
+        "12"
+      ],
+      "roster": [
+        "pedro",
+        "pedro",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "baseline": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "budget": 120,
+      "spent": 118.8,
+      "balance": 1.2,
+      "changes": 0,
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "validation": "duplicate",
+      "message": "Non puoi selezionare lo stesso pilota più volte."
+    },
+    {
+      "id": "overBudget",
+      "label": "Crediti insufficienti",
+      "view": "lineup",
+      "mode": "edit",
+      "status": "ready",
+      "inventory": [
+        "12"
+      ],
+      "roster": [
+        "expensive-gp",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "baseline": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "budget": 120,
+      "spent": 125.9,
+      "balance": -5.9,
+      "changes": 1,
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "validation": "budget",
+      "message": "Crediti insufficienti per questa formazione."
+    },
+    {
+      "id": "twoChanges",
+      "label": "Due nuovi piloti",
+      "view": "lineup",
+      "mode": "edit",
+      "status": "ready",
+      "inventory": [
+        "12"
+      ],
+      "roster": [
+        "alt-gp",
+        "alt-gp2",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "baseline": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "budget": 120,
+      "spent": 114.6,
+      "balance": 5.4,
+      "changes": 2,
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato"
+    },
+    {
+      "id": "tooManyChanges",
+      "label": "Tre nuovi piloti",
+      "view": "lineup",
+      "mode": "edit",
+      "status": "ready",
+      "inventory": [
+        "12"
+      ],
+      "roster": [
+        "alt-gp",
+        "alt-gp2",
+        "alt-m2",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "baseline": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "budget": 120,
+      "spent": 112.1,
+      "balance": 7.9,
+      "changes": 3,
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "validation": "maxChanges",
+      "message": "Puoi cambiare al massimo due piloti rispetto alla formazione precedente."
+    },
+    {
+      "id": "noBaseline",
+      "label": "Formazione precedente assente",
+      "view": "lineup",
+      "mode": "edit",
+      "status": "ready",
+      "inventory": [
+        "12"
+      ],
+      "roster": [
+        "alt-gp",
+        "alt-gp2",
+        "alt-m2",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "baseline": [],
+      "budget": 120,
+      "spent": 112.1,
+      "balance": 7.9,
+      "changes": null,
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "message": "Nessuna baseline disponibile: il client esaminato non applica il limite due cambi."
+    },
+    {
+      "id": "saving",
+      "label": "Salvataggio in corso",
+      "view": "lineup",
+      "mode": "edit",
+      "status": "saving",
+      "inventory": [
+        "12"
+      ],
+      "roster": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "baseline": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "budget": 120,
+      "spent": 118.5,
+      "balance": 1.5,
+      "changes": 0,
+      "evidence": "P scenario dimostrativo di esito; nessuna richiesta backend effettuata",
+      "message": "Salvataggio in corso…",
+      "confirmed": false
+    },
+    {
+      "id": "saved",
+      "label": "Salvataggio confermato",
+      "view": "lineup",
+      "mode": "edit",
+      "status": "success",
+      "inventory": [
+        "12"
+      ],
+      "roster": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "baseline": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "budget": 120,
+      "spent": 118.5,
+      "balance": 1.5,
+      "changes": 0,
+      "evidence": "P scenario dimostrativo di esito; nessuna richiesta backend effettuata",
+      "message": "Formazione salvata.",
+      "confirmed": true
+    },
+    {
+      "id": "rejected",
+      "label": "Salvataggio rifiutato",
+      "view": "lineup",
+      "mode": "edit",
+      "status": "rejected",
+      "inventory": [
+        "12"
+      ],
+      "roster": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "baseline": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "budget": 120,
+      "spent": 118.5,
+      "balance": 1.5,
+      "changes": 0,
+      "evidence": "P scenario dimostrativo di esito; nessuna richiesta backend effettuata",
+      "message": "Salvataggio rifiutato. Verifica la formazione prima di riprovare.",
+      "confirmed": false
+    },
+    {
+      "id": "unknown",
+      "label": "Esito non verificato",
+      "view": "lineup",
+      "mode": "edit",
+      "status": "unknown",
+      "inventory": [
+        "12"
+      ],
+      "roster": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "baseline": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "budget": 120,
+      "spent": 118.5,
+      "balance": 1.5,
+      "changes": 0,
+      "evidence": "P scenario dimostrativo di esito; nessuna richiesta backend effettuata",
+      "message": "Non è stato possibile verificare l’esito. Controlla la formazione prima di riprovare.",
+      "confirmed": false
+    },
+    {
+      "id": "result",
+      "label": "Dettaglio ultimo GP",
+      "view": "detail",
+      "mode": "readonly",
+      "status": "ready",
+      "inventory": [
+        "23"
+      ],
+      "roster": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "baseline": null,
+      "budget": 120,
+      "spent": 118.5,
+      "balance": 1.5,
+      "changes": null,
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "riderId": "izan",
+      "statsOnly": false
+    },
+    {
+      "id": "stats2026",
+      "label": "Statistiche 2026",
+      "view": "stats",
+      "mode": "readonly",
+      "status": "ready",
+      "inventory": [
+        "24"
+      ],
+      "roster": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "baseline": null,
+      "budget": 120,
+      "spent": 118.5,
+      "balance": 1.5,
+      "changes": null,
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "riderId": "izan",
+      "selectedSeason": 2026,
+      "statsOnly": false
+    },
+    {
+      "id": "stats2025",
+      "label": "Selezione stagione 2025",
+      "view": "stats",
+      "mode": "readonly",
+      "status": "loading",
+      "inventory": [
+        "24"
+      ],
+      "roster": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "baseline": null,
+      "budget": 120,
+      "spent": 118.5,
+      "balance": 1.5,
+      "changes": null,
+      "evidence": "R opzione2025 osservata; P caricamento, dati2025 non osservati",
+      "riderId": "izan",
+      "selectedSeason": 2025,
+      "statsOnly": false,
+      "message": "Caricamento statistiche…"
+    },
+    {
+      "id": "statsOnly",
+      "label": "Statistiche dal selettore",
+      "view": "stats",
+      "mode": "readonly",
+      "status": "ready",
+      "inventory": [
+        "24"
+      ],
+      "roster": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "baseline": null,
+      "budget": 120,
+      "spent": 118.5,
+      "balance": 1.5,
+      "changes": null,
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "riderId": "izan",
+      "selectedSeason": 2026,
+      "statsOnly": true,
+      "note": "Vista stats-only dopo selezione2026. InizializzazioneSwift usa anno corrente-1 (2025 nello scenario), non2026; dati2025 non osservati.",
+      "initialSeason": 2025,
+      "selectionOrigin": "explicit-user-selection-demo"
+    },
+    {
+      "id": "statsError",
+      "label": "Errore statistiche",
+      "view": "stats",
+      "mode": "readonly",
+      "status": "error",
+      "inventory": [
+        "24"
+      ],
+      "roster": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "baseline": null,
+      "budget": 120,
+      "spent": 118.5,
+      "balance": 1.5,
+      "changes": null,
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "riderId": "izan",
+      "selectedSeason": 2026,
+      "statsOnly": true
+    },
+    {
+      "id": "statsEmpty",
+      "label": "Statistiche senza risultati",
+      "view": "stats",
+      "mode": "readonly",
+      "status": "empty",
+      "inventory": [
+        "24"
+      ],
+      "roster": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "baseline": null,
+      "budget": 120,
+      "spent": 118.5,
+      "balance": 1.5,
+      "changes": null,
+      "evidence": "P esempio risposta vuota, non stato reale della stagione2026",
+      "riderId": "izan",
+      "selectedSeason": 2026,
+      "statsOnly": true
+    },
+    {
+      "id": "statsDemo",
+      "label": "Statistiche: esempio grafici popolati",
+      "view": "stats",
+      "mode": "readonly",
+      "status": "ready",
+      "inventory": [
+        "24"
+      ],
+      "roster": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "baseline": null,
+      "budget": 120,
+      "spent": 118.5,
+      "balance": 1.5,
+      "changes": null,
+      "evidence": "P dataset interamente sintetico6GP; tipi grafico C; non statistiche reali di Izan",
+      "riderId": "izan",
+      "selectedSeason": 2026,
+      "statsOnly": false,
+      "statsKey": "demo2026",
+      "note": "Esempio sintetico per valutare i tre grafici; metriche e serie riferite soltanto ai6GP demo."
+    }
+  ]
+}

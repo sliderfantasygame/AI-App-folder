@@ -1,0 +1,229 @@
+
+Privacy Policy
+
+
+
+
+Ultimo aggiornamento 23/01/2025
+
+
+
+
+Questa Privacy Policy descrive come raccogliamo, utilizziamo e proteggiamo i tuoi dati personali quando utilizzi l’app Slider e il nostro sito web slidergameapp.com. Ci impegniamo a trattare i tuoi dati personali in conformità con il Regolamento Generale sulla Protezione dei Dati (GDPR), il California Consumer Privacy Act (CCPA) e altre normative applicabili.
+
+
+
+
+Informazioni sul titolare del trattamento
+
+
+
+
+Il titolare del trattamento è Stefano Fede.Puoi contattarci via email all’indirizzo: sliderfantasygame@gmail.com.
+
+
+
+
+Dati personali che raccogliamo
+
+
+
+
+
+Dati forniti dall’utente
+
+Nome e indirizzo email forniti tramite moduli di contatto o registrazione nell’app.
+
+
+
+
+
+
+
+Dati raccolti automaticamente tramite l’app e il sito
+
+Firebase Analytics: Dati di utilizzo dell’app, come il tempo trascorso, eventi attivati (es. clic su pulsanti o livelli completati), tipo di dispositivo, sistema operativo, paese di origine e identificatori anonimi come l’ID utente Firebase.
+
+
+
+
+Crashlytics (Firebase): Informazioni relative a bug o crash nell’app per migliorare la stabilità.
+
+
+
+
+Google Analytics: Raccogliamo dati anonimi per scopi statistici, come il numero di visitatori, le pagine visitate, il tempo di permanenza e il tipo di dispositivo utilizzato. Questi dati vengono raccolti in forma anonima e aggregata.
+
+
+
+
+
+
+
+Cookie e tecnologie simili:
+
+CookieYes: Utilizziamo questo servizio per gestire il consenso ai cookie. Esso raccoglie informazioni sulle tue preferenze relative ai cookie, come il tipo di cookie accettato o rifiutato.
+
+
+
+
+
+
+
+
+Finalità del trattamento dei dati
+
+
+
+
+Firebase Analytics e Crashlytics: Analisi e monitoraggio delle prestazioni dell’app per migliorarne la funzionalità e l’esperienza utente.
+
+
+
+
+Modulo di contatto: I dati forniti sono utilizzati esclusivamente per rispondere alle richieste o domande inviate tramite il modulo.
+
+
+
+
+CookieYes: Gestiamo il tuo consenso all’utilizzo dei cookie e memorizziamo le tue preferenze.
+
+
+
+
+Google Analytics: I dati vengono utilizzati per analizzare e migliorare l’esperienza dell’utente sul sito, monitorare il traffico e valutare le prestazioni del sito.
+
+
+
+
+Base giuridica del trattamento
+
+
+
+
+Consenso: Fornendo il consenso all’utilizzo dei dati tramite banner o impostazioni dell’app, accetti il trattamento per le finalità sopra descritte.
+
+
+
+
+Legittimo interesse: Utilizziamo dati anonimi per garantire il corretto funzionamento dell’app e migliorarne le funzionalità.
+
+
+
+
+Condivisione dei dati
+
+
+
+
+Non vendiamo né condividiamo i tuoi dati personali con terze parti, salvo nei seguenti casi:
+
+
+
+
+
+Firebase (Google): Firebase è un servizio di Google. Può trattare dati personali in conformità con la sua Privacy Policy.
+
+
+
+
+CookieYes: Questo servizio gestisce le preferenze dei cookie per nostro conto in conformità con la sua Cookie Policy di CookieYes.
+
+
+
+
+Google Analytics: Questo strumento potrebbe raccogliere dati anonimi attraverso cookie.
+
+
+
+
+
+Entrambi i servizi sono conformi al GDPR e trattano i dati nel rispetto delle normative vigenti.
+
+
+
+
+Durata di conservazione dei dati
+
+
+
+
+Modulo di contatto: I dati saranno conservati per il tempo necessario a rispondere alle richieste, fino a un massimo di 6 mesi dalla ricezione.
+
+
+
+
+Google Analytics: I dati anonimi saranno conservati per un massimo di 14 mesi.
+
+
+
+
+Firebase Analytics: I dati anonimi saranno conservati per il tempo necessario alle finalità analitiche (configurazione standard: 14 mesi).
+
+
+
+
+CookieYes: Le preferenze relative ai cookie saranno conservate per un periodo di 12 mesi.
+
+
+
+
+Diritti degli utenti
+
+
+
+
+Hai il diritto di:
+
+
+
+
+
+Accedere ai tuoi dati personali.
+
+
+
+
+Richiedere la rettifica o la cancellazione dei dati.
+
+
+
+
+Opporsi al trattamento o richiederne la limitazione.
+
+
+
+
+Ritirare il consenso in qualsiasi momento, senza compromettere la liceità del trattamento basata sul consenso precedente.
+
+
+
+
+Presentare un reclamo all’autorità di controllo della protezione dei dati (in Italia: Garante per la Protezione dei Dati Personali).
+
+
+
+
+
+Per esercitare questi diritti, contattaci all’indirizzo: sliderfantasygame@gmail.com.
+
+
+
+
+Sicurezza dei dati
+
+
+
+
+Adottiamo misure tecniche e organizzative adeguate per proteggere i tuoi dati personali da accessi non autorizzati, perdita, distruzione o divulgazione.
+
+
+
+
+Modifiche alla Privacy Policy
+
+
+
+
+Ci riserviamo il diritto di aggiornare questa Privacy Policy in qualsiasi momento. Le modifiche saranno pubblicate su questa pagina con una nuova data di aggiornamento.
+

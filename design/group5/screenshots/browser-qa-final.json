@@ -1,0 +1,344 @@
+[
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "news"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "newsLoading"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "newsEmpty"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "newsError"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "article"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "articleLoading"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "articleError"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "settings"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "settingsLoading"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "settingsError"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "profilePhoto"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "profilePhotoDenied"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "profilePhotoSaving"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "profilePhotoError"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "myTeams"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "myTeamsEmpty"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "myTeamsLoading"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "myTeamSwipe"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "editTeam"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "editNoChanges"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "editInvalidName"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "editImageTooLarge"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "editSaving"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "editError"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "editUnknown"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "teamPhoto"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "motoSheet"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "editSuccess"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "manageLeagues"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "leagueMemberDenied"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "leagueSwipe"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "manageLeaguesEmpty"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "adminTeams"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "adminTeamsLoading"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "adminTeamsEmpty"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "adminTeamsError"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "adminTeamSwipe"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "teamDeleting"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "teamDeleteError"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "teamDeleteUnknown"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "leagueDeleting"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "leagueDeleteError"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "leagueDeleteUnknown"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "info"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "credits"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "rules"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "privacy"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "terms"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "legalLoading"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "legalError"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "feedback"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "feedbackUnavailable"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "logoutLoading"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "logoutError"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "deleteAccount"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "deleteAccountLoading"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": 0,
+    "state": "deleteAccountError"
+  }
+]

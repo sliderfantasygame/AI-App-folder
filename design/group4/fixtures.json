@@ -1,0 +1,832 @@
+{
+  "version": 1,
+  "purpose": "Solo design locale gruppo4. Nessuna password o credenziale reale nei file, nessun auth/mail/clipboard/upload remoto.",
+  "fields": {
+    "firstName": "Nome",
+    "lastName": "Cognome",
+    "email": "Email",
+    "password": "Password",
+    "leagueName": "Nome lega",
+    "leaguePassword": "Password lega",
+    "teamName": "Nome squadra"
+  },
+  "validators": {
+    "signupPassword": {
+      "min": 6,
+      "max": 20,
+      "requireDigit": true,
+      "specialCharacters": "!@#$%^&*()-_=+[{]}|;:'\",<.>/?",
+      "requireSpecial": true,
+      "requireLetter": false
+    },
+    "leaguePassword": {
+      "min": 6,
+      "max": 20,
+      "requireDigit": true,
+      "requireSpecial": false
+    },
+    "names": {
+      "min": 6,
+      "max": 20,
+      "forbiddenCharacters": "!@#$%^&*()-_=+[{]}|;:'\",<.>/?",
+      "blockedSubstrings": [
+        "bestemmia",
+        "dio",
+        "gesù",
+        "gesu",
+        "cristo",
+        "madonna",
+        "santo",
+        "cazzo",
+        "stronzo",
+        "merda",
+        "figa",
+        "puttana",
+        "troia",
+        "bastardo",
+        "bastarda",
+        "porco",
+        "cagna",
+        "gay",
+        "lesbica",
+        "frocio",
+        "sfigato",
+        "schifoso",
+        "stupido",
+        "idiota",
+        "deficiente",
+        "imbecille",
+        "zoccola",
+        "bugiardo",
+        "infame",
+        "cretino",
+        "merdoso",
+        "coglione",
+        "vaffanculo",
+        "ucciditi",
+        "suicidio",
+        "rape",
+        "testa di cazzo",
+        "cazzone",
+        "fanculo",
+        "stronza",
+        "slider"
+      ],
+      "emojiScalarRanges": [
+        [
+          128512,
+          128591
+        ],
+        [
+          127744,
+          128511
+        ],
+        [
+          128640,
+          128767
+        ],
+        [
+          128768,
+          128895
+        ],
+        [
+          129280,
+          129535
+        ],
+        [
+          128896,
+          129023
+        ],
+        [
+          9728,
+          9983
+        ],
+        [
+          9984,
+          10175
+        ]
+      ]
+    },
+    "loginLocalValidation": false,
+    "signupNameValidation": false,
+    "signupEmailLocalValidation": false,
+    "joinLeagueLocalValidation": false,
+    "imageMaxBytes": 5242880
+  },
+  "motorcycles": [
+    {
+      "id": "moto-red",
+      "label": "Rossa",
+      "asset": "../../assets/native/moto-red.png"
+    },
+    {
+      "id": "moto-blue",
+      "label": "Blu",
+      "asset": "../../assets/native/moto-blue.png"
+    },
+    {
+      "id": "moto-green",
+      "label": "Verde",
+      "asset": "../../assets/native/moto-green.png"
+    },
+    {
+      "id": "moto-orange",
+      "label": "Arancione",
+      "asset": "../../assets/native/moto-orange.png"
+    },
+    {
+      "id": "moto-yellow",
+      "label": "Gialla",
+      "asset": "../../assets/native/moto-yellow.png"
+    }
+  ],
+  "teamImages": [
+    {
+      "id": "mountain",
+      "asset": "../../assets/design-proposals/team-mountain-demo.png",
+      "evidence": "P immagine demo propria squadra"
+    }
+  ],
+  "links": {
+    "lineupCreate": "../group2/index.html?state=createEmpty",
+    "leagues": "../group3/index.html?state=teams"
+  },
+  "contestField": {
+    "visibleInCurrentEntryPoints": false,
+    "evidence": "SetGame144/TabBar152 entrambi showContestTextFieldfalse; non nuova promo"
+  },
+  "states": [
+    {
+      "id": "splash",
+      "label": "splash",
+      "view": "splash",
+      "status": "loading",
+      "context": "onboarding",
+      "inventory": [
+        "01"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "progress": 0
+    },
+    {
+      "id": "bootstrap",
+      "label": "bootstrap",
+      "view": "splash",
+      "status": "loading",
+      "context": "onboarding",
+      "inventory": [
+        "01"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "progress": 10,
+      "message": "Caricamento…"
+    },
+    {
+      "id": "updateRequired",
+      "label": "updateRequired",
+      "view": "splash",
+      "status": "updateRequired",
+      "context": "onboarding",
+      "inventory": [
+        "01"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "message": "Per continuare a utilizzare l’app, è necessario aggiornare alla versione più recente",
+      "blocking": true
+    },
+    {
+      "id": "bootstrapError",
+      "label": "bootstrapError",
+      "view": "splash",
+      "status": "error",
+      "context": "onboarding",
+      "inventory": [
+        "01"
+      ],
+      "fields": {},
+      "evidence": "P recupero errore; non sostituisce catch versione che prosegue",
+      "message": "Non è stato possibile completare il caricamento."
+    },
+    {
+      "id": "login",
+      "label": "login",
+      "view": "login",
+      "status": "ready",
+      "context": "onboarding",
+      "inventory": [
+        "02"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo"
+    },
+    {
+      "id": "loginKeyboard",
+      "label": "loginKeyboard",
+      "view": "login",
+      "status": "ready",
+      "context": "onboarding",
+      "inventory": [
+        "02"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "keyboard": true,
+      "focusField": "email"
+    },
+    {
+      "id": "loginLoading",
+      "label": "loginLoading",
+      "view": "login",
+      "status": "loading",
+      "context": "onboarding",
+      "inventory": [
+        "02"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo"
+    },
+    {
+      "id": "loginError",
+      "label": "loginError",
+      "view": "login",
+      "status": "error",
+      "context": "onboarding",
+      "inventory": [
+        "02"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "message": "Accesso non riuscito. Verifica i dati e riprova."
+    },
+    {
+      "id": "signup",
+      "label": "signup",
+      "view": "signup",
+      "status": "ready",
+      "context": "onboarding",
+      "inventory": [
+        "03"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo"
+    },
+    {
+      "id": "signupKeyboard",
+      "label": "signupKeyboard",
+      "view": "signup",
+      "status": "ready",
+      "context": "onboarding",
+      "inventory": [
+        "03"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "keyboard": true,
+      "focusField": "password"
+    },
+    {
+      "id": "signupInvalidPassword",
+      "label": "signupInvalidPassword",
+      "view": "signup",
+      "status": "invalid",
+      "context": "onboarding",
+      "inventory": [
+        "03"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "validation": "password",
+      "message": "La password deve contenere da6a20caratteri, almeno un numero e un carattere speciale."
+    },
+    {
+      "id": "signupLoading",
+      "label": "signupLoading",
+      "view": "signup",
+      "status": "loading",
+      "context": "onboarding",
+      "inventory": [
+        "03"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo"
+    },
+    {
+      "id": "signupError",
+      "label": "signupError",
+      "view": "signup",
+      "status": "error",
+      "context": "onboarding",
+      "inventory": [
+        "03"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "message": "Non è stato possibile completare la registrazione."
+    },
+    {
+      "id": "recovery",
+      "label": "recovery",
+      "view": "recovery",
+      "status": "ready",
+      "context": "onboarding",
+      "inventory": [
+        "04"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo"
+    },
+    {
+      "id": "recoveryLoading",
+      "label": "recoveryLoading",
+      "view": "recovery",
+      "status": "loading",
+      "context": "onboarding",
+      "inventory": [
+        "04"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo"
+    },
+    {
+      "id": "recoverySuccess",
+      "label": "recoverySuccess",
+      "view": "recovery",
+      "status": "success",
+      "context": "onboarding",
+      "inventory": [
+        "04"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "message": "Email inviata. Controlla anche in spam.",
+      "confirmed": true
+    },
+    {
+      "id": "recoveryError",
+      "label": "recoveryError",
+      "view": "recovery",
+      "status": "error",
+      "context": "onboarding",
+      "inventory": [
+        "04"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "message": "Non è stato possibile inviare l’email di recupero."
+    },
+    {
+      "id": "verifyEmailSent",
+      "label": "verifyEmailSent",
+      "view": "verifyEmail",
+      "status": "success",
+      "context": "onboarding",
+      "inventory": [
+        "05"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "message": "Controlla l’email e conferma la registrazione",
+      "returnView": "login",
+      "confirmed": true
+    },
+    {
+      "id": "emailUnverified",
+      "label": "emailUnverified",
+      "view": "verifyEmail",
+      "status": "unverified",
+      "context": "onboarding",
+      "inventory": [
+        "05"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "message": "Verifica l’email prima di procedere",
+      "returnView": "login"
+    },
+    {
+      "id": "verificationSendError",
+      "label": "verificationSendError",
+      "view": "verifyEmail",
+      "status": "error",
+      "context": "onboarding",
+      "inventory": [
+        "05"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "message": "Fallito l’invio dell’email di verifica",
+      "returnView": "signup"
+    },
+    {
+      "id": "appleSystem",
+      "label": "appleSystem",
+      "view": "apple",
+      "status": "system",
+      "context": "onboarding",
+      "inventory": [
+        "02"
+      ],
+      "fields": {},
+      "evidence": "C entry AuthenticationServices; P superficie sistema illustrativa, nessuna autenticazione",
+      "message": "Continua con Apple"
+    },
+    {
+      "id": "appleCancelled",
+      "label": "appleCancelled",
+      "view": "apple",
+      "status": "cancelled",
+      "context": "onboarding",
+      "inventory": [
+        "02"
+      ],
+      "fields": {},
+      "evidence": "P rappresentazione annullamento; callback custom errore/cancel assente dal sorgente",
+      "message": "Accesso con Apple annullato.",
+      "returnView": "login"
+    },
+    {
+      "id": "appleError",
+      "label": "appleError",
+      "view": "apple",
+      "status": "error",
+      "context": "onboarding",
+      "inventory": [
+        "02"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "message": "Non è stato possibile completare l’accesso con Apple.",
+      "returnView": "login"
+    },
+    {
+      "id": "chooseLeague",
+      "label": "chooseLeague",
+      "view": "chooseLeague",
+      "status": "ready",
+      "context": "onboarding",
+      "inventory": [
+        "06"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "seasonStarted": false
+    },
+    {
+      "id": "chooseLeagueStarted",
+      "label": "chooseLeagueStarted",
+      "view": "chooseLeague",
+      "status": "ready",
+      "context": "onboarding",
+      "inventory": [
+        "06"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "seasonStarted": true,
+      "showSeasonInfo": true,
+      "message": "Il Campionato Generale è già iniziato. Ti verrà assegnato un punteggio pari al più basso tra quelli degli utenti attivi"
+    },
+    {
+      "id": "createLeagueOnboarding",
+      "label": "createLeagueOnboarding",
+      "view": "createLeague",
+      "status": "ready",
+      "context": "onboarding",
+      "inventory": [
+        "07"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "showGeneralCTA": false,
+      "generalActionEnabled": false
+    },
+    {
+      "id": "createLeagueOnboardingLoading",
+      "label": "createLeagueOnboardingLoading",
+      "view": "createLeague",
+      "status": "loading",
+      "context": "onboarding",
+      "inventory": [
+        "07"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "showGeneralCTA": false,
+      "generalActionEnabled": false
+    },
+    {
+      "id": "createLeagueOnboardingError",
+      "label": "createLeagueOnboardingError",
+      "view": "createLeague",
+      "status": "error",
+      "context": "onboarding",
+      "inventory": [
+        "07"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "showGeneralCTA": false,
+      "generalActionEnabled": false,
+      "message": "Operazione non riuscita. Verifica i dati e riprova."
+    },
+    {
+      "id": "joinLeagueOnboarding",
+      "label": "joinLeagueOnboarding",
+      "view": "joinLeague",
+      "status": "ready",
+      "context": "onboarding",
+      "inventory": [
+        "08"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "showGeneralCTA": true,
+      "generalActionEnabled": false
+    },
+    {
+      "id": "joinLeagueOnboardingLoading",
+      "label": "joinLeagueOnboardingLoading",
+      "view": "joinLeague",
+      "status": "loading",
+      "context": "onboarding",
+      "inventory": [
+        "08"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "showGeneralCTA": true,
+      "generalActionEnabled": false
+    },
+    {
+      "id": "joinLeagueOnboardingError",
+      "label": "joinLeagueOnboardingError",
+      "view": "joinLeague",
+      "status": "error",
+      "context": "onboarding",
+      "inventory": [
+        "08"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "showGeneralCTA": true,
+      "generalActionEnabled": false,
+      "message": "Operazione non riuscita. Verifica i dati e riprova."
+    },
+    {
+      "id": "createLeagueFromLeagues",
+      "label": "createLeagueFromLeagues",
+      "view": "createLeague",
+      "status": "ready",
+      "context": "leagues",
+      "inventory": [
+        "07"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "showGeneralCTA": false,
+      "generalActionEnabled": true
+    },
+    {
+      "id": "createLeagueFromLeaguesLoading",
+      "label": "createLeagueFromLeaguesLoading",
+      "view": "createLeague",
+      "status": "loading",
+      "context": "leagues",
+      "inventory": [
+        "07"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "showGeneralCTA": false,
+      "generalActionEnabled": false
+    },
+    {
+      "id": "createLeagueFromLeaguesError",
+      "label": "createLeagueFromLeaguesError",
+      "view": "createLeague",
+      "status": "error",
+      "context": "leagues",
+      "inventory": [
+        "07"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "showGeneralCTA": false,
+      "generalActionEnabled": true,
+      "message": "Operazione non riuscita. Verifica i dati e riprova."
+    },
+    {
+      "id": "joinLeagueFromLeagues",
+      "label": "joinLeagueFromLeagues",
+      "view": "joinLeague",
+      "status": "ready",
+      "context": "leagues",
+      "inventory": [
+        "08"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "showGeneralCTA": true,
+      "generalActionEnabled": true
+    },
+    {
+      "id": "joinLeagueFromLeaguesLoading",
+      "label": "joinLeagueFromLeaguesLoading",
+      "view": "joinLeague",
+      "status": "loading",
+      "context": "leagues",
+      "inventory": [
+        "08"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "showGeneralCTA": true,
+      "generalActionEnabled": false
+    },
+    {
+      "id": "joinLeagueFromLeaguesError",
+      "label": "joinLeagueFromLeaguesError",
+      "view": "joinLeague",
+      "status": "error",
+      "context": "leagues",
+      "inventory": [
+        "08"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "showGeneralCTA": true,
+      "generalActionEnabled": true,
+      "message": "Operazione non riuscita. Verifica i dati e riprova."
+    },
+    {
+      "id": "createLeagueInvalid",
+      "label": "createLeagueInvalid",
+      "view": "createLeague",
+      "status": "invalid",
+      "context": "onboarding",
+      "inventory": [
+        "07"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "validation": "leagueName",
+      "message": "Il nome della lega deve contenere da6a20caratteri senza caratteri speciali o emoji."
+    },
+    {
+      "id": "createLeagueCopied",
+      "label": "createLeagueCopied",
+      "view": "createLeague",
+      "status": "copied",
+      "context": "onboarding",
+      "inventory": [
+        "07"
+      ],
+      "fields": {},
+      "evidence": "C copia valori presenti prima di creare; P conferma locale senza clipboardreale",
+      "message": "Dati copiati (simulazione locale)."
+    },
+    {
+      "id": "createTeam",
+      "label": "createTeam",
+      "view": "createTeam",
+      "status": "ready",
+      "context": "onboarding",
+      "inventory": [
+        "09"
+      ],
+      "fields": {
+        "teamName": "Pordenone"
+      },
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "selectedMoto": "moto-red",
+      "selectedTeamImage": "mountain"
+    },
+    {
+      "id": "createTeamKeyboard",
+      "label": "createTeamKeyboard",
+      "view": "createTeam",
+      "status": "ready",
+      "context": "onboarding",
+      "inventory": [
+        "09"
+      ],
+      "fields": {
+        "teamName": "Pordenone"
+      },
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "keyboard": true,
+      "focusField": "teamName",
+      "selectedMoto": "moto-red",
+      "selectedTeamImage": "mountain"
+    },
+    {
+      "id": "createTeamInvalid",
+      "label": "createTeamInvalid",
+      "view": "createTeam",
+      "status": "invalid",
+      "context": "onboarding",
+      "inventory": [
+        "09"
+      ],
+      "fields": {},
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "validation": "teamName",
+      "message": "Il nome della squadra deve contenere da6a20caratteri senza caratteri speciali o emoji.",
+      "selectedMoto": "moto-red",
+      "selectedTeamImage": "mountain"
+    },
+    {
+      "id": "photoPermission",
+      "label": "photoPermission",
+      "view": "createTeam",
+      "status": "permission",
+      "context": "onboarding",
+      "inventory": [
+        "09"
+      ],
+      "fields": {
+        "teamName": "Pordenone"
+      },
+      "evidence": "C PhotoLibrary e limite5MiB; P copy/superficie sistema senza permessireali",
+      "selectedMoto": "moto-red",
+      "selectedTeamImage": "mountain",
+      "photoState": true,
+      "message": "Consenti l’accesso alla libreria foto"
+    },
+    {
+      "id": "photoPicker",
+      "label": "photoPicker",
+      "view": "createTeam",
+      "status": "system",
+      "context": "onboarding",
+      "inventory": [
+        "09"
+      ],
+      "fields": {
+        "teamName": "Pordenone"
+      },
+      "evidence": "C PhotoLibrary e limite5MiB; P copy/superficie sistema senza permessireali",
+      "selectedMoto": "moto-red",
+      "selectedTeamImage": "mountain",
+      "photoState": true,
+      "message": "Scegli un’immagine dalla libreria"
+    },
+    {
+      "id": "photoDenied",
+      "label": "photoDenied",
+      "view": "createTeam",
+      "status": "denied",
+      "context": "onboarding",
+      "inventory": [
+        "09"
+      ],
+      "fields": {
+        "teamName": "Pordenone"
+      },
+      "evidence": "C PhotoLibrary e limite5MiB; P copy/superficie sistema senza permessireali",
+      "selectedMoto": "moto-red",
+      "selectedTeamImage": "mountain",
+      "photoState": true,
+      "message": "Accesso alla libreria foto non consentito. Puoi modificare l’autorizzazione nelle Impostazioni."
+    },
+    {
+      "id": "photoCancelled",
+      "label": "photoCancelled",
+      "view": "createTeam",
+      "status": "cancelled",
+      "context": "onboarding",
+      "inventory": [
+        "09"
+      ],
+      "fields": {
+        "teamName": "Pordenone"
+      },
+      "evidence": "C PhotoLibrary e limite5MiB; P copy/superficie sistema senza permessireali",
+      "selectedMoto": "moto-red",
+      "selectedTeamImage": "mountain",
+      "photoState": true,
+      "message": "Selezione annullata. L’immagine precedente viene mantenuta."
+    },
+    {
+      "id": "photoTooLarge",
+      "label": "photoTooLarge",
+      "view": "createTeam",
+      "status": "invalid",
+      "context": "onboarding",
+      "inventory": [
+        "09"
+      ],
+      "fields": {
+        "teamName": "Pordenone"
+      },
+      "evidence": "C PhotoLibrary e limite5MiB; P copy/superficie sistema senza permessireali",
+      "selectedMoto": "moto-red",
+      "selectedTeamImage": "mountain",
+      "photoState": true,
+      "message": "L’immagine selezionata supera il limite consentito."
+    }
+  ]
+}

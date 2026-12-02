@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-30",
+  "status": "direction-action-approved-2026-12-01",
+  "variants": {
+    "action": "Original Home pose, blue color edit of rider and motorcycle; red original retained as second demo color",
+    "softGarage": "New soft illustrated garage backdrop and approved sport motorcycle master",
+    "studio": "Code-native quiet studio backdrop and approved sport motorcycle master"
+  },
+  "assets": [
+    {
+      "path": "assets/design-proposals/home-directions-v2/rider-blue.png",
+      "sha256": "e1587c636de370625e581b4f9c03cb511a30d1c6724820e99d07f60a9b7ca210",
+      "source": "built-in imagegen; blue rider is color edit of home-race-bike-r2.png, garage newly generated"
+    },
+    {
+      "path": "assets/design-proposals/home-directions-v2/garage-soft.png",
+      "sha256": "940ff80011c93d81af6d41d112a8448ce08edf6abbe8044378b4f6c588ed18a6",
+      "source": "built-in imagegen; blue rider is color edit of home-race-bike-r2.png, garage newly generated"
+    }
+  ],
+  "boundary": "Home action direction approved; five color assets prepared and checked separately. Home consumes team color viewmodel, not a new database field. Flutter not started.",
+  "homeColorAssets": {
+    "moto-red": {
+      "path": "assets/design-proposals/home-directions-v2/rider-red.png",
+      "sha256": "710c6672905e1bf6699af2c670bcc08652d15788f300ad283c309bf4499bad74"
+    },
+    "moto-blue": {
+      "path": "assets/design-proposals/home-directions-v2/rider-blue.png",
+      "sha256": "e1587c636de370625e581b4f9c03cb511a30d1c6724820e99d07f60a9b7ca210"
+    },
+    "moto-green": {
+      "path": "assets/design-proposals/home-directions-v2/rider-green.png",
+      "sha256": "33c7c6a824fc5c7f1528d96c5969bce33bb2bdd8e70fa6ca246a1daa6b5776d3"
+    },
+    "moto-orange": {
+      "path": "assets/design-proposals/home-directions-v2/rider-orange.png",
+      "sha256": "e88e229a7ff02528b14ed5b9120a999ad97b706d2d45430ad201ecd97d5da2b7"
+    },
+    "moto-yellow": {
+      "path": "assets/design-proposals/home-directions-v2/rider-yellow.png",
+      "sha256": "37527f0f987461d4e7eebb30e8fed4199d01bdd4157c47c03b7a9d7cc4c5cfed"
+    }
+  },
+  "designFiles": [
+    {
+      "path": "design/components.js",
+      "sha256": "a2590bd0ab7e8323117686b56ab09ca2b1ceb2ff6a0f406445df4982b8159604"
+    },
+    {
+      "path": "design/gallery.css",
+      "sha256": "e13da7175ced9db6146b311d29a726a949beb81d6d3b68e086c95b640613e06c"
+    },
+    {
+      "path": "design/index.html",
+      "sha256": "81bfac0f1f726c7dc0638aaaf8394c680a6cbe7fbd6182bf3b67c6445217c494"
+    },
+    {
+      "path": "design/proposals/home-approved-colors.html",
+      "sha256": "c9ccff95563ab03dd6f9e5422b5b5770839101e3148f5306cd6e7504514fc562"
+    }
+  ],
+  "verification": "Browser 2026-12-01: five color sources loaded; broken images0, horizontal overflow0; neutral missing value verified. See home-approved-a-colors-qa.json."
+}

@@ -1,0 +1,271 @@
+{
+  "version": 1,
+  "purpose": "Demo di design locale, non dati correnti/API. points è totale visualizzato; racePoints è quota gara.",
+  "team": {
+    "id": "demo-pordenone",
+    "name": "Pordenone",
+    "league": "Generale",
+    "moto": "moto-red"
+  },
+  "circuits": {
+    "malaysia": {
+      "country": "Malaysia",
+      "circuitName": "Sepang International Circuit",
+      "flag": "../assets/flags/my.svg",
+      "outline": "../assets/circuits/slider-sepang.png"
+    },
+    "indonesia": {
+      "country": "Indonesia",
+      "circuitName": "Mandalika International Circuit",
+      "flag": "../assets/flags/id.svg",
+      "outline": "../assets/circuits/slider-mandalika.png"
+    }
+  },
+  "results": [
+    {
+      "id": "demo-izan",
+      "name": "Izan Guevara",
+      "points": 36,
+      "racePoints": 25,
+      "listRank": 1,
+      "helmet": "../assets/design-proposals/helmet-red-demo.png",
+      "badges": [
+        "finished",
+        "chrono"
+      ],
+      "breakdown": {
+        "race": 25,
+        "finish": 1,
+        "pole": 10,
+        "overtakes": 0,
+        "fastest": 0,
+        "crash": 0
+      },
+      "evidence": "R: tour screenshot18 and docs/TOUR.md report 36 = 25+10+1; remaining false flags express this fixture, not a fresh DB read",
+      "flags": {
+        "finishedRace": true,
+        "polePosition": true,
+        "didOvertake": false,
+        "overtakes": 0,
+        "isFastestOfCategory": false,
+        "dittaDemolizioni": false,
+        "injuredRider": false
+      }
+    },
+    {
+      "id": "demo-marco",
+      "name": "Marco Bezzecchi",
+      "points": 32,
+      "racePoints": 25,
+      "listRank": 2,
+      "helmet": "../assets/design-proposals/helmet-blue-demo.png",
+      "badges": [
+        "finished",
+        "overtake"
+      ],
+      "breakdown": {
+        "race": 25,
+        "finish": 1,
+        "pole": 0,
+        "overtakes": 6,
+        "fastest": 0,
+        "crash": 0
+      },
+      "evidence": "P: synthetic demonstration using bonus values shown by Swift; not a verified result of Marco Bezzecchi",
+      "flags": {
+        "finishedRace": true,
+        "polePosition": false,
+        "didOvertake": true,
+        "overtakes": 6,
+        "isFastestOfCategory": false,
+        "dittaDemolizioni": false,
+        "injuredRider": false
+      }
+    }
+  ],
+  "states": [
+    {
+      "id": "upcoming",
+      "label": "Prossimo GP",
+      "inventory": [
+        "15",
+        "17"
+      ],
+      "evidence": "C regole client; P presentazione e dati demo",
+      "next": {
+        "circuit": "malaysia",
+        "status": "upcoming",
+        "editable": true,
+        "timeLabel": "Chiusura tra 1g 59m"
+      },
+      "previous": {
+        "circuit": "indonesia",
+        "calculated": true
+      },
+      "resultsStatus": "ready",
+      "note": "Precedente calcolato: modifica e risultati abilitati."
+    },
+    {
+      "id": "live",
+      "label": "GP in corso",
+      "inventory": [
+        "16",
+        "17"
+      ],
+      "evidence": "C regole client; P presentazione e dati demo",
+      "next": {
+        "circuit": "malaysia",
+        "status": "live",
+        "editable": false,
+        "timeLabel": "GP in corso"
+      },
+      "previous": {
+        "circuit": "indonesia",
+        "calculated": true
+      },
+      "resultsStatus": "ready",
+      "note": "Visualizza lineup in sola lettura; editable=false non disabilita la CTA di visualizzazione."
+    },
+    {
+      "id": "waiting",
+      "label": "Attesa risultati",
+      "inventory": [
+        "15",
+        "17"
+      ],
+      "evidence": "C regole client; P presentazione e dati demo",
+      "next": {
+        "circuit": "malaysia",
+        "status": "upcoming",
+        "editable": false,
+        "timeLabel": "Chiusura tra 1g 59m"
+      },
+      "previous": {
+        "circuit": "indonesia",
+        "calculated": false
+      },
+      "resultsStatus": "waiting",
+      "note": "Modifica e risultati disabilitati finché il precedente non è calcolato."
+    },
+    {
+      "id": "previousAbsent",
+      "label": "Primo GP",
+      "inventory": [
+        "15"
+      ],
+      "evidence": "C regole client; P presentazione e dati demo",
+      "next": {
+        "circuit": "malaysia",
+        "status": "upcoming",
+        "editable": true,
+        "timeLabel": "Chiusura tra 1g 59m"
+      },
+      "previous": null,
+      "resultsStatus": "empty",
+      "note": "Nessun precedente: modifica consentita, nessuna card precedente."
+    },
+    {
+      "id": "empty",
+      "label": "Risultati vuoti",
+      "inventory": [
+        "15",
+        "17"
+      ],
+      "evidence": "C regole client; P presentazione e dati demo",
+      "next": {
+        "circuit": "malaysia",
+        "status": "upcoming",
+        "editable": true,
+        "timeLabel": "Chiusura tra 1g 59m"
+      },
+      "previous": {
+        "circuit": "indonesia",
+        "calculated": true
+      },
+      "resultsStatus": "empty",
+      "note": "Risposta riuscita senza risultati; squadra e calendario esistono."
+    },
+    {
+      "id": "loading",
+      "label": "Caricamento",
+      "inventory": [
+        "15",
+        "16",
+        "17"
+      ],
+      "evidence": "P presentazione caricamento",
+      "next": null,
+      "previous": null,
+      "resultsStatus": "loading",
+      "note": "Placeholder senza azioni calendario; non dedurre calendario vuoto durante caricamento."
+    },
+    {
+      "id": "error",
+      "label": "Errore di caricamento",
+      "inventory": [
+        "15",
+        "16",
+        "17"
+      ],
+      "evidence": "C propagazione errore; P layout/retry",
+      "next": null,
+      "previous": null,
+      "resultsStatus": "error",
+      "note": "Richiesta fallita: Riprova dimostrativo; non trattare come risposta vuota."
+    },
+    {
+      "id": "noCircuit",
+      "label": "Calendario non disponibile",
+      "inventory": [
+        "17"
+      ],
+      "evidence": "C regole client; P presentazione e dati demo",
+      "next": null,
+      "previous": null,
+      "resultsStatus": "empty",
+      "note": "Squadra esistente, entrambi circuiti assenti; nessuna data o CTA lineup sintetica."
+    },
+    {
+      "id": "afterLastGP",
+      "label": "Dopo ultimo GP",
+      "inventory": [
+        "17"
+      ],
+      "evidence": "C regole client; P presentazione e dati demo",
+      "next": null,
+      "previous": {
+        "circuit": "indonesia",
+        "calculated": true
+      },
+      "resultsStatus": "ready",
+      "note": "Nearest assente, precedente calcolato presente: mostra risultati e righe piloti, nessuna CTA modifica."
+    },
+    {
+      "id": "liveCreated",
+      "label": "Squadra creata durante GP",
+      "inventory": [
+        "16",
+        "17"
+      ],
+      "evidence": "R banner nel tour; C condizione e testo Swift; P date dimostrative",
+      "next": {
+        "circuit": "malaysia",
+        "status": "live",
+        "editable": false,
+        "timeLabel": "GP in corso"
+      },
+      "previous": {
+        "circuit": "indonesia",
+        "calculated": true
+      },
+      "resultsStatus": "ready",
+      "note": "Banner da sorgente italiano; demo live con creationDate successiva a scheduled al secondo intero. Visualizza sola lettura resta attiva.",
+      "banner": "Hai creato la squadra durante il weekend di gara. Per il Malaysia GP, riceverai il punteggio del peggior team di questa lega",
+      "temporalFixture": {
+        "scheduled": "2026-10-30T00:00:00Z",
+        "teamCreationDate": "2026-10-30T00:00:01Z",
+        "isCurrentDate": false
+      }
+    }
+  ]
+}

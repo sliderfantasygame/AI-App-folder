@@ -1,0 +1,342 @@
+[
+  {
+    "clientH": 546,
+    "clientW": 320,
+    "height": 740,
+    "large": false,
+    "overflow": [],
+    "scrollH": 752,
+    "scrollW": 320,
+    "state": "upcoming",
+    "targets": [
+      {
+        "h": 48,
+        "label": "Generale",
+        "w": 90
+      },
+      {
+        "h": 48,
+        "label": "Modifica lineup",
+        "w": 278
+      },
+      {
+        "h": 48,
+        "label": "Mostra risultati",
+        "w": 278
+      },
+      {
+        "h": 48,
+        "label": "",
+        "w": 48
+      },
+      {
+        "h": 68,
+        "label": "1\nIzan Guevara\n36,0",
+        "w": 296
+      },
+      {
+        "h": 68,
+        "label": "2\nMarco Bezzecchi\n32,0",
+        "w": 296
+      },
+      {
+        "h": 55,
+        "label": "Home",
+        "w": 62
+      },
+      {
+        "h": 55,
+        "label": "Classifiche",
+        "w": 62
+      },
+      {
+        "h": 55,
+        "label": "Leghe",
+        "w": 62
+      },
+      {
+        "h": 55,
+        "label": "News",
+        "w": 62
+      },
+      {
+        "h": 55,
+        "label": "Impostazioni",
+        "w": 62
+      }
+    ],
+    "width": 320
+  },
+  {
+    "clientH": 650,
+    "clientW": 390,
+    "height": 844,
+    "large": false,
+    "overflow": [],
+    "scrollH": 762,
+    "scrollW": 390,
+    "state": "upcoming",
+    "targets": [
+      {
+        "h": 48,
+        "label": "Generale",
+        "w": 90
+      },
+      {
+        "h": 48,
+        "label": "Modifica lineup",
+        "w": 340
+      },
+      {
+        "h": 48,
+        "label": "Mostra risultati",
+        "w": 340
+      },
+      {
+        "h": 48,
+        "label": "",
+        "w": 48
+      },
+      {
+        "h": 68,
+        "label": "1\nIzan Guevara\n36,0",
+        "w": 358
+      },
+      {
+        "h": 68,
+        "label": "2\nMarco Bezzecchi\n32,0",
+        "w": 358
+      },
+      {
+        "h": 55,
+        "label": "Home",
+        "w": 76
+      },
+      {
+        "h": 55,
+        "label": "Classifiche",
+        "w": 76
+      },
+      {
+        "h": 55,
+        "label": "Leghe",
+        "w": 76
+      },
+      {
+        "h": 55,
+        "label": "News",
+        "w": 76
+      },
+      {
+        "h": 55,
+        "label": "Impostazioni",
+        "w": 76
+      }
+    ],
+    "width": 390
+  },
+  {
+    "clientH": 546,
+    "clientW": 320,
+    "height": 740,
+    "large": true,
+    "overflow": [],
+    "scrollH": 978,
+    "scrollW": 320,
+    "state": "upcoming",
+    "targets": [
+      {
+        "h": 48,
+        "label": "Generale",
+        "w": 90
+      },
+      {
+        "h": 55,
+        "label": "Modifica lineup",
+        "w": 278
+      },
+      {
+        "h": 55,
+        "label": "Mostra risultati",
+        "w": 278
+      },
+      {
+        "h": 48,
+        "label": "",
+        "w": 48
+      },
+      {
+        "h": 120,
+        "label": "1\nIzan Guevara\n36,0",
+        "w": 296
+      },
+      {
+        "h": 120,
+        "label": "2\nMarco Bezzecchi\n32,0",
+        "w": 296
+      },
+      {
+        "h": 55,
+        "label": "Home",
+        "w": 62
+      },
+      {
+        "h": 55,
+        "label": "Classifiche",
+        "w": 62
+      },
+      {
+        "h": 55,
+        "label": "Leghe",
+        "w": 62
+      },
+      {
+        "h": 55,
+        "label": "News",
+        "w": 62
+      },
+      {
+        "h": 55,
+        "label": "Impostazioni",
+        "w": 62
+      }
+    ],
+    "width": 320
+  },
+  {
+    "clientH": 650,
+    "clientW": 390,
+    "height": 844,
+    "large": true,
+    "overflow": [],
+    "scrollH": 852,
+    "scrollW": 390,
+    "state": "upcoming",
+    "targets": [
+      {
+        "h": 48,
+        "label": "Generale",
+        "w": 90
+      },
+      {
+        "h": 55,
+        "label": "Modifica lineup",
+        "w": 340
+      },
+      {
+        "h": 55,
+        "label": "Mostra risultati",
+        "w": 340
+      },
+      {
+        "h": 48,
+        "label": "",
+        "w": 48
+      },
+      {
+        "h": 80,
+        "label": "1\nIzan Guevara\n36,0",
+        "w": 358
+      },
+      {
+        "h": 80,
+        "label": "2\nMarco Bezzecchi\n32,0",
+        "w": 358
+      },
+      {
+        "h": 55,
+        "label": "Home",
+        "w": 76
+      },
+      {
+        "h": 55,
+        "label": "Classifiche",
+        "w": 76
+      },
+      {
+        "h": 55,
+        "label": "Leghe",
+        "w": 76
+      },
+      {
+        "h": 55,
+        "label": "News",
+        "w": 76
+      },
+      {
+        "h": 55,
+        "label": "Impostazioni",
+        "w": 76
+      }
+    ],
+    "width": 390
+  },
+  {
+    "clientH": 762,
+    "clientW": 430,
+    "height": 956,
+    "large": true,
+    "overflow": [],
+    "scrollH": 852,
+    "scrollW": 430,
+    "state": "upcoming",
+    "targets": [
+      {
+        "h": 48,
+        "label": "Generale",
+        "w": 90
+      },
+      {
+        "h": 55,
+        "label": "Modifica lineup",
+        "w": 380
+      },
+      {
+        "h": 55,
+        "label": "Mostra risultati",
+        "w": 380
+      },
+      {
+        "h": 48,
+        "label": "",
+        "w": 48
+      },
+      {
+        "h": 80,
+        "label": "1\nIzan Guevara\n36,0",
+        "w": 398
+      },
+      {
+        "h": 80,
+        "label": "2\nMarco Bezzecchi\n32,0",
+        "w": 398
+      },
+      {
+        "h": 55,
+        "label": "Home",
+        "w": 82
+      },
+      {
+        "h": 55,
+        "label": "Classifiche",
+        "w": 82
+      },
+      {
+        "h": 55,
+        "label": "Leghe",
+        "w": 82
+      },
+      {
+        "h": 55,
+        "label": "News",
+        "w": 82
+      },
+      {
+        "h": 55,
+        "label": "Impostazioni",
+        "w": 82
+      }
+    ],
+    "width": 430
+  }
+]

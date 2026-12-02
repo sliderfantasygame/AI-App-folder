@@ -1,0 +1,20 @@
+[
+  {
+    "state": "edit",
+    "width": 320,
+    "large": true,
+    "scrollTop": 644,
+    "maxScroll": 644,
+    "lastBottom": 514.140045,
+    "footerTop": 514.140015
+  },
+  {
+    "footerTop": 574.8200073242188,
+    "large": true,
+    "lastBottom": 574.8199462890625,
+    "maxScroll": 1294,
+    "scrollTop": 1294,
+    "state": "statsDemo",
+    "width": 320
+  }
+]

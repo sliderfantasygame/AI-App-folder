@@ -1,0 +1,32 @@
+{
+  "status": "blue-motorcycle-direction-approved-garage-revision",
+  "date": "2026-11-30",
+  "origin": "Generated with built-in imagegen for Slider; fictional unbranded sport motorcycle, no rider",
+  "master": "assets/design-proposals/moto-sport-v1/moto-blue.png",
+  "sha256": "a1e9f25a1fff4a3b2bab174798f7c88acf23bc94fc57b69c5cacc06850cb7cc9",
+  "bytes": 1952002,
+  "logicalId": "moto-blue",
+  "preserveExistingIds": [
+    "moto-red",
+    "moto-blue",
+    "moto-green",
+    "moto-orange",
+    "moto-yellow"
+  ],
+  "pending": "Remaining four motorcycle paint variants are not included; garage revision requested by founder; Flutter not authorized.",
+  "proposalFiles": [
+    {
+      "path": "design/proposals/moto-sport-v1.html",
+      "sha256": "4414280b355cdd007390289b1907103ee5c67f222d43f41ba0fd374193a27b67"
+    },
+    {
+      "path": "design/proposals/moto-sport-v1.js",
+      "sha256": "58753bccfb86d4c80d97bbe9ba26ea13c5e6d03ef8541330f48c5ad57aa30363"
+    }
+  ],
+  "garage": {
+    "path": "assets/design-proposals/moto-sport-v1/home-garage-v1.png",
+    "sha256": "9823e594f0c1c52bbdee5a2cd47b86fa6cd64b17537804c30c449e978258ff93",
+    "origin": "Built-in imagegen; empty fictional garage background; no motorcycles, people or brands"
+  }
+}

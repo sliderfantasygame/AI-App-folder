@@ -1,0 +1,1005 @@
+{
+  "version": "group5-r1",
+  "purpose": "Design locale; nessun servizio remoto, invio o eliminazione reale. Dati demo salvo fonti indicate.",
+  "user": {
+    "id": "demo-user",
+    "profileImage": null
+  },
+  "leagues": [
+    {
+      "id": "friends",
+      "name": "Amici del paddock",
+      "adminUserId": "demo-user"
+    },
+    {
+      "id": "general",
+      "name": "Generale",
+      "adminUserId": "other-admin"
+    },
+    {
+      "id": "member",
+      "name": "Moto Club",
+      "adminUserId": "another-admin"
+    }
+  ],
+  "teams": [
+    {
+      "id": "pordenone-friends",
+      "name": "Pordenone",
+      "userId": "demo-user",
+      "leagueId": "friends",
+      "image": "../../assets/design-proposals/team-mountain-demo.png",
+      "moto": "moto-red"
+    },
+    {
+      "id": "pordenone-general",
+      "name": "Pordenone",
+      "userId": "demo-user",
+      "leagueId": "general",
+      "image": "../../assets/design-proposals/team-mountain-demo.png",
+      "moto": "moto-blue"
+    },
+    {
+      "id": "apex",
+      "name": "Apex Racing",
+      "userId": "demo-other",
+      "leagueId": "friends",
+      "image": null,
+      "moto": "moto-green"
+    }
+  ],
+  "news": [
+    {
+      "id": "demo-article",
+      "title": "Articolo dimostrativo MotoGP",
+      "url": null,
+      "image": null,
+      "evidence": "P: segnaposto editoriale; non attribuito a un articolo pubblicato"
+    }
+  ],
+  "feedUrl": "https://it.motorsport.com/rss/motogp/news/",
+  "links": {
+    "rules": "https://slidergameapp.com/index.php/regolamento/",
+    "privacy": "https://slidergameapp.com/index.php/privacy-policy/",
+    "terms": "https://slidergameapp.com/index.php/termini-e-condizioni/",
+    "login": "../group4/index.html?state=login"
+  },
+  "legalContent": {
+    "status": "retrieved",
+    "sourceDirectory": "../../docs/design-local/group5-sources",
+    "files": {
+      "rules": "regolamento.content.html",
+      "privacy": "privacy-policy.content.html",
+      "terms": "termini-e-condizioni.content.html"
+    },
+    "note": "Contenuti reali HTTP200 recuperati dal coordinatore; provenance.json contiene URL e SHA256. Nessuna riscrittura normativa."
+  },
+  "feedback": {
+    "recipient": "sliderfantasygame@gmail.com",
+    "subject": "Feedback Slider",
+    "body": "",
+    "systemComposer": true,
+    "sendEnabledInPreview": false
+  },
+  "credits": [
+    {
+      "creatorName": "Motorcycle icons created by Mayor Icons - Flaticon",
+      "imageName": "motorcycle",
+      "evidence": "C: CreditsView.swift"
+    },
+    {
+      "creatorName": "Stopwatch icons created by fjstudio - Flaticon",
+      "imageName": "chrono",
+      "evidence": "C: CreditsView.swift"
+    },
+    {
+      "creatorName": "Bomb icons created by Freepik - Flaticon",
+      "imageName": "crash",
+      "evidence": "C: CreditsView.swift"
+    },
+    {
+      "creatorName": "Finish flag icons created by Icon mania - Flaticon",
+      "imageName": "finished",
+      "evidence": "C: CreditsView.swift"
+    },
+    {
+      "creatorName": "Plus icons created by kliwir art - Flaticon",
+      "imageName": "injured",
+      "evidence": "C: CreditsView.swift"
+    },
+    {
+      "creatorName": "Overtake icons created by SyafriStudio - Flaticon",
+      "imageName": "overtake",
+      "evidence": "C: CreditsView.swift"
+    },
+    {
+      "creatorName": "Helmet icons created by Ayub Irawan - Flaticon",
+      "imageName": "red-helmet",
+      "evidence": "C: CreditsView.swift"
+    },
+    {
+      "creatorName": "Motorcycle icons created by photo3idea_studio - Flaticon",
+      "imageName": "moto-red",
+      "evidence": "C: CreditsView.swift"
+    },
+    {
+      "creatorName": "Moto racer icons created by Freepik - Flaticon",
+      "imageName": "racer-blue",
+      "evidence": "C: CreditsView.swift"
+    },
+    {
+      "creatorName": "Arrows icons created by hqrloveq - Flaticon",
+      "imageName": "arrow-down",
+      "evidence": "C: CreditsView.swift"
+    },
+    {
+      "creatorName": "Arrows icons created by hqrloveq - Flaticon",
+      "imageName": "arrow-up",
+      "evidence": "C: CreditsView.swift"
+    },
+    {
+      "creatorName": "Equality icons created by riajulislam - Flaticon",
+      "imageName": "equal",
+      "evidence": "C: CreditsView.swift"
+    },
+    {
+      "creatorName": "Trophy icons created by Andrean Prabowo - Flaticon",
+      "imageName": "trophy",
+      "evidence": "C: CreditsView.swift"
+    },
+    {
+      "creatorName": "Finish flag icon by yut1655 - Freepik",
+      "imageName": "finish-flag",
+      "evidence": "C: CreditsView.swift"
+    },
+    {
+      "creatorName": "User icons created by Freepik - Flaticon",
+      "imageName": "multiple-users-silhouette",
+      "evidence": "C: CreditsView.swift"
+    },
+    {
+      "creatorName": "Settings icons created by Freepik - Flaticon",
+      "imageName": "mechanical-gears",
+      "evidence": "C: CreditsView.swift"
+    },
+    {
+      "creatorName": "Premium quality icons created by Anggara - Flaticon",
+      "imageName": "crown",
+      "evidence": "C: CreditsView.swift"
+    },
+    {
+      "creatorName": "Road race, street top view in cartoon style by sombrecanari908836 - Vecteezy",
+      "imageName": "track",
+      "evidence": "C: CreditsView.swift"
+    },
+    {
+      "creatorName": "Garage background, building for a car to keep by Vikivector - Adobe Stock",
+      "imageName": "garage",
+      "evidence": "C: CreditsView.swift"
+    },
+    {
+      "creatorName": "Hourglass icons created by Andrean Prabowo - Flaticon",
+      "imageName": "hourglass",
+      "evidence": "C: CreditsView.swift"
+    },
+    {
+      "creatorName": "Pencil icons created by riajulislam - Flaticon",
+      "imageName": "edit-photo",
+      "evidence": "C: CreditsView.swift"
+    },
+    {
+      "creatorName": "Logout icons created by SumberRejeki - Flaticon",
+      "imageName": "logout",
+      "evidence": "C: CreditsView.swift"
+    },
+    {
+      "creatorName": "Plus icons created by Freepik - Flaticon",
+      "imageName": "plus",
+      "evidence": "C: CreditsView.swift"
+    },
+    {
+      "creatorName": "Helmet icons created by Freepik - Flaticon",
+      "imageName": "pro-pic",
+      "evidence": "C: CreditsView.swift"
+    },
+    {
+      "creatorName": "Warning icons created by Freepik - Flaticon",
+      "imageName": "warning",
+      "evidence": "C: CreditsView.swift"
+    },
+    {
+      "creatorName": "Crown icons created by zky.icon - Flaticon",
+      "imageName": "black-crown",
+      "evidence": "C: CreditsView.swift"
+    },
+    {
+      "creatorName": "Podium icons created by Vectors Market - Flaticon",
+      "imageName": "podium",
+      "evidence": "C: CreditsView.swift"
+    }
+  ],
+  "motorcycles": [
+    {
+      "id": "moto-red",
+      "label": "Rossa",
+      "asset": "../../assets/native/moto-red.png"
+    },
+    {
+      "id": "moto-blue",
+      "label": "Blu",
+      "asset": "../../assets/native/moto-blue.png"
+    },
+    {
+      "id": "moto-green",
+      "label": "Verde",
+      "asset": "../../assets/native/moto-green.png"
+    },
+    {
+      "id": "moto-orange",
+      "label": "Arancione",
+      "asset": "../../assets/native/moto-orange.png"
+    },
+    {
+      "id": "moto-yellow",
+      "label": "Gialla",
+      "asset": "../../assets/native/moto-yellow.png"
+    }
+  ],
+  "validators": {
+    "names": {
+      "min": 6,
+      "max": 20,
+      "forbiddenCharacters": "!@#$%^&*()-_=+[{]}|;:'\",<.>/?",
+      "blockedSubstrings": [
+        "bestemmia",
+        "dio",
+        "gesù",
+        "gesu",
+        "cristo",
+        "madonna",
+        "santo",
+        "cazzo",
+        "stronzo",
+        "merda",
+        "figa",
+        "puttana",
+        "troia",
+        "bastardo",
+        "bastarda",
+        "porco",
+        "cagna",
+        "gay",
+        "lesbica",
+        "frocio",
+        "sfigato",
+        "schifoso",
+        "stupido",
+        "idiota",
+        "deficiente",
+        "imbecille",
+        "zoccola",
+        "bugiardo",
+        "infame",
+        "cretino",
+        "merdoso",
+        "coglione",
+        "vaffanculo",
+        "ucciditi",
+        "suicidio",
+        "rape",
+        "testa di cazzo",
+        "cazzone",
+        "fanculo",
+        "stronza",
+        "slider"
+      ],
+      "emojiScalarRanges": [
+        [
+          128512,
+          128591
+        ],
+        [
+          127744,
+          128511
+        ],
+        [
+          128640,
+          128767
+        ],
+        [
+          128768,
+          128895
+        ],
+        [
+          129280,
+          129535
+        ],
+        [
+          128896,
+          129023
+        ],
+        [
+          9728,
+          9983
+        ],
+        [
+          9984,
+          10175
+        ]
+      ]
+    },
+    "imageMaxBytes": 5242880
+  },
+  "states": [
+    {
+      "id": "news",
+      "label": "News",
+      "view": "news",
+      "inventory": [
+        "25"
+      ],
+      "status": "ready",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo"
+    },
+    {
+      "id": "newsLoading",
+      "label": "Caricamento notizie",
+      "view": "news",
+      "inventory": [
+        "25"
+      ],
+      "status": "loading",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo"
+    },
+    {
+      "id": "newsEmpty",
+      "label": "Nessuna notizia",
+      "view": "news",
+      "inventory": [
+        "25"
+      ],
+      "status": "empty",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo"
+    },
+    {
+      "id": "newsError",
+      "label": "Errore feed",
+      "view": "news",
+      "inventory": [
+        "25"
+      ],
+      "status": "error",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "message": "Impossibile caricare le notizie.",
+      "proposal": "P: Swift registra errore di parsing senza alert; retry esplicito proposto"
+    },
+    {
+      "id": "article",
+      "label": "Articolo esterno",
+      "view": "web",
+      "inventory": [
+        "26"
+      ],
+      "status": "ready",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "contentKey": "article",
+      "articleId": "demo-article",
+      "proposal": "Contenitore illustrativo; testo e consenso appartengono all’editore"
+    },
+    {
+      "id": "articleLoading",
+      "label": "Articolo in caricamento",
+      "view": "web",
+      "inventory": [
+        "26"
+      ],
+      "status": "loading",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "contentKey": "article"
+    },
+    {
+      "id": "articleError",
+      "label": "Articolo non disponibile",
+      "view": "web",
+      "inventory": [
+        "26"
+      ],
+      "status": "error",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "contentKey": "article",
+      "proposal": "P: gestione errore web esplicita"
+    },
+    {
+      "id": "settings",
+      "label": "Impostazioni",
+      "view": "settings",
+      "inventory": [
+        "27"
+      ],
+      "status": "ready",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo"
+    },
+    {
+      "id": "settingsLoading",
+      "label": "Profilo in caricamento",
+      "view": "settings",
+      "inventory": [
+        "27"
+      ],
+      "status": "loading",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo"
+    },
+    {
+      "id": "settingsError",
+      "label": "Errore profilo",
+      "view": "settings",
+      "inventory": [
+        "27"
+      ],
+      "status": "error",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "message": "Si è verificato un errore"
+    },
+    {
+      "id": "profilePhoto",
+      "label": "Foto profilo · sistema",
+      "view": "settings",
+      "inventory": [
+        "27"
+      ],
+      "status": "photoPicker",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "photoContext": "profile"
+    },
+    {
+      "id": "profilePhotoDenied",
+      "label": "Foto profilo · permesso negato",
+      "view": "settings",
+      "inventory": [
+        "27"
+      ],
+      "status": "permissionDenied",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "photoContext": "profile"
+    },
+    {
+      "id": "profilePhotoSaving",
+      "label": "Aggiornamento foto profilo",
+      "view": "settings",
+      "inventory": [
+        "27"
+      ],
+      "status": "saving",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo"
+    },
+    {
+      "id": "profilePhotoError",
+      "label": "Errore aggiornamento foto",
+      "view": "settings",
+      "inventory": [
+        "27"
+      ],
+      "status": "error",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "message": "Errore nell'aggiornamento dell'immagine del profilo"
+    },
+    {
+      "id": "myTeams",
+      "label": "Le mie squadre",
+      "view": "myTeams",
+      "inventory": [
+        "28"
+      ],
+      "status": "ready",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo"
+    },
+    {
+      "id": "myTeamsEmpty",
+      "label": "Mie squadre vuote",
+      "view": "myTeams",
+      "inventory": [
+        "28"
+      ],
+      "status": "empty",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo"
+    },
+    {
+      "id": "myTeamsLoading",
+      "label": "Caricamento mie squadre",
+      "view": "myTeams",
+      "inventory": [
+        "28"
+      ],
+      "status": "loading",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo"
+    },
+    {
+      "id": "myTeamSwipe",
+      "label": "Mia squadra · elimina",
+      "view": "myTeams",
+      "inventory": [
+        "28"
+      ],
+      "status": "swipe",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "teamId": "pordenone-friends"
+    },
+    {
+      "id": "editTeam",
+      "label": "Modifica squadra",
+      "view": "editTeam",
+      "inventory": [
+        "29"
+      ],
+      "status": "ready",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "teamId": "pordenone-friends",
+      "fields": {
+        "teamName": "Pordenone"
+      },
+      "message": null
+    },
+    {
+      "id": "editNoChanges",
+      "label": "Nessuna modifica",
+      "view": "editTeam",
+      "inventory": [
+        "29"
+      ],
+      "status": "noChanges",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "teamId": "pordenone-friends",
+      "fields": {
+        "teamName": "Pordenone"
+      },
+      "message": "Non sono state rilevate modifiche"
+    },
+    {
+      "id": "editInvalidName",
+      "label": "Nome non valido",
+      "view": "editTeam",
+      "inventory": [
+        "29"
+      ],
+      "status": "invalid",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "teamId": "pordenone-friends",
+      "fields": {
+        "teamName": "Pordenone"
+      },
+      "message": "Il nome deve contenere da 6 a 20 caratteri."
+    },
+    {
+      "id": "editImageTooLarge",
+      "label": "Immagine troppo grande",
+      "view": "editTeam",
+      "inventory": [
+        "29"
+      ],
+      "status": "imageTooLarge",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "teamId": "pordenone-friends",
+      "fields": {
+        "teamName": "Pordenone"
+      },
+      "message": "L'immagine che hai scelto è superiore al limite di 5 MB. Scegline un'altra"
+    },
+    {
+      "id": "editSaving",
+      "label": "Modifica in corso",
+      "view": "editTeam",
+      "inventory": [
+        "29"
+      ],
+      "status": "saving",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "teamId": "pordenone-friends",
+      "fields": {
+        "teamName": "Pordenone"
+      },
+      "message": null
+    },
+    {
+      "id": "editError",
+      "label": "Modifica non riuscita",
+      "view": "editTeam",
+      "inventory": [
+        "29"
+      ],
+      "status": "error",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "teamId": "pordenone-friends",
+      "fields": {
+        "teamName": "Pordenone"
+      },
+      "message": "Modifica del team non riuscita"
+    },
+    {
+      "id": "editUnknown",
+      "label": "Esito modifica incerto",
+      "view": "editTeam",
+      "inventory": [
+        "29"
+      ],
+      "status": "unknown",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "teamId": "pordenone-friends",
+      "fields": {
+        "teamName": "Pordenone"
+      },
+      "message": "Esito non verificato. Controlla i dati prima di riprovare."
+    },
+    {
+      "id": "teamPhoto",
+      "label": "Foto squadra · sistema",
+      "view": "editTeam",
+      "inventory": [
+        "29"
+      ],
+      "status": "photoPicker",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "teamId": "pordenone-friends",
+      "photoContext": "team"
+    },
+    {
+      "id": "motoSheet",
+      "label": "Colore moto",
+      "view": "motoSheet",
+      "inventory": [
+        "30"
+      ],
+      "status": "ready",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "teamId": "pordenone-friends",
+      "selectedMoto": "moto-red",
+      "returnView": "editTeam"
+    },
+    {
+      "id": "editSuccess",
+      "label": "Modifica confermata · ritorno",
+      "view": "settings",
+      "inventory": [
+        "27",
+        "29"
+      ],
+      "status": "success",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "message": "Modifica confermata nella simulazione.",
+      "proposal": "P: messaggio di esito; Swift pop due livelli"
+    },
+    {
+      "id": "manageLeagues",
+      "label": "Gestisci leghe",
+      "view": "manageLeagues",
+      "inventory": [
+        "31"
+      ],
+      "status": "ready",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo"
+    },
+    {
+      "id": "leagueMemberDenied",
+      "label": "Lega membro · accesso negato",
+      "view": "manageLeagues",
+      "inventory": [
+        "31"
+      ],
+      "status": "forbidden",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "leagueId": "general",
+      "message": "Solo l'admin di questa lega può eseguire azioni"
+    },
+    {
+      "id": "leagueSwipe",
+      "label": "Lega amministrata · elimina",
+      "view": "manageLeagues",
+      "inventory": [
+        "31"
+      ],
+      "status": "swipe",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "leagueId": "friends"
+    },
+    {
+      "id": "manageLeaguesEmpty",
+      "label": "Nessuna lega",
+      "view": "manageLeagues",
+      "inventory": [
+        "31"
+      ],
+      "status": "empty",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "proposal": "P: source ingresso settings no-op se nessuna lega"
+    },
+    {
+      "id": "adminTeams",
+      "label": "Squadre amministrate",
+      "view": "adminTeams",
+      "inventory": [
+        "32"
+      ],
+      "status": "ready",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "leagueId": "friends",
+      "message": null
+    },
+    {
+      "id": "adminTeamsLoading",
+      "label": "Caricamento squadre",
+      "view": "adminTeams",
+      "inventory": [
+        "32"
+      ],
+      "status": "loading",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "leagueId": "friends",
+      "message": null
+    },
+    {
+      "id": "adminTeamsEmpty",
+      "label": "Lega senza squadre",
+      "view": "adminTeams",
+      "inventory": [
+        "32"
+      ],
+      "status": "empty",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "leagueId": "friends",
+      "message": null
+    },
+    {
+      "id": "adminTeamsError",
+      "label": "Errore squadre",
+      "view": "adminTeams",
+      "inventory": [
+        "32"
+      ],
+      "status": "error",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "leagueId": "friends",
+      "message": "Errore nel recupero dei team"
+    },
+    {
+      "id": "adminTeamSwipe",
+      "label": "Squadra amministrata · elimina",
+      "view": "adminTeams",
+      "inventory": [
+        "32"
+      ],
+      "status": "swipe",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "leagueId": "friends",
+      "teamId": "apex"
+    },
+    {
+      "id": "teamDeleting",
+      "label": "Eliminazione in corso · team",
+      "view": "myTeams",
+      "inventory": [
+        "28"
+      ],
+      "status": "deleting",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "teamId": "pordenone-friends",
+      "leagueId": "friends",
+      "proposal": "P: esito esplicito, nessuna eliminazione reale; rollback Swift soltanto su throw"
+    },
+    {
+      "id": "teamDeleteError",
+      "label": "Eliminazione non riuscita · team",
+      "view": "myTeams",
+      "inventory": [
+        "28"
+      ],
+      "status": "deleteError",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "teamId": "pordenone-friends",
+      "leagueId": "friends",
+      "proposal": "P: esito esplicito, nessuna eliminazione reale; rollback Swift soltanto su throw"
+    },
+    {
+      "id": "teamDeleteUnknown",
+      "label": "Esito eliminazione incerto · team",
+      "view": "myTeams",
+      "inventory": [
+        "28"
+      ],
+      "status": "deleteUnknown",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "teamId": "pordenone-friends",
+      "leagueId": "friends",
+      "proposal": "P: esito esplicito, nessuna eliminazione reale; rollback Swift soltanto su throw"
+    },
+    {
+      "id": "leagueDeleting",
+      "label": "Eliminazione in corso · league",
+      "view": "manageLeagues",
+      "inventory": [
+        "31"
+      ],
+      "status": "deleting",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "teamId": "pordenone-friends",
+      "leagueId": "friends",
+      "proposal": "P: esito esplicito, nessuna eliminazione reale; rollback Swift soltanto su throw"
+    },
+    {
+      "id": "leagueDeleteError",
+      "label": "Eliminazione non riuscita · league",
+      "view": "manageLeagues",
+      "inventory": [
+        "31"
+      ],
+      "status": "deleteError",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "teamId": "pordenone-friends",
+      "leagueId": "friends",
+      "proposal": "P: esito esplicito, nessuna eliminazione reale; rollback Swift soltanto su throw"
+    },
+    {
+      "id": "leagueDeleteUnknown",
+      "label": "Esito eliminazione incerto · league",
+      "view": "manageLeagues",
+      "inventory": [
+        "31"
+      ],
+      "status": "deleteUnknown",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "teamId": "pordenone-friends",
+      "leagueId": "friends",
+      "proposal": "P: esito esplicito, nessuna eliminazione reale; rollback Swift soltanto su throw"
+    },
+    {
+      "id": "info",
+      "label": "Informazioni",
+      "view": "info",
+      "inventory": [
+        "33"
+      ],
+      "status": "ready",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo"
+    },
+    {
+      "id": "credits",
+      "label": "Crediti risorse",
+      "view": "credits",
+      "inventory": [
+        "34"
+      ],
+      "status": "ready",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo"
+    },
+    {
+      "id": "rules",
+      "label": "Regolamento",
+      "view": "web",
+      "inventory": [
+        "35"
+      ],
+      "status": "ready",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "contentKey": "rules"
+    },
+    {
+      "id": "privacy",
+      "label": "Privacy policy",
+      "view": "web",
+      "inventory": [
+        "35"
+      ],
+      "status": "ready",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "contentKey": "privacy"
+    },
+    {
+      "id": "terms",
+      "label": "Termini e condizioni",
+      "view": "web",
+      "inventory": [
+        "35"
+      ],
+      "status": "ready",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "contentKey": "terms"
+    },
+    {
+      "id": "legalLoading",
+      "label": "Contenuto legale · caricamento",
+      "view": "web",
+      "inventory": [
+        "35"
+      ],
+      "status": "loading",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "contentKey": "privacy"
+    },
+    {
+      "id": "legalError",
+      "label": "Contenuto legale non disponibile",
+      "view": "web",
+      "inventory": [
+        "35"
+      ],
+      "status": "error",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "contentKey": "privacy",
+      "proposal": "P: errore web e retry espliciti"
+    },
+    {
+      "id": "feedback",
+      "label": "Feedback · Mail sistema",
+      "view": "feedback",
+      "inventory": [
+        "36"
+      ],
+      "status": "ready",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo"
+    },
+    {
+      "id": "feedbackUnavailable",
+      "label": "Mail non disponibile",
+      "view": "feedback",
+      "inventory": [
+        "36"
+      ],
+      "status": "unavailable",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "message": "Non hai configurato un account email sul tuo dispositivo o non hai l'app Mail installata"
+    },
+    {
+      "id": "logoutLoading",
+      "label": "Uscita in corso",
+      "view": "logout",
+      "inventory": [
+        "27"
+      ],
+      "status": "loading",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo"
+    },
+    {
+      "id": "logoutError",
+      "label": "Uscita non riuscita",
+      "view": "logout",
+      "inventory": [
+        "27"
+      ],
+      "status": "error",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "message": "Si è verificato un errore"
+    },
+    {
+      "id": "deleteAccount",
+      "label": "Elimina account · conferma",
+      "view": "deleteAccount",
+      "inventory": [
+        "33"
+      ],
+      "status": "confirm",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "message": "Sei sicuro di voler cancellare il tuo account? Non potrai più recuperarlo",
+      "cancelLabel": "Cancella",
+      "confirmLabel": "Sono sicuro"
+    },
+    {
+      "id": "deleteAccountLoading",
+      "label": "Eliminazione account in corso",
+      "view": "deleteAccount",
+      "inventory": [
+        "33"
+      ],
+      "status": "loading",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo"
+    },
+    {
+      "id": "deleteAccountError",
+      "label": "Errore eliminazione account",
+      "view": "deleteAccount",
+      "inventory": [
+        "33"
+      ],
+      "status": "error",
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "message": "Problemi durante l'eliminazione dell'account"
+    }
+  ]
+}

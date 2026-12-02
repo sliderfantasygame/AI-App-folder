@@ -1,0 +1,674 @@
+[
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "login",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "loginKeyboard",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "signup",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "signupKeyboard",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "recoverySuccess",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "verifyEmailSent",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "appleSystem",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "chooseLeagueStarted",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "createLeagueFromLeagues",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "joinLeagueOnboarding",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "createTeam",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "createTeamKeyboard",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "photoPicker",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "updateRequired",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "login",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "loginKeyboard",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "signup",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "signupKeyboard",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "recoverySuccess",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "verifyEmailSent",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "appleSystem",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "chooseLeagueStarted",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "createLeagueFromLeagues",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "joinLeagueOnboarding",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "createTeam",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "createTeamKeyboard",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "photoPicker",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "updateRequired",
+    "width": 320
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "login",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "loginKeyboard",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "signup",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "signupKeyboard",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "recoverySuccess",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "verifyEmailSent",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "appleSystem",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "chooseLeagueStarted",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "createLeagueFromLeagues",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "joinLeagueOnboarding",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "createTeam",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "createTeamKeyboard",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "photoPicker",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "updateRequired",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "login",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "loginKeyboard",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "signup",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "signupKeyboard",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "recoverySuccess",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "verifyEmailSent",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "appleSystem",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "chooseLeagueStarted",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "createLeagueFromLeagues",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "joinLeagueOnboarding",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "createTeam",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "createTeamKeyboard",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "photoPicker",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "updateRequired",
+    "width": 390
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "login",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "loginKeyboard",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "signup",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "signupKeyboard",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "recoverySuccess",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "verifyEmailSent",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "appleSystem",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "chooseLeagueStarted",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "createLeagueFromLeagues",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "joinLeagueOnboarding",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "createTeam",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "createTeamKeyboard",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "photoPicker",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "large": false,
+    "overflow": 0,
+    "small": [],
+    "state": "updateRequired",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "login",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "loginKeyboard",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "signup",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "signupKeyboard",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "recoverySuccess",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "verifyEmailSent",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "appleSystem",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "chooseLeagueStarted",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "createLeagueFromLeagues",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "joinLeagueOnboarding",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "createTeam",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "createTeamKeyboard",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "photoPicker",
+    "width": 430
+  },
+  {
+    "broken": 0,
+    "large": true,
+    "overflow": 0,
+    "small": [],
+    "state": "updateRequired",
+    "width": 430
+  }
+]

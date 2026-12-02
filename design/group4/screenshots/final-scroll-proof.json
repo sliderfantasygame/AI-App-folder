@@ -1,0 +1,20 @@
+[
+  {
+    "footerTop": 440.3399963378906,
+    "large": true,
+    "lastBottom": 440.3399963378906,
+    "maxScroll": 536,
+    "scrollTop": 536,
+    "state": "createTeamKeyboard",
+    "width": 320
+  },
+  {
+    "footerTop": 440.3399963378906,
+    "large": true,
+    "lastBottom": 440.3399658203125,
+    "maxScroll": 410,
+    "scrollTop": 410,
+    "state": "signupKeyboard",
+    "width": 320
+  }
+]

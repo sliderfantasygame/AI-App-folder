@@ -1,0 +1,29 @@
+[
+  {
+    "page": "privacy-policy",
+    "url": "https://slidergameapp.com/index.php/privacy-policy/",
+    "status": 200,
+    "bytes": 95625,
+    "sha256": "521608bf2f7d46269cbc5e5f216d89a341990cdf9dcc434a2278c2080b50710a",
+    "snapshotDate": "2026-11-23",
+    "use": "Read-only source snapshot; preview uses sanitized content without rewriting clauses."
+  },
+  {
+    "page": "termini-e-condizioni",
+    "url": "https://slidergameapp.com/index.php/termini-e-condizioni/",
+    "status": 200,
+    "bytes": 92569,
+    "sha256": "b3becba0cc1c4b4c924fc8e64c234c33910b85098f5f7fb79ca974bdfb1ff232",
+    "snapshotDate": "2026-11-23",
+    "use": "Read-only source snapshot; preview uses sanitized content without rewriting clauses."
+  },
+  {
+    "page": "regolamento",
+    "url": "https://slidergameapp.com/index.php/regolamento/",
+    "status": 200,
+    "bytes": 93288,
+    "sha256": "34ec7feed5c1a81111877446f75727e943bcd26a94b29a220547a62789c298e1",
+    "snapshotDate": "2026-11-23",
+    "use": "Read-only source snapshot; preview uses sanitized content without rewriting clauses."
+  }
+]

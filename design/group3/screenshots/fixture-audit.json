@@ -1,0 +1,34 @@
+{
+  "scenarios": 26,
+  "teamTotals": {
+    "apex": 111,
+    "pordenone": 101,
+    "pordenone-friends": 101
+  },
+  "winnerTruthTable": [
+    {
+      "case": "positive",
+      "matchesExpected": true
+    },
+    {
+      "case": "hasOwnScoreFalse",
+      "matchesExpected": true
+    },
+    {
+      "case": "firstRowIsSeasonEndedFalse",
+      "matchesExpected": true
+    },
+    {
+      "case": "ownScoreIsWinnerTeamFalse",
+      "matchesExpected": true
+    },
+    {
+      "case": "refetchedTeamIsWinnerTeamFalse",
+      "matchesExpected": true
+    },
+    {
+      "case": "userScoreNull",
+      "matchesExpected": true
+    }
+  ]
+}

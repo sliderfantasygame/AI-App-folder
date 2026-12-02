@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-02",
+  "tool": "image_gen built-in",
+  "master": "assets/design-proposals/moto-sport-v1/moto-blue.png",
+  "items": [
+    {
+      "id": "moto-red",
+      "colour": "red",
+      "source": "/Users/stefano/.codex/generated_images/01a188ca-293c-7741-a3c4-59631b4b9abe/exec-02f591dc-0d2a-4556-8724-92808110f848.png",
+      "prompt": "Use case: precise-object-edit. Input image is the exact EDIT TARGET, the approved Slider blue sport motorcycle without rider. Create its RED paint variant. Change ONLY the blue painted fairings, tank, tail and blue wheel pinstripes to rich glossy red. Preserve the identical motorcycle geometry, orientation, camera, crop, dimensions, white and silver graphics, black seat/tires, metal components, lighting and highlights. No rider, no text, no logo, no added objects. Preserve transparent background and clean alpha edges. This is a colourway of the SAME asset, not a redesigned motorcycle."
+    },
+    {
+      "id": "moto-green",
+      "colour": "green",
+      "source": "/Users/stefano/.codex/generated_images/01a188ca-293c-7741-a3c4-59631b4b9abe/exec-b8f416ed-52dc-42c8-a29c-4c59cbd3c99e.png",
+      "prompt": "Use case: precise-object-edit. Input image is the exact EDIT TARGET, the approved Slider blue sport motorcycle without rider. Create its GREEN paint variant. Change ONLY the blue painted fairings, tank, tail and blue wheel pinstripes to rich glossy green. Preserve the identical motorcycle geometry, orientation, camera, crop, dimensions, white and silver graphics, black seat/tires, metal components, lighting and highlights. No rider, no text, no logo, no added objects. Preserve transparent background and clean alpha edges. This is a colourway of the SAME asset, not a redesigned motorcycle."
+    },
+    {
+      "id": "moto-orange",
+      "colour": "orange",
+      "source": "/Users/stefano/.codex/generated_images/01a188ca-293c-7741-a3c4-59631b4b9abe/exec-4df4353e-7956-4b28-ad80-943fa161e9d4.png",
+      "prompt": "Use case: precise-object-edit. Input image is the exact EDIT TARGET, the approved Slider blue sport motorcycle without rider. Create its ORANGE paint variant. Change ONLY the blue painted fairings, tank, tail and blue wheel pinstripes to rich glossy orange. Preserve the identical motorcycle geometry, orientation, camera, crop, dimensions, white and silver graphics, black seat/tires, metal components, lighting and highlights. No rider, no text, no logo, no added objects. Preserve transparent background and clean alpha edges. This is a colourway of the SAME asset, not a redesigned motorcycle."
+    },
+    {
+      "id": "moto-yellow",
+      "colour": "yellow",
+      "source": "/Users/stefano/.codex/generated_images/01a188ca-293c-7741-a3c4-59631b4b9abe/exec-d476251d-7c0f-4c69-8de5-41cecac3028c.png",
+      "prompt": "Use case: precise-object-edit. Input image is the exact EDIT TARGET, the approved Slider blue sport motorcycle without rider. Create its YELLOW paint variant. Change ONLY the blue painted fairings, tank, tail and blue wheel pinstripes to rich glossy yellow. Preserve the identical motorcycle geometry, orientation, camera, crop, dimensions, white and silver graphics, black seat/tires, metal components, lighting and highlights. No rider, no text, no logo, no added objects. Preserve transparent background and clean alpha edges. This is a colourway of the SAME asset, not a redesigned motorcycle."
+    }
+  ]
+}

@@ -1,0 +1,1171 @@
+[
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "upcoming",
+    "group": 1
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "live",
+    "group": 1
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "waiting",
+    "group": 1
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "previousAbsent",
+    "group": 1
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "empty",
+    "group": 1
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "loading",
+    "group": 1
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "error",
+    "group": 1
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "noCircuit",
+    "group": 1
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "afterLastGP",
+    "group": 1
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "liveCreated",
+    "group": 1
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "createEmpty",
+    "group": 2
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "createSelected",
+    "group": 2
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "edit",
+    "group": 2
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "readonly",
+    "group": 2
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "winter",
+    "group": 2
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "pickerCreate",
+    "group": 2
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "pickerReplacement",
+    "group": 2
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "pickerLoading",
+    "group": 2
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "pickerEmpty",
+    "group": 2
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "pickerError",
+    "group": 2
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "incomplete",
+    "group": 2
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "duplicate",
+    "group": 2
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "overBudget",
+    "group": 2
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "twoChanges",
+    "group": 2
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "tooManyChanges",
+    "group": 2
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "noBaseline",
+    "group": 2
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "saving",
+    "group": 2
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "saved",
+    "group": 2
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "rejected",
+    "group": 2
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "unknown",
+    "group": 2
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "result",
+    "group": 2
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "stats2026",
+    "group": 2
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "stats2025",
+    "group": 2
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "statsOnly",
+    "group": 2
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "statsError",
+    "group": 2
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "statsEmpty",
+    "group": 2
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "statsDemo",
+    "group": 2
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "classic",
+    "group": 3
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "lastGp",
+    "group": 3
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "classicEmpty",
+    "group": 3
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "classicLoading",
+    "group": 3
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "classicError",
+    "group": 3
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "lastGpEmpty",
+    "group": 3
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "lastGpLoading",
+    "group": 3
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "lastGpError",
+    "group": 3
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "classicOtherLeague",
+    "group": 3
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "leaguePicker",
+    "group": 3
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "latecomer",
+    "group": 3
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "teamPoints",
+    "group": 3
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "teamPointsEmpty",
+    "group": 3
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "teamPointsLoading",
+    "group": 3
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "teamPointsError",
+    "group": 3
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "teams",
+    "group": 3
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "teamsEmpty",
+    "group": 3
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "teamsLoading",
+    "group": 3
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "teamsError",
+    "group": 3
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "roster",
+    "group": 3
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "rosterEmpty",
+    "group": 3
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "rosterLoading",
+    "group": 3
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "rosterError",
+    "group": 3
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "emptyTeam",
+    "group": 3
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "winner",
+    "group": 3
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "winnerNotEligible",
+    "group": 3
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "splash",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "bootstrap",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "updateRequired",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "bootstrapError",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "login",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "loginKeyboard",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "loginLoading",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "loginError",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "signup",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "signupKeyboard",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "signupInvalidPassword",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "signupLoading",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "signupError",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "recovery",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "recoveryLoading",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "recoverySuccess",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "recoveryError",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "verifyEmailSent",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "emailUnverified",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "verificationSendError",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "appleSystem",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "appleCancelled",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "appleError",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "chooseLeague",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "chooseLeagueStarted",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "createLeagueOnboarding",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "createLeagueOnboardingLoading",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "createLeagueOnboardingError",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "joinLeagueOnboarding",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "joinLeagueOnboardingLoading",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "joinLeagueOnboardingError",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "createLeagueFromLeagues",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "createLeagueFromLeaguesLoading",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "createLeagueFromLeaguesError",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "joinLeagueFromLeagues",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "joinLeagueFromLeaguesLoading",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "joinLeagueFromLeaguesError",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "createLeagueInvalid",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "createLeagueCopied",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "createTeam",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "createTeamKeyboard",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "createTeamInvalid",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "photoPermission",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "photoPicker",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "photoDenied",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "photoCancelled",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "photoTooLarge",
+    "group": 4
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "news",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "newsLoading",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "newsEmpty",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "newsError",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "article",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "articleLoading",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "articleError",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "settings",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "settingsLoading",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "settingsError",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "profilePhoto",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "profilePhotoDenied",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "profilePhotoSaving",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "profilePhotoError",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "myTeams",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "myTeamsEmpty",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "myTeamsLoading",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "myTeamSwipe",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "editTeam",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "editNoChanges",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "editInvalidName",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "editImageTooLarge",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "editSaving",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "editError",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "editUnknown",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "teamPhoto",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "motoSheet",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "editSuccess",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "manageLeagues",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "leagueMemberDenied",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "leagueSwipe",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "manageLeaguesEmpty",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "adminTeams",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "adminTeamsLoading",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "adminTeamsEmpty",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "adminTeamsError",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "adminTeamSwipe",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "teamDeleting",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "teamDeleteError",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "teamDeleteUnknown",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "leagueDeleting",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "leagueDeleteError",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "leagueDeleteUnknown",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "info",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "credits",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "rules",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "privacy",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "terms",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "legalLoading",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "legalError",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "feedback",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "feedbackUnavailable",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "logoutLoading",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "logoutError",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "deleteAccount",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "deleteAccountLoading",
+    "group": 5
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "small": [],
+    "state": "deleteAccountError",
+    "group": 5
+  }
+]

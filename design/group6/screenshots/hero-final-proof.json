@@ -1,0 +1,23 @@
+[
+  {
+    "headBottom": 391.9599838256836,
+    "heroBottom": 505.12001037597656,
+    "overflow": 0,
+    "state": "upcoming",
+    "titleBottom": 391.9599914550781
+  },
+  {
+    "headBottom": 391.9599838256836,
+    "heroBottom": 505.12001037597656,
+    "overflow": 0,
+    "state": "live",
+    "titleBottom": 391.9599914550781
+  },
+  {
+    "headBottom": 391.9599838256836,
+    "heroBottom": 505.12001037597656,
+    "overflow": 0,
+    "state": "afterLastGP",
+    "titleBottom": 391.9599914550781
+  }
+]

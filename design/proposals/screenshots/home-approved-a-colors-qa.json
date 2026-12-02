@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-01",
+  "colors": [
+    {
+      "broken": 0,
+      "color": "moto-red",
+      "label": "Pilota e moto squadra rossa",
+      "overflow": 0,
+      "src": "../assets/design-proposals/home-directions-v2/rider-red.png"
+    },
+    {
+      "broken": 0,
+      "color": "moto-blue",
+      "label": "Pilota e moto squadra blu",
+      "overflow": 0,
+      "src": "../assets/design-proposals/home-directions-v2/rider-blue.png"
+    },
+    {
+      "broken": 0,
+      "color": "moto-green",
+      "label": "Pilota e moto squadra verde",
+      "overflow": 0,
+      "src": "../assets/design-proposals/home-directions-v2/rider-green.png"
+    },
+    {
+      "broken": 0,
+      "color": "moto-orange",
+      "label": "Pilota e moto squadra arancione",
+      "overflow": 0,
+      "src": "../assets/design-proposals/home-directions-v2/rider-orange.png"
+    },
+    {
+      "broken": 0,
+      "color": "missing",
+      "label": "Moto squadra non disponibile",
+      "overflow": 0,
+      "src": null
+    },
+    {
+      "broken": 0,
+      "color": "moto-yellow",
+      "label": "Pilota e moto squadra gialla",
+      "overflow": 0,
+      "src": "../assets/design-proposals/home-directions-v2/rider-yellow.png"
+    }
+  ],
+  "board": [
+    {
+      "broken": 0,
+      "overflow": 0,
+      "src": "../assets/design-proposals/home-directions-v2/rider-red.png"
+    },
+    {
+      "broken": 0,
+      "overflow": 0,
+      "src": "../assets/design-proposals/home-directions-v2/rider-blue.png"
+    },
+    {
+      "broken": 0,
+      "overflow": 0,
+      "src": "../assets/design-proposals/home-directions-v2/rider-green.png"
+    },
+    {
+      "broken": 0,
+      "overflow": 0,
+      "src": "../assets/design-proposals/home-directions-v2/rider-orange.png"
+    },
+    {
+      "broken": 0,
+      "overflow": 0,
+      "src": "../assets/design-proposals/home-directions-v2/rider-yellow.png"
+    }
+  ]
+}

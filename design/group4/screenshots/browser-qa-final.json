@@ -1,0 +1,331 @@
+[
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "splash"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "bootstrap"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "updateRequired"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "bootstrapError"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "login"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "loginKeyboard"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "loginLoading"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "loginError"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "signup"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "signupKeyboard"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "signupInvalidPassword"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "signupLoading"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "signupError"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "recovery"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "recoveryLoading"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "recoverySuccess"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "recoveryError"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "verifyEmailSent"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "emailUnverified"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "verificationSendError"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "appleSystem"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "appleCancelled"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "appleError"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "chooseLeague"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "chooseLeagueStarted"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "createLeagueOnboarding"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "createLeagueOnboardingLoading"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "createLeagueOnboardingError"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "joinLeagueOnboarding"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "joinLeagueOnboardingLoading"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "joinLeagueOnboardingError"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "createLeagueFromLeagues"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "createLeagueFromLeaguesLoading"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "createLeagueFromLeaguesError"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "joinLeagueFromLeagues"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "joinLeagueFromLeaguesLoading"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "joinLeagueFromLeaguesError"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "createLeagueInvalid"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "createLeagueCopied"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "createTeam"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "createTeamKeyboard"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "createTeamInvalid"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "photoPermission"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "photoPicker"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "photoDenied"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "photoCancelled"
+  },
+  {
+    "broken": 0,
+    "overflow": 0,
+    "passwordValuesEmpty": true,
+    "small": [],
+    "state": "photoTooLarge"
+  }
+]

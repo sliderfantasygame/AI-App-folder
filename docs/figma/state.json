@@ -1,0 +1,66 @@
+{
+  "fileKey": "ZeuUMAm7sIvJNwkdqjbOQy",
+  "sessionId": "b46ad542-23eb-4e7f-a374-40413b396377",
+  "createdNodeIds": [
+    "3:46",
+    "3:47"
+  ],
+  "mutatedNodeIds": [
+    "0:1"
+  ],
+  "pages": {
+    "foundations": "0:1",
+    "screens": "3:46",
+    "handoff": "3:47"
+  },
+  "collections": {
+    "primitives": "VariableCollectionId:3:2",
+    "semantic": "VariableCollectionId:3:3"
+  },
+  "variables": {
+    "primitive/mainBlue": "VariableID:3:4",
+    "primitive/mainPurple": "VariableID:3:5",
+    "primitive/ink": "VariableID:3:6",
+    "primitive/muted": "VariableID:3:7",
+    "primitive/white": "VariableID:3:8",
+    "primitive/canvas": "VariableID:3:9",
+    "primitive/tint": "VariableID:3:10",
+    "primitive/border": "VariableID:3:11",
+    "primitive/success": "VariableID:3:12",
+    "primitive/danger": "VariableID:3:13",
+    "primitive/gold": "VariableID:3:14",
+    "brand/blue": "VariableID:3:15",
+    "brand/purple": "VariableID:3:16",
+    "text/primary": "VariableID:3:17",
+    "text/secondary": "VariableID:3:18",
+    "text/inverse": "VariableID:3:19",
+    "surface/base": "VariableID:3:20",
+    "surface/canvas": "VariableID:3:21",
+    "surface/tint": "VariableID:3:22",
+    "border/default": "VariableID:3:23",
+    "status/success": "VariableID:3:24",
+    "status/danger": "VariableID:3:25",
+    "status/gold": "VariableID:3:26",
+    "space/0": "VariableID:3:27",
+    "space/4": "VariableID:3:28",
+    "space/8": "VariableID:3:29",
+    "space/12": "VariableID:3:30",
+    "space/16": "VariableID:3:31",
+    "space/24": "VariableID:3:32",
+    "space/32": "VariableID:3:33",
+    "radius/8": "VariableID:3:34",
+    "radius/12": "VariableID:3:35",
+    "radius/16": "VariableID:3:36",
+    "radius/24": "VariableID:3:37",
+    "radius/999": "VariableID:3:38"
+  },
+  "styles": {
+    "display": "S:952afc8c1229a7933127d5e75c33b9016eaaf38c,",
+    "title": "S:37facb20505edd701cceee4f40b9b6da3903ebc8,",
+    "heading": "S:1d29ba2ff6d70ae88df62e1c3aab5ff0bf0d8474,",
+    "body": "S:a5fdacd63a5c0dfe6ae8385145d7f0f460550b6e,",
+    "label": "S:067a968326811e60642aa327ae4bba9bb9d82a12,",
+    "caption": "S:0b4855c7ef5f4fd0f1446db70be8d814e109c825,",
+    "micro": "S:5e9b885f326e10fc1177e9afcb2bbad2a5791a01,"
+  }
+}

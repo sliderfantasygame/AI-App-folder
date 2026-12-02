@@ -1,0 +1,20 @@
+{
+  "smallLarge": {
+    "width": 320,
+    "text": "large",
+    "scrollTop": 432,
+    "max": 432,
+    "lastRowBottom": 604.2,
+    "navTop": 619.4
+  },
+  "waiting": {
+    "disabled": [
+      true,
+      true
+    ],
+    "max": 58,
+    "messageBottom": 701.9199829101562,
+    "navTop": 711.760009765625,
+    "scrollTop": 58
+  }
+}

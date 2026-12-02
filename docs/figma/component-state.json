@@ -1,0 +1,150 @@
+{
+  "createdNodeIds": [
+    "3:62",
+    "3:63",
+    "3:64",
+    "3:65",
+    "3:66",
+    "3:67",
+    "3:68",
+    "3:69",
+    "3:70",
+    "3:71",
+    "3:72",
+    "3:73",
+    "3:74",
+    "3:75",
+    "3:76",
+    "3:77",
+    "3:78",
+    "3:79",
+    "3:80",
+    "3:81",
+    "3:82",
+    "3:83",
+    "3:84",
+    "3:85",
+    "3:86",
+    "3:87",
+    "3:88",
+    "3:89",
+    "3:90",
+    "3:91",
+    "3:92",
+    "3:93",
+    "3:94",
+    "3:95",
+    "3:96",
+    "3:97",
+    "3:98",
+    "3:99",
+    "3:100",
+    "3:101",
+    "3:102",
+    "3:103",
+    "3:104",
+    "3:105",
+    "3:48",
+    "3:49",
+    "3:50",
+    "3:51",
+    "3:52",
+    "3:53",
+    "3:54",
+    "3:55",
+    "3:56",
+    "3:57",
+    "3:58",
+    "3:59"
+  ],
+  "components": {
+    "Style=Primary": "3:62",
+    "Style=Secondary": "3:64",
+    "Style=Disabled": "3:66",
+    "Style=Danger": "3:68",
+    "Style=Loading": "3:70",
+    "State=Empty": "3:102",
+    "State=Filled": "3:76",
+    "State=Error": "3:96",
+    "State=Disabled": "3:83",
+    "SettingsRow": "3:87",
+    "State=Info": "3:90",
+    "State=Warning": "3:93",
+    "State=Loading": "3:99"
+  },
+  "sets": {
+    "Button": "3:72",
+    "Field": "3:86",
+    "StateCard": "3:105"
+  },
+  "properties": {
+    "Button": {
+      "Label": "Label#3:0"
+    },
+    "Field": {
+      "Label": "Label#3:6",
+      "Value": "Value#3:11"
+    },
+    "SettingsRow": {
+      "Label": "Label#3:16"
+    },
+    "StateCard": {
+      "Title": "Title#3:17",
+      "Message": "Message#3:23"
+    }
+  },
+  "assets": {
+    "slider-logo-original": {
+      "id": "3:48",
+      "hash": "730dc2fd4ac1ed61919b048673b73480c7cc816e"
+    },
+    "helmet-red-demo": {
+      "id": "3:49",
+      "hash": "be1531fe2ef653a3760242f221bab0b2bed0ac95"
+    },
+    "helmet-blue-demo": {
+      "id": "3:50",
+      "hash": "19f3231381a87d8228f6d081240340a820e1da15"
+    },
+    "helmet-yellow-demo": {
+      "id": "3:51",
+      "hash": "6b80eceaef1760f1a7db9c3c83f7844011f70102"
+    },
+    "helmet-orange-demo": {
+      "id": "3:52",
+      "hash": "d072caf4aba55ad934f53514348975ab767e6a2e"
+    },
+    "team-mountain-demo": {
+      "id": "3:53",
+      "hash": "1a3d15ae20b300a97232c3e08019be3f9abf4efc"
+    },
+    "finished-new": {
+      "id": "3:54",
+      "hash": "98102a58de68fff91b3df9662e40e0f80d37d0a3"
+    },
+    "injured-new": {
+      "id": "3:55",
+      "hash": "effe6290fe5eed7dff6f0266469ad2a8996387a3"
+    },
+    "red-helmet-new": {
+      "id": "3:56",
+      "hash": "2d8a98858f4c68f3b08cfd063fbd8eb9791a7036"
+    },
+    "crash-new2": {
+      "id": "3:57",
+      "hash": "faf490596f2f410cdd7c6aa29fc45a9113d67eab"
+    },
+    "overtake-mew": {
+      "id": "3:58",
+      "hash": "52c582e65ed7732265a4c0100d34cc4b7c6e1801"
+    },
+    "chrono-new": {
+      "id": "3:59",
+      "hash": "07a4a4dba2f275635e642dd8cdf627a202b9b7ed"
+    }
+  },
+  "counts": {
+    "components": 13,
+    "sets": 3
+  }
+}

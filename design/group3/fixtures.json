@@ -1,0 +1,853 @@
+{
+  "version": 1,
+  "purpose": "Design demo, nessuna classifica reale né API. R=tour C=sorgente P=proposta.",
+  "leagues": [
+    {
+      "id": "general",
+      "name": "Generale"
+    },
+    {
+      "id": "friends",
+      "name": "Lega amici demo"
+    }
+  ],
+  "teams": [
+    {
+      "id": "pordenone",
+      "name": "Pordenone",
+      "leagueId": "general",
+      "isOwn": true,
+      "roster": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "lastRidersIDs": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "isWinnerTeam": false,
+      "image": "../../assets/design-proposals/team-mountain-demo.png"
+    },
+    {
+      "id": "apex",
+      "name": "Apex demo",
+      "leagueId": "general",
+      "isOwn": false,
+      "roster": [
+        "izan",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "lastRidersIDs": [
+        "izan",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "isWinnerTeam": false,
+      "image": null
+    },
+    {
+      "id": "late",
+      "name": "Rimonta demo",
+      "leagueId": "general",
+      "isOwn": false,
+      "roster": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "lastRidersIDs": [],
+      "isWinnerTeam": false,
+      "image": null
+    },
+    {
+      "id": "empty-team",
+      "name": "Squadra vuota demo",
+      "leagueId": "general",
+      "isOwn": false,
+      "roster": [],
+      "lastRidersIDs": [],
+      "isWinnerTeam": false,
+      "image": null
+    },
+    {
+      "id": "pordenone-friends",
+      "name": "Pordenone amici",
+      "leagueId": "friends",
+      "isOwn": true,
+      "roster": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "lastRidersIDs": [
+        "pedro",
+        "ai",
+        "barry",
+        "tony",
+        "marco",
+        "alvaro"
+      ],
+      "isWinnerTeam": false,
+      "image": "../../assets/design-proposals/team-mountain-demo.png"
+    }
+  ],
+  "riders": [
+    {
+      "id": "pedro",
+      "name": "Pedro Acosta",
+      "category": "MotoGP",
+      "price": 22.6,
+      "helmet": "../../assets/design-proposals/helmet-red-demo.png",
+      "evidence": "R nome/costo tour; illustrazione casco demo non equipaggiamento reale",
+      "number": 37,
+      "numberEvidence": "R docs/screenshots/05-roster-selected.png"
+    },
+    {
+      "id": "ai",
+      "name": "Ai Ogura",
+      "category": "MotoGP",
+      "price": 22.3,
+      "helmet": "../../assets/design-proposals/helmet-blue-demo.png",
+      "evidence": "R nome/costo tour; illustrazione casco demo non equipaggiamento reale",
+      "number": 79,
+      "numberEvidence": "R docs/screenshots/05-roster-selected.png"
+    },
+    {
+      "id": "barry",
+      "name": "Barry Baltus",
+      "category": "Moto2",
+      "price": 16.5,
+      "helmet": "../../assets/design-proposals/helmet-yellow-demo.png",
+      "evidence": "R nome/costo tour; illustrazione casco demo non equipaggiamento reale",
+      "number": 7,
+      "numberEvidence": "R docs/screenshots/05-roster-selected.png"
+    },
+    {
+      "id": "tony",
+      "name": "Tony Arbolino",
+      "category": "Moto2",
+      "price": 15.4,
+      "helmet": "../../assets/design-proposals/helmet-orange-demo.png",
+      "evidence": "R nome/costo tour; illustrazione casco demo non equipaggiamento reale",
+      "number": 14,
+      "numberEvidence": "R docs/screenshots/05-roster-selected.png"
+    },
+    {
+      "id": "marco",
+      "name": "Marco Morelli",
+      "category": "Moto3",
+      "price": 18.1,
+      "helmet": "../../assets/design-proposals/helmet-red-demo.png",
+      "evidence": "R nome/costo tour; illustrazione casco demo non equipaggiamento reale",
+      "number": 97,
+      "numberEvidence": "R docs/screenshots/05-roster-selected.png"
+    },
+    {
+      "id": "alvaro",
+      "name": "Alvaro Carpe",
+      "category": "Moto3",
+      "price": 23.6,
+      "helmet": "../../assets/design-proposals/helmet-blue-demo.png",
+      "evidence": "R nome/costo tour; illustrazione casco demo non equipaggiamento reale",
+      "number": 83,
+      "numberEvidence": "R docs/screenshots/05-roster-selected.png"
+    },
+    {
+      "id": "izan",
+      "name": "Izan Guevara",
+      "category": "Moto2",
+      "price": 33.5,
+      "number": 28,
+      "helmet": "../../assets/design-proposals/helmet-red-demo.png",
+      "evidence": "R screenshot19; casco illustrativo demo"
+    }
+  ],
+  "standings": {
+    "classic": [
+      {
+        "teamId": "apex",
+        "leagueId": "general",
+        "rank": 1,
+        "points": 350,
+        "isOwn": false,
+        "isLatecomerTeam": false,
+        "isWinnerTeam": false,
+        "isSeasonEnded": false
+      },
+      {
+        "teamId": "pordenone",
+        "leagueId": "general",
+        "rank": 2,
+        "points": 320,
+        "isOwn": true,
+        "isLatecomerTeam": false,
+        "isWinnerTeam": false,
+        "isSeasonEnded": false
+      },
+      {
+        "teamId": "late",
+        "leagueId": "general",
+        "rank": 3,
+        "points": 290,
+        "isOwn": false,
+        "isLatecomerTeam": true,
+        "isWinnerTeam": false,
+        "isSeasonEnded": false
+      },
+      {
+        "teamId": "pordenone-friends",
+        "leagueId": "friends",
+        "rank": 1,
+        "points": 210,
+        "isOwn": true,
+        "isLatecomerTeam": false,
+        "isWinnerTeam": false,
+        "isSeasonEnded": false
+      }
+    ],
+    "lastGp": [
+      {
+        "teamId": "apex",
+        "leagueId": "general",
+        "rank": 1,
+        "points": 111,
+        "isOwn": false,
+        "isLatecomerTeam": false,
+        "isWinnerTeam": false,
+        "isSeasonEnded": false
+      },
+      {
+        "teamId": "pordenone",
+        "leagueId": "general",
+        "rank": 2,
+        "points": 101,
+        "isOwn": true,
+        "isLatecomerTeam": false,
+        "isWinnerTeam": false,
+        "isSeasonEnded": false
+      },
+      {
+        "teamId": "late",
+        "leagueId": "general",
+        "rank": 3,
+        "points": 101,
+        "isOwn": false,
+        "isLatecomerTeam": true,
+        "isWinnerTeam": false,
+        "isSeasonEnded": false
+      },
+      {
+        "teamId": "pordenone-friends",
+        "leagueId": "friends",
+        "rank": 1,
+        "points": 101,
+        "isOwn": true,
+        "isLatecomerTeam": false,
+        "isWinnerTeam": false,
+        "isSeasonEnded": false
+      }
+    ]
+  },
+  "teamResults": {
+    "pordenone": [
+      {
+        "riderId": "pedro",
+        "points": 26,
+        "racePoints": 25,
+        "badges": [
+          "finished"
+        ],
+        "evidence": "R Izan36; P altri risultati demo"
+      },
+      {
+        "riderId": "ai",
+        "points": 21,
+        "racePoints": 20,
+        "badges": [
+          "finished"
+        ],
+        "evidence": "R Izan36; P altri risultati demo"
+      },
+      {
+        "riderId": "barry",
+        "points": 17,
+        "racePoints": 16,
+        "badges": [
+          "finished"
+        ],
+        "evidence": "R Izan36; P altri risultati demo"
+      },
+      {
+        "riderId": "tony",
+        "points": 14,
+        "racePoints": 13,
+        "badges": [
+          "finished"
+        ],
+        "evidence": "R Izan36; P altri risultati demo"
+      },
+      {
+        "riderId": "marco",
+        "points": 12,
+        "racePoints": 11,
+        "badges": [
+          "finished"
+        ],
+        "evidence": "R Izan36; P altri risultati demo"
+      },
+      {
+        "riderId": "alvaro",
+        "points": 11,
+        "racePoints": 10,
+        "badges": [
+          "finished"
+        ],
+        "evidence": "R Izan36; P altri risultati demo"
+      }
+    ],
+    "apex": [
+      {
+        "riderId": "izan",
+        "points": 36,
+        "racePoints": 25,
+        "badges": [
+          "finished",
+          "chrono"
+        ],
+        "evidence": "R Izan36; P altri risultati demo"
+      },
+      {
+        "riderId": "ai",
+        "points": 21,
+        "racePoints": 20,
+        "badges": [
+          "finished"
+        ],
+        "evidence": "R Izan36; P altri risultati demo"
+      },
+      {
+        "riderId": "barry",
+        "points": 17,
+        "racePoints": 16,
+        "badges": [
+          "finished"
+        ],
+        "evidence": "R Izan36; P altri risultati demo"
+      },
+      {
+        "riderId": "tony",
+        "points": 14,
+        "racePoints": 13,
+        "badges": [
+          "finished"
+        ],
+        "evidence": "R Izan36; P altri risultati demo"
+      },
+      {
+        "riderId": "marco",
+        "points": 12,
+        "racePoints": 11,
+        "badges": [
+          "finished"
+        ],
+        "evidence": "R Izan36; P altri risultati demo"
+      },
+      {
+        "riderId": "alvaro",
+        "points": 11,
+        "racePoints": 10,
+        "badges": [
+          "finished"
+        ],
+        "evidence": "R Izan36; P altri risultati demo"
+      }
+    ],
+    "pordenone-friends": [
+      {
+        "riderId": "pedro",
+        "points": 26,
+        "racePoints": 25,
+        "badges": [
+          "finished"
+        ],
+        "evidence": "R Izan36; P altri risultati demo"
+      },
+      {
+        "riderId": "ai",
+        "points": 21,
+        "racePoints": 20,
+        "badges": [
+          "finished"
+        ],
+        "evidence": "R Izan36; P altri risultati demo"
+      },
+      {
+        "riderId": "barry",
+        "points": 17,
+        "racePoints": 16,
+        "badges": [
+          "finished"
+        ],
+        "evidence": "R Izan36; P altri risultati demo"
+      },
+      {
+        "riderId": "tony",
+        "points": 14,
+        "racePoints": 13,
+        "badges": [
+          "finished"
+        ],
+        "evidence": "R Izan36; P altri risultati demo"
+      },
+      {
+        "riderId": "marco",
+        "points": 12,
+        "racePoints": 11,
+        "badges": [
+          "finished"
+        ],
+        "evidence": "R Izan36; P altri risultati demo"
+      },
+      {
+        "riderId": "alvaro",
+        "points": 11,
+        "racePoints": 10,
+        "badges": [
+          "finished"
+        ],
+        "evidence": "R Izan36; P altri risultati demo"
+      }
+    ]
+  },
+  "winnerTruthTable": [
+    {
+      "id": "positive",
+      "hasOwnScore": true,
+      "firstRowIsSeasonEnded": true,
+      "ownScoreIsWinnerTeam": true,
+      "refetchedTeamIsWinnerTeam": true,
+      "show": true
+    },
+    {
+      "id": "hasOwnScoreFalse",
+      "hasOwnScore": false,
+      "firstRowIsSeasonEnded": true,
+      "ownScoreIsWinnerTeam": true,
+      "refetchedTeamIsWinnerTeam": true,
+      "show": false
+    },
+    {
+      "id": "firstRowIsSeasonEndedFalse",
+      "hasOwnScore": true,
+      "firstRowIsSeasonEnded": false,
+      "ownScoreIsWinnerTeam": true,
+      "refetchedTeamIsWinnerTeam": true,
+      "show": false
+    },
+    {
+      "id": "ownScoreIsWinnerTeamFalse",
+      "hasOwnScore": true,
+      "firstRowIsSeasonEnded": true,
+      "ownScoreIsWinnerTeam": false,
+      "refetchedTeamIsWinnerTeam": true,
+      "show": false
+    },
+    {
+      "id": "refetchedTeamIsWinnerTeamFalse",
+      "hasOwnScore": true,
+      "firstRowIsSeasonEnded": true,
+      "ownScoreIsWinnerTeam": true,
+      "refetchedTeamIsWinnerTeam": false,
+      "show": false
+    },
+    {
+      "id": "userScoreNull",
+      "hasOwnScore": null,
+      "firstRowIsSeasonEnded": true,
+      "ownScoreIsWinnerTeam": true,
+      "refetchedTeamIsWinnerTeam": true,
+      "show": false
+    }
+  ],
+  "winner": {
+    "title": "Complimenti Pordenone",
+    "message": "Hai vinto il campionato Generale",
+    "badgeMessage": "Per tutta la prossima stagione avrai un badge dorato vicino al tuo nome",
+    "teamImage": "../../assets/design-proposals/team-mountain-demo.png",
+    "closeLabel": "Chiudi",
+    "evidence": "C contenuto; P vittoriaPordenone. UI non prova persistenza badge."
+  },
+  "states": [
+    {
+      "id": "classic",
+      "label": "Classifica generale",
+      "view": "standings",
+      "layout": "classic",
+      "status": "ready",
+      "inventory": [
+        "18"
+      ],
+      "leagueId": "general",
+      "evidence": "C regole sorgente; P dati e presentazione"
+    },
+    {
+      "id": "lastGp",
+      "label": "Risultati ultimo GP",
+      "view": "standings",
+      "layout": "lastGp",
+      "status": "ready",
+      "inventory": [
+        "19"
+      ],
+      "leagueId": "general",
+      "evidence": "C regole sorgente; P dati e presentazione"
+    },
+    {
+      "id": "classicEmpty",
+      "label": "classic · empty",
+      "view": "standings",
+      "layout": "classic",
+      "status": "empty",
+      "inventory": [
+        "18"
+      ],
+      "leagueId": "general",
+      "evidence": "C regole sorgente; P dati e presentazione"
+    },
+    {
+      "id": "classicLoading",
+      "label": "classic · loading",
+      "view": "standings",
+      "layout": "classic",
+      "status": "loading",
+      "inventory": [
+        "18"
+      ],
+      "leagueId": "general",
+      "evidence": "C regole sorgente; P dati e presentazione"
+    },
+    {
+      "id": "classicError",
+      "label": "classic · error",
+      "view": "standings",
+      "layout": "classic",
+      "status": "error",
+      "inventory": [
+        "18"
+      ],
+      "leagueId": "general",
+      "evidence": "C regole sorgente; P dati e presentazione"
+    },
+    {
+      "id": "lastGpEmpty",
+      "label": "lastGp · empty",
+      "view": "standings",
+      "layout": "lastGp",
+      "status": "empty",
+      "inventory": [
+        "19"
+      ],
+      "leagueId": "general",
+      "evidence": "C regole sorgente; P dati e presentazione"
+    },
+    {
+      "id": "lastGpLoading",
+      "label": "lastGp · loading",
+      "view": "standings",
+      "layout": "lastGp",
+      "status": "loading",
+      "inventory": [
+        "19"
+      ],
+      "leagueId": "general",
+      "evidence": "C regole sorgente; P dati e presentazione"
+    },
+    {
+      "id": "lastGpError",
+      "label": "lastGp · error",
+      "view": "standings",
+      "layout": "lastGp",
+      "status": "error",
+      "inventory": [
+        "19"
+      ],
+      "leagueId": "general",
+      "evidence": "C regole sorgente; P dati e presentazione"
+    },
+    {
+      "id": "classicOtherLeague",
+      "label": "Classifica altra lega",
+      "view": "standings",
+      "layout": "classic",
+      "status": "ready",
+      "inventory": [
+        "18"
+      ],
+      "leagueId": "friends",
+      "evidence": "C regole sorgente; P dati e presentazione"
+    },
+    {
+      "id": "leaguePicker",
+      "label": "Seleziona lega",
+      "view": "leaguePicker",
+      "layout": "classic",
+      "status": "ready",
+      "inventory": [
+        "18",
+        "19",
+        "21"
+      ],
+      "leagueId": "general",
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "returnView": "standings",
+      "returnLayout": "classic"
+    },
+    {
+      "id": "latecomer",
+      "label": "Squadra entrata durante GP",
+      "view": "standings",
+      "layout": "lastGp",
+      "status": "latecomer",
+      "inventory": [
+        "19"
+      ],
+      "leagueId": "general",
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "teamId": "late",
+      "message": "La squadra Rimonta demo è stata creata durante il weekend di gara e le è stato assegnato il punteggio del peggior team di questa lega"
+    },
+    {
+      "id": "teamPoints",
+      "label": "teamPoints",
+      "view": "teamPoints",
+      "layout": "lastGp",
+      "status": "ready",
+      "inventory": [
+        "20"
+      ],
+      "leagueId": "general",
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "teamId": "pordenone"
+    },
+    {
+      "id": "teamPointsEmpty",
+      "label": "teamPoints · empty",
+      "view": "teamPoints",
+      "layout": "lastGp",
+      "status": "empty",
+      "inventory": [
+        "20"
+      ],
+      "leagueId": "general",
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "teamId": "pordenone"
+    },
+    {
+      "id": "teamPointsLoading",
+      "label": "teamPoints · loading",
+      "view": "teamPoints",
+      "layout": "lastGp",
+      "status": "loading",
+      "inventory": [
+        "20"
+      ],
+      "leagueId": "general",
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "teamId": "pordenone"
+    },
+    {
+      "id": "teamPointsError",
+      "label": "teamPoints · error",
+      "view": "teamPoints",
+      "layout": "lastGp",
+      "status": "error",
+      "inventory": [
+        "20"
+      ],
+      "leagueId": "general",
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "teamId": "pordenone"
+    },
+    {
+      "id": "teams",
+      "label": "teams",
+      "view": "teams",
+      "layout": "classic",
+      "status": "ready",
+      "inventory": [
+        "21"
+      ],
+      "leagueId": "general",
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "teamId": null
+    },
+    {
+      "id": "teamsEmpty",
+      "label": "teams · empty",
+      "view": "teams",
+      "layout": "classic",
+      "status": "empty",
+      "inventory": [
+        "21"
+      ],
+      "leagueId": "general",
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "teamId": null
+    },
+    {
+      "id": "teamsLoading",
+      "label": "teams · loading",
+      "view": "teams",
+      "layout": "classic",
+      "status": "loading",
+      "inventory": [
+        "21"
+      ],
+      "leagueId": "general",
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "teamId": null
+    },
+    {
+      "id": "teamsError",
+      "label": "teams · error",
+      "view": "teams",
+      "layout": "classic",
+      "status": "error",
+      "inventory": [
+        "21"
+      ],
+      "leagueId": "general",
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "teamId": null
+    },
+    {
+      "id": "roster",
+      "label": "roster",
+      "view": "roster",
+      "layout": "classic",
+      "status": "ready",
+      "inventory": [
+        "22"
+      ],
+      "leagueId": "general",
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "teamId": "apex"
+    },
+    {
+      "id": "rosterEmpty",
+      "label": "roster · empty",
+      "view": "roster",
+      "layout": "classic",
+      "status": "empty",
+      "inventory": [
+        "22"
+      ],
+      "leagueId": "general",
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "teamId": "apex"
+    },
+    {
+      "id": "rosterLoading",
+      "label": "roster · loading",
+      "view": "roster",
+      "layout": "classic",
+      "status": "loading",
+      "inventory": [
+        "22"
+      ],
+      "leagueId": "general",
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "teamId": "apex"
+    },
+    {
+      "id": "rosterError",
+      "label": "roster · error",
+      "view": "roster",
+      "layout": "classic",
+      "status": "error",
+      "inventory": [
+        "22"
+      ],
+      "leagueId": "general",
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "teamId": "apex"
+    },
+    {
+      "id": "emptyTeam",
+      "label": "Squadra senza piloti",
+      "view": "teams",
+      "layout": "classic",
+      "status": "emptyTeam",
+      "inventory": [
+        "21",
+        "22"
+      ],
+      "leagueId": "general",
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "teamId": "empty-team",
+      "message": "Il team Squadra vuota demo non ha piloti"
+    },
+    {
+      "id": "winner",
+      "label": "Vittoria campionato",
+      "view": "winner",
+      "layout": "classic",
+      "status": "ready",
+      "inventory": [
+        "37"
+      ],
+      "leagueId": "general",
+      "evidence": "C trigger; P vittoria dimostrativa, non esito reale",
+      "teamId": "pordenone",
+      "winnerEligibility": {
+        "hasOwnScore": true,
+        "firstRowIsSeasonEnded": true,
+        "ownScoreIsWinnerTeam": true,
+        "refetchedTeamIsWinnerTeam": true
+      },
+      "returnView": "standings",
+      "returnLayout": "classic"
+    },
+    {
+      "id": "winnerNotEligible",
+      "label": "Flag vittoria non soddisfatti",
+      "view": "standings",
+      "layout": "classic",
+      "status": "ready",
+      "inventory": [
+        "18",
+        "37"
+      ],
+      "leagueId": "general",
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "winnerEligibility": {
+        "hasOwnScore": false,
+        "firstRowIsSeasonEnded": false,
+        "ownScoreIsWinnerTeam": false,
+        "refetchedTeamIsWinnerTeam": false
+      },
+      "note": "Nessuna Winner: posizione e punteggio non sostituiscono flag."
+    }
+  ]
+}

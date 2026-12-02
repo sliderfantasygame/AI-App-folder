@@ -1,0 +1,122 @@
+{
+  "date": "2026-11-30",
+  "colors": [
+    {
+      "broken": 0,
+      "heroHeight": 206,
+      "label": "Moto squadra rossa",
+      "moto": "moto-red",
+      "overflow": 0,
+      "src": "../assets/native/moto-red.png"
+    },
+    {
+      "broken": 0,
+      "heroHeight": 206,
+      "label": "Moto squadra blu",
+      "moto": "moto-blue",
+      "overflow": 0,
+      "src": "../assets/native/moto-blue.png"
+    },
+    {
+      "broken": 0,
+      "heroHeight": 206,
+      "label": "Moto squadra verde",
+      "moto": "moto-green",
+      "overflow": 0,
+      "src": "../assets/native/moto-green.png"
+    },
+    {
+      "broken": 0,
+      "heroHeight": 206,
+      "label": "Moto squadra arancione",
+      "moto": "moto-orange",
+      "overflow": 0,
+      "src": "../assets/native/moto-orange.png"
+    },
+    {
+      "broken": 0,
+      "heroHeight": 206,
+      "label": "Moto squadra gialla",
+      "moto": "moto-yellow",
+      "overflow": 0,
+      "src": "../assets/native/moto-yellow.png"
+    },
+    {
+      "broken": 0,
+      "heroHeight": 206,
+      "label": "Moto squadra non disponibile",
+      "moto": "missing",
+      "overflow": 0,
+      "src": null
+    }
+  ],
+  "states": [
+    {
+      "broken": 0,
+      "moto": "../assets/native/moto-blue.png",
+      "overflow": 0,
+      "state": "upcoming"
+    },
+    {
+      "broken": 0,
+      "moto": "../assets/native/moto-blue.png",
+      "overflow": 0,
+      "state": "live"
+    },
+    {
+      "broken": 0,
+      "moto": "../assets/native/moto-blue.png",
+      "overflow": 0,
+      "state": "waiting"
+    },
+    {
+      "broken": 0,
+      "moto": "../assets/native/moto-blue.png",
+      "overflow": 0,
+      "state": "previousAbsent"
+    },
+    {
+      "broken": 0,
+      "moto": "../assets/native/moto-blue.png",
+      "overflow": 0,
+      "state": "empty"
+    },
+    {
+      "broken": 0,
+      "moto": "../assets/native/moto-blue.png",
+      "overflow": 0,
+      "state": "loading"
+    },
+    {
+      "broken": 0,
+      "moto": "../assets/native/moto-blue.png",
+      "overflow": 0,
+      "state": "error"
+    },
+    {
+      "broken": 0,
+      "moto": "../assets/native/moto-blue.png",
+      "overflow": 0,
+      "state": "noCircuit"
+    },
+    {
+      "broken": 0,
+      "moto": "../assets/native/moto-blue.png",
+      "overflow": 0,
+      "state": "afterLastGP"
+    },
+    {
+      "broken": 0,
+      "moto": "../assets/native/moto-blue.png",
+      "overflow": 0,
+      "state": "liveCreated"
+    }
+  ],
+  "small": {
+    "bikeTop": 232,
+    "broken": 0,
+    "overflow": 0,
+    "titleBottom": 234,
+    "width": 320
+  }
+}

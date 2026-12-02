@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Local design demonstration; not API response or current race results",
+  "results": [
+    {
+      "id": "demo-izan", "name": "Izan Guevara", "listRank": 1,
+      "points": 25, "gamePoints": 36,
+      "finishedRace": true, "polePosition": true,
+      "didOvertake": false, "overtakes": 0,
+      "isFastestOfCategory": false, "dittaDemolizioni": false, "injuredRider": false,
+      "breakdown": {"race": 25, "finish": 1, "pole": 10, "overtakes": 0, "fastest": 0, "crash": 0},
+      "badgeKeys": ["finished", "chrono"],
+      "evidence": "R: tour screenshot18 and docs/TOUR.md report 36 = 25+10+1; remaining false flags express this fixture, not a fresh DB read"
+    },
+    {
+      "id": "demo-marco", "name": "Marco Bezzecchi", "listRank": 2,
+      "points": 25, "gamePoints": 32,
+      "finishedRace": true, "polePosition": false,
+      "didOvertake": true, "overtakes": 6,
+      "isFastestOfCategory": false, "dittaDemolizioni": false, "injuredRider": false,
+      "breakdown": {"race": 25, "finish": 1, "pole": 0, "overtakes": 6, "fastest": 0, "crash": 0},
+      "badgeKeys": ["finished", "overtake"],
+      "evidence": "P: synthetic demonstration using bonus values shown by Swift; not a verified result of Marco Bezzecchi"
+    }
+  ]
+}

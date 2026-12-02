@@ -1,0 +1,137 @@
+{
+  "motorcycle": {
+    "asset": "../../assets/native/credits/motorcycle.png",
+    "source": "/Users/stefano/Desktop/Slider-app/Slider/Resources/Assets.xcassets/badges/motorcycle.imageset/motorcycle.png",
+    "sha256": "d685f5a97f6332a4afe82d97056b7830d826c72ce673250aaa207cbd8db5c59a"
+  },
+  "chrono": {
+    "asset": "../../assets/native/credits/chrono.png",
+    "source": "/Users/stefano/Desktop/Slider-app/Slider/Resources/Assets.xcassets/badges/chrono.imageset/chrono.png",
+    "sha256": "fe55b103f1cfc8c2a76ff0a9e8c8232c88c56eb0d946a68d80605297fbcac522"
+  },
+  "crash": {
+    "asset": "../../assets/native/credits/crash.png",
+    "source": "/Users/stefano/Desktop/Slider-app/Slider/Resources/Assets.xcassets/badges/crash.imageset/crash.png",
+    "sha256": "1dfd67958db22588e77f1869c2c3ced37e081d5dfb1d1a30c592935d458460c1"
+  },
+  "finished": {
+    "asset": "../../assets/native/credits/finished.png",
+    "source": "/Users/stefano/Desktop/Slider-app/Slider/Resources/Assets.xcassets/badges/finished.imageset/finished.png",
+    "sha256": "3a4a55a43bef87fbea5738e9bfd5eea9b7f90b2173c0d9182a47cfa2a0a0ee16"
+  },
+  "injured": {
+    "asset": "../../assets/native/credits/injured.png",
+    "source": "/Users/stefano/Desktop/Slider-app/Slider/Resources/Assets.xcassets/badges/injured.imageset/injured.png",
+    "sha256": "7c802bf6829ec05c3a1ecaf71df09f4ad9d596110752dcd9b140f86d3a2b2a84"
+  },
+  "overtake": {
+    "asset": "../../assets/native/credits/overtake.png",
+    "source": "/Users/stefano/Desktop/Slider-app/Slider/Resources/Assets.xcassets/badges/overtake.imageset/overtake.png",
+    "sha256": "5e7a1fd0a75e473800e1893da8c594b7719132dfc42cb0ca3f1d257298e58ca4"
+  },
+  "red-helmet": {
+    "asset": "../../assets/native/credits/red-helmet.png",
+    "source": "/Users/stefano/Desktop/Slider-app/Slider/Resources/Assets.xcassets/badges/red-helmet.imageset/red-helmet.png",
+    "sha256": "2a94b6c530958b4f53b0cb95a0d9a0257886571aed8643fd877dcb0437b7ec12"
+  },
+  "moto-red": {
+    "asset": "../../assets/native/credits/moto-red.png",
+    "source": "/Users/stefano/Desktop/Slider-app/Slider/Resources/Assets.xcassets/moto/moto-red.imageset/moto-red.png",
+    "sha256": "a51b518f648ee5df11fad3d40f73e515bc5ce70df4b2dd037a5480fae42af8e9"
+  },
+  "racer-blue": {
+    "asset": "../../assets/native/credits/racer-blue.png",
+    "source": "/Users/stefano/Desktop/Slider-app/Slider/Resources/Assets.xcassets/racers/racer-blue.imageset/racer-blu.png",
+    "sha256": "e82f63c5b4313f07f21d4f28cbeb53ac80123a23827b287ac7defe29f6015591"
+  },
+  "arrow-down": {
+    "asset": "../../assets/native/credits/arrow-down.png",
+    "source": "/Users/stefano/Desktop/Slider-app/Slider/Resources/Assets.xcassets/arrow-down.imageset/arrow-down.png",
+    "sha256": "13727c517aee0b0b637676b69af7f758b0f15945f358d587435f641518994891"
+  },
+  "arrow-up": {
+    "asset": "../../assets/native/credits/arrow-up.png",
+    "source": "/Users/stefano/Desktop/Slider-app/Slider/Resources/Assets.xcassets/arrow-up.imageset/arrow-up.png",
+    "sha256": "cb373f6bf22144f63f1cde098a43207bda64e021701e2913d994f6ee249e8dba"
+  },
+  "equal": {
+    "asset": "../../assets/native/credits/equal.png",
+    "source": "/Users/stefano/Desktop/Slider-app/Slider/Resources/Assets.xcassets/equal.imageset/equal.png",
+    "sha256": "053ff313f23b263eff964bfd888d82a65beb607620ec971b7e5a4aa7e6ab0ee6"
+  },
+  "trophy": {
+    "asset": "../../assets/native/credits/trophy.png",
+    "source": "/Users/stefano/Desktop/Slider-app/Slider/Resources/Assets.xcassets/trophy.imageset/trophy.png",
+    "sha256": "4a70c7f33c789f8955b8256ec9ee29b6898fa716c7cc228fdcdfeb5e62480915"
+  },
+  "finish-flag": {
+    "asset": "../../assets/native/credits/finish-flag.png",
+    "source": "/Users/stefano/Desktop/Slider-app/Slider/Resources/Assets.xcassets/finish-flag.imageset/finish-flag_1247940.png",
+    "sha256": "850ef3ca8945c4a801a69fb1e4b6c5ba320701a87768e59ccedcae5c91dbc848"
+  },
+  "multiple-users-silhouette": {
+    "asset": "../../assets/native/credits/multiple-users-silhouette.png",
+    "source": "/Users/stefano/Desktop/Slider-app/Slider/Resources/Assets.xcassets/multiple-users-silhouette.imageset/multiple-users-silhouette.png",
+    "sha256": "e6ee774c61b4b81947c472d2e20eea20176ee4d1e88466819517117b99cf0b13"
+  },
+  "mechanical-gears": {
+    "asset": "../../assets/native/credits/mechanical-gears.png",
+    "source": "/Users/stefano/Desktop/Slider-app/Slider/Resources/Assets.xcassets/mechanical-gears.imageset/mechanical-gears-.png",
+    "sha256": "c994e97eb20604d4a1a26a609f3d3ee9ae68104c7f8d6e3f84ecf491b7e955c6"
+  },
+  "crown": {
+    "asset": "../../assets/native/credits/crown.png",
+    "source": "/Users/stefano/Desktop/Slider-app/Slider/Resources/Assets.xcassets/crown.imageset/premium-quality.png",
+    "sha256": "e8bb58624f7f4c8f72e48e83703208daca151d634197ec6082a59d80a26444c7"
+  },
+  "track": {
+    "asset": "../../assets/native/credits/track.jpeg",
+    "source": "/Users/stefano/Desktop/Slider-app/Slider/Resources/Assets.xcassets/track.imageset/track.jpeg",
+    "sha256": "b617a91055e4917c84e98a814f03fbcc39fdad7dd618ca1682577b80456d9b9d"
+  },
+  "garage": {
+    "asset": "../../assets/native/credits/garage.jpg",
+    "source": "/Users/stefano/Desktop/Slider-app/Slider/Resources/Assets.xcassets/garage.imageset/garage.jpg",
+    "sha256": "b435e550eccf3facd8b916877ab1990e325229834407b41842ed26cc77a1f6fb"
+  },
+  "hourglass": {
+    "asset": "../../assets/native/credits/hourglass.png",
+    "source": "/Users/stefano/Desktop/Slider-app/Slider/Resources/Assets.xcassets/hourglass.imageset/hourglass.png",
+    "sha256": "b4b9e909c46dbda3e5a9e43f8b026e96ec62ee7dbba6b27c3f0fddca418b0738"
+  },
+  "edit-photo": {
+    "asset": "../../assets/native/credits/edit-photo.png",
+    "source": "/Users/stefano/Desktop/Slider-app/Slider/Resources/Assets.xcassets/edit-photo.imageset/edit.png",
+    "sha256": "27ad276513050029bf5f2d88e6a053f06d9c1a957d49140e2de0b4d8e0fd44a8"
+  },
+  "logout": {
+    "asset": "../../assets/native/credits/logout.png",
+    "source": "/Users/stefano/Desktop/Slider-app/Slider/Resources/Assets.xcassets/logout.imageset/logout.png",
+    "sha256": "2481eba57cc679ae6c5f9e1c7ff6b8c8040ead631a0e96a01066a5e80c30b6cb"
+  },
+  "plus": {
+    "asset": "../../assets/native/credits/plus.png",
+    "source": "/Users/stefano/Desktop/Slider-app/Slider/Resources/Assets.xcassets/plus.imageset/plus.png",
+    "sha256": "91727a6552737b27316783f430be92f70bc21df399f1b2033424910a701ae0f9"
+  },
+  "pro-pic": {
+    "asset": "../../assets/native/credits/pro-pic.png",
+    "source": "/Users/stefano/Desktop/Slider-app/Slider/Resources/Assets.xcassets/pro-pic.imageset/pro-pic.png",
+    "sha256": "ce398ec0f061c06239ba41036a923daded409abb1403532fcef0ab390af17881"
+  },
+  "warning": {
+    "asset": "../../assets/native/credits/warning.png",
+    "source": "/Users/stefano/Desktop/Slider-app/Slider/Resources/Assets.xcassets/warning.imageset/warning.png",
+    "sha256": "0fb393d86f8575527de8c1265f03cfab30dc5b27129f7b907dfa3e6ce5ac1422"
+  },
+  "black-crown": {
+    "asset": "../../assets/native/credits/black-crown.png",
+    "source": "/Users/stefano/Desktop/Slider-app/Slider/Resources/Assets.xcassets/black-crown.imageset/black-crown.png",
+    "sha256": "debb13b1c282696e73daabc79ebfe52a710590dc82616d89299f11d2422b0ca5"
+  },
+  "podium": {
+    "asset": "../../assets/native/credits/podium.png",
+    "source": "/Users/stefano/Desktop/Slider-app/Slider/Resources/Assets.xcassets/podium.imageset/podium.png",
+    "sha256": "3e13beaa6eb4dc5da2f4827b002c8af27a225871ac2c6ed5768c928b1a12e333"
+  }
+}

@@ -1,0 +1,474 @@
+[
+  {
+    "buttons": [
+      {
+        "disabled": false,
+        "h": 48,
+        "label": "Generale",
+        "w": 90
+      },
+      {
+        "disabled": false,
+        "h": 48,
+        "label": "Modifica lineup",
+        "w": 380
+      },
+      {
+        "disabled": false,
+        "h": 48,
+        "label": "Mostra risultati",
+        "w": 380
+      },
+      {
+        "disabled": false,
+        "h": 48,
+        "label": "",
+        "w": 48
+      },
+      {
+        "disabled": false,
+        "h": 68,
+        "label": "1\nIzan Guevara\n36,0",
+        "w": 398
+      },
+      {
+        "disabled": false,
+        "h": 68,
+        "label": "2\nMarco Bezzecchi\n32,0",
+        "w": 398
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Home",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Classifiche",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Leghe",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "News",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Impostazioni",
+        "w": 82
+      }
+    ],
+    "clientHeight": 762,
+    "clientWidth": 430,
+    "height": 956,
+    "missing": [],
+    "scrollHeight": 762,
+    "scrollWidth": 430,
+    "state": "upcoming",
+    "width": 430
+  },
+  {
+    "buttons": [
+      {
+        "disabled": false,
+        "h": 48,
+        "label": "Generale",
+        "w": 90
+      },
+      {
+        "disabled": false,
+        "h": 48,
+        "label": "Visualizza lineup",
+        "w": 380
+      },
+      {
+        "disabled": false,
+        "h": 48,
+        "label": "Mostra risultati",
+        "w": 380
+      },
+      {
+        "disabled": false,
+        "h": 48,
+        "label": "",
+        "w": 48
+      },
+      {
+        "disabled": false,
+        "h": 68,
+        "label": "1\nIzan Guevara\n36,0",
+        "w": 398
+      },
+      {
+        "disabled": false,
+        "h": 68,
+        "label": "2\nMarco Bezzecchi\n32,0",
+        "w": 398
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Home",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Classifiche",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Leghe",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "News",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Impostazioni",
+        "w": 82
+      }
+    ],
+    "clientHeight": 762,
+    "clientWidth": 430,
+    "height": 956,
+    "missing": [],
+    "scrollHeight": 762,
+    "scrollWidth": 430,
+    "state": "live",
+    "width": 430
+  },
+  {
+    "buttons": [
+      {
+        "disabled": false,
+        "h": 48,
+        "label": "Generale",
+        "w": 90
+      },
+      {
+        "disabled": true,
+        "h": 68,
+        "label": "Modifica lineup\nIn attesa dei risultati precedenti",
+        "w": 380
+      },
+      {
+        "disabled": true,
+        "h": 68,
+        "label": "Mostra risultati\nRisultati in elaborazione",
+        "w": 380
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Home",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Classifiche",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Leghe",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "News",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Impostazioni",
+        "w": 82
+      }
+    ],
+    "clientHeight": 762,
+    "clientWidth": 430,
+    "height": 956,
+    "missing": [],
+    "scrollHeight": 820,
+    "scrollWidth": 430,
+    "state": "waiting",
+    "width": 430
+  },
+  {
+    "buttons": [
+      {
+        "disabled": false,
+        "h": 48,
+        "label": "Generale",
+        "w": 90
+      },
+      {
+        "disabled": false,
+        "h": 48,
+        "label": "Modifica lineup",
+        "w": 380
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Home",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Classifiche",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Leghe",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "News",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Impostazioni",
+        "w": 82
+      }
+    ],
+    "clientHeight": 762,
+    "clientWidth": 430,
+    "height": 956,
+    "missing": [],
+    "scrollHeight": 762,
+    "scrollWidth": 430,
+    "state": "previousAbsent",
+    "width": 430
+  },
+  {
+    "buttons": [
+      {
+        "disabled": false,
+        "h": 48,
+        "label": "Generale",
+        "w": 90
+      },
+      {
+        "disabled": false,
+        "h": 48,
+        "label": "Modifica lineup",
+        "w": 380
+      },
+      {
+        "disabled": false,
+        "h": 48,
+        "label": "Mostra risultati",
+        "w": 380
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Home",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Classifiche",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Leghe",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "News",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Impostazioni",
+        "w": 82
+      }
+    ],
+    "clientWidth": 430,
+    "height": 956,
+    "missing": [],
+    "scrollWidth": 430,
+    "state": "empty",
+    "width": 430
+  },
+  {
+    "buttons": [
+      {
+        "disabled": false,
+        "h": 48,
+        "label": "Generale",
+        "w": 90
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Home",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Classifiche",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Leghe",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "News",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Impostazioni",
+        "w": 82
+      }
+    ],
+    "clientWidth": 430,
+    "height": 956,
+    "missing": [],
+    "scrollWidth": 430,
+    "state": "loading",
+    "width": 430
+  },
+  {
+    "buttons": [
+      {
+        "disabled": false,
+        "h": 48,
+        "label": "Generale",
+        "w": 90
+      },
+      {
+        "disabled": false,
+        "h": 48,
+        "label": "Riprova",
+        "w": 360
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Home",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Classifiche",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Leghe",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "News",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Impostazioni",
+        "w": 82
+      }
+    ],
+    "clientWidth": 430,
+    "height": 956,
+    "missing": [],
+    "scrollWidth": 430,
+    "state": "error",
+    "width": 430
+  },
+  {
+    "buttons": [
+      {
+        "disabled": false,
+        "h": 48,
+        "label": "Generale",
+        "w": 90
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Home",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Classifiche",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Leghe",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "News",
+        "w": 82
+      },
+      {
+        "disabled": false,
+        "h": 55,
+        "label": "Impostazioni",
+        "w": 82
+      }
+    ],
+    "clientWidth": 430,
+    "height": 956,
+    "missing": [],
+    "scrollWidth": 430,
+    "state": "noCircuit",
+    "width": 430
+  }
+]

@@ -1,0 +1,337 @@
+[
+  {
+    "broken": 0,
+    "buttons": [
+      "Seleziona lega, Generale",
+      "Home",
+      "Classifiche",
+      "Leghe",
+      "News",
+      "Impostazioni"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "classic"
+  },
+  {
+    "broken": 0,
+    "buttons": [
+      "Indietro",
+      "Seleziona lega, Generale",
+      "La tua posizione: 2, Pordenone, 101 punti",
+      "1, Apex demo, 111 punti",
+      "2, Pordenone, 101 punti, La tua squadra",
+      "3, Rimonta demo, 101 punti"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "lastGp"
+  },
+  {
+    "broken": 0,
+    "buttons": [
+      "Seleziona lega, Generale",
+      "Home",
+      "Classifiche",
+      "Leghe",
+      "News",
+      "Impostazioni"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "classicEmpty"
+  },
+  {
+    "broken": 0,
+    "buttons": [
+      "Seleziona lega, Generale",
+      "Home",
+      "Classifiche",
+      "Leghe",
+      "News",
+      "Impostazioni"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "classicLoading"
+  },
+  {
+    "broken": 0,
+    "buttons": [
+      "Seleziona lega, Generale",
+      "Riprova",
+      "Home",
+      "Classifiche",
+      "Leghe",
+      "News",
+      "Impostazioni"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "classicError"
+  },
+  {
+    "broken": 0,
+    "buttons": [
+      "Indietro",
+      "Seleziona lega, Generale"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "lastGpEmpty"
+  },
+  {
+    "broken": 0,
+    "buttons": [
+      "Indietro",
+      "Seleziona lega, Generale"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "lastGpLoading"
+  },
+  {
+    "broken": 0,
+    "buttons": [
+      "Indietro",
+      "Seleziona lega, Generale",
+      "Riprova"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "lastGpError"
+  },
+  {
+    "broken": 0,
+    "buttons": [
+      "Seleziona lega, Lega amici demo",
+      "Home",
+      "Classifiche",
+      "Leghe",
+      "News",
+      "Impostazioni"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "classicOtherLeague"
+  },
+  {
+    "broken": 0,
+    "buttons": [
+      "Indietro",
+      "Generale",
+      "Lega amici demo"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "leaguePicker"
+  },
+  {
+    "broken": 0,
+    "buttons": [
+      "Indietro",
+      "Seleziona lega, Generale",
+      "La tua posizione: 2, Pordenone, 101 punti",
+      "1, Apex demo, 111 punti",
+      "2, Pordenone, 101 punti, La tua squadra",
+      "3, Rimonta demo, 101 punti",
+      "OK"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "latecomer"
+  },
+  {
+    "broken": 0,
+    "buttons": [
+      "Indietro",
+      "Posizione 1. Pedro Acosta, 26 punti. Gara conclusa",
+      "Posizione 2. Ai Ogura, 21 punti. Gara conclusa",
+      "Posizione 3. Barry Baltus, 17 punti. Gara conclusa",
+      "Posizione 4. Tony Arbolino, 14 punti. Gara conclusa",
+      "Posizione 5. Marco Morelli, 12 punti. Gara conclusa",
+      "Posizione 6. Alvaro Carpe, 11 punti. Gara conclusa"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "teamPoints"
+  },
+  {
+    "broken": 0,
+    "buttons": [
+      "Indietro"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "teamPointsEmpty"
+  },
+  {
+    "broken": 0,
+    "buttons": [
+      "Indietro"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "teamPointsLoading"
+  },
+  {
+    "broken": 0,
+    "buttons": [
+      "Indietro",
+      "Riprova"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "teamPointsError"
+  },
+  {
+    "broken": 0,
+    "buttons": [
+      "Seleziona lega, Generale",
+      "Crea lega",
+      "Entra in una lega",
+      "PordenoneLa tua squadra",
+      "AdApex demo",
+      "RdRimonta demo",
+      "SvSquadra vuota demo",
+      "Home",
+      "Classifiche",
+      "Leghe",
+      "News",
+      "Impostazioni"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "teams"
+  },
+  {
+    "broken": 0,
+    "buttons": [
+      "Seleziona lega, Generale",
+      "Crea lega",
+      "Entra in una lega",
+      "Home",
+      "Classifiche",
+      "Leghe",
+      "News",
+      "Impostazioni"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "teamsEmpty"
+  },
+  {
+    "broken": 0,
+    "buttons": [
+      "Seleziona lega, Generale",
+      "Crea lega",
+      "Entra in una lega",
+      "Home",
+      "Classifiche",
+      "Leghe",
+      "News",
+      "Impostazioni"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "teamsLoading"
+  },
+  {
+    "broken": 0,
+    "buttons": [
+      "Seleziona lega, Generale",
+      "Crea lega",
+      "Entra in una lega",
+      "Riprova",
+      "Home",
+      "Classifiche",
+      "Leghe",
+      "News",
+      "Impostazioni"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "teamsError"
+  },
+  {
+    "broken": 0,
+    "buttons": [
+      "Indietro"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "roster"
+  },
+  {
+    "broken": 0,
+    "buttons": [
+      "Indietro"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "rosterEmpty"
+  },
+  {
+    "broken": 0,
+    "buttons": [
+      "Indietro"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "rosterLoading"
+  },
+  {
+    "broken": 0,
+    "buttons": [
+      "Indietro",
+      "Riprova"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "rosterError"
+  },
+  {
+    "broken": 0,
+    "buttons": [
+      "Seleziona lega, Generale",
+      "Crea lega",
+      "Entra in una lega",
+      "PordenoneLa tua squadra",
+      "AdApex demo",
+      "RdRimonta demo",
+      "SvSquadra vuota demo",
+      "Home",
+      "Classifiche",
+      "Leghe",
+      "News",
+      "Impostazioni",
+      "OK"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "emptyTeam"
+  },
+  {
+    "broken": 0,
+    "buttons": [
+      "Chiudi"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "winner"
+  },
+  {
+    "broken": 0,
+    "buttons": [
+      "Seleziona lega, Generale",
+      "Home",
+      "Classifiche",
+      "Leghe",
+      "News",
+      "Impostazioni"
+    ],
+    "overflow": 0,
+    "small": [],
+    "state": "winnerNotEligible"
+  }
+]

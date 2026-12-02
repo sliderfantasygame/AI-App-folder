@@ -1,0 +1,1728 @@
+{
+  "stateCount": 167,
+  "inventory": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37"
+  ],
+  "states": [
+    {
+      "group": 1,
+      "state": "upcoming",
+      "label": "Prossimo GP",
+      "inventory": [
+        "15",
+        "17"
+      ],
+      "evidence": "C regole client; P presentazione e dati demo",
+      "path": "index.html"
+    },
+    {
+      "group": 1,
+      "state": "live",
+      "label": "GP in corso",
+      "inventory": [
+        "16",
+        "17"
+      ],
+      "evidence": "C regole client; P presentazione e dati demo",
+      "path": "index.html"
+    },
+    {
+      "group": 1,
+      "state": "waiting",
+      "label": "Attesa risultati",
+      "inventory": [
+        "15",
+        "17"
+      ],
+      "evidence": "C regole client; P presentazione e dati demo",
+      "path": "index.html"
+    },
+    {
+      "group": 1,
+      "state": "previousAbsent",
+      "label": "Primo GP",
+      "inventory": [
+        "15"
+      ],
+      "evidence": "C regole client; P presentazione e dati demo",
+      "path": "index.html"
+    },
+    {
+      "group": 1,
+      "state": "empty",
+      "label": "Risultati vuoti",
+      "inventory": [
+        "15",
+        "17"
+      ],
+      "evidence": "C regole client; P presentazione e dati demo",
+      "path": "index.html"
+    },
+    {
+      "group": 1,
+      "state": "loading",
+      "label": "Caricamento",
+      "inventory": [
+        "15",
+        "16",
+        "17"
+      ],
+      "evidence": "P presentazione caricamento",
+      "path": "index.html"
+    },
+    {
+      "group": 1,
+      "state": "error",
+      "label": "Errore di caricamento",
+      "inventory": [
+        "15",
+        "16",
+        "17"
+      ],
+      "evidence": "C propagazione errore; P layout/retry",
+      "path": "index.html"
+    },
+    {
+      "group": 1,
+      "state": "noCircuit",
+      "label": "Calendario non disponibile",
+      "inventory": [
+        "17"
+      ],
+      "evidence": "C regole client; P presentazione e dati demo",
+      "path": "index.html"
+    },
+    {
+      "group": 1,
+      "state": "afterLastGP",
+      "label": "Dopo ultimo GP",
+      "inventory": [
+        "17"
+      ],
+      "evidence": "C regole client; P presentazione e dati demo",
+      "path": "index.html"
+    },
+    {
+      "group": 1,
+      "state": "liveCreated",
+      "label": "Squadra creata durante GP",
+      "inventory": [
+        "16",
+        "17"
+      ],
+      "evidence": "R banner nel tour; C condizione e testo Swift; P date dimostrative",
+      "path": "index.html"
+    },
+    {
+      "group": 2,
+      "state": "createEmpty",
+      "label": "Creazione: sei slot vuoti",
+      "inventory": [
+        "10"
+      ],
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "path": "group2/index.html"
+    },
+    {
+      "group": 2,
+      "state": "createSelected",
+      "label": "Creazione: formazione completa",
+      "inventory": [
+        "10"
+      ],
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "path": "group2/index.html"
+    },
+    {
+      "group": 2,
+      "state": "edit",
+      "label": "Modifica formazione",
+      "inventory": [
+        "12"
+      ],
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "path": "group2/index.html"
+    },
+    {
+      "group": 2,
+      "state": "readonly",
+      "label": "Formazione durante GP",
+      "inventory": [
+        "13"
+      ],
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "path": "group2/index.html"
+    },
+    {
+      "group": 2,
+      "state": "winter",
+      "label": "Creazione in pausa invernale",
+      "inventory": [
+        "14"
+      ],
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "path": "group2/index.html"
+    },
+    {
+      "group": 2,
+      "state": "pickerCreate",
+      "label": "Selezione pilota: creazione",
+      "inventory": [
+        "11"
+      ],
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "path": "group2/index.html"
+    },
+    {
+      "group": 2,
+      "state": "pickerReplacement",
+      "label": "Selezione pilota: sostituzione",
+      "inventory": [
+        "11"
+      ],
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "path": "group2/index.html"
+    },
+    {
+      "group": 2,
+      "state": "pickerLoading",
+      "label": "Caricamento piloti",
+      "inventory": [
+        "11"
+      ],
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "path": "group2/index.html"
+    },
+    {
+      "group": 2,
+      "state": "pickerEmpty",
+      "label": "Nessun pilota ricevuto",
+      "inventory": [
+        "11"
+      ],
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "path": "group2/index.html"
+    },
+    {
+      "group": 2,
+      "state": "pickerError",
+      "label": "Errore elenco piloti",
+      "inventory": [
+        "11"
+      ],
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "path": "group2/index.html"
+    },
+    {
+      "group": 2,
+      "state": "incomplete",
+      "label": "Formazione incompleta",
+      "inventory": [
+        "10"
+      ],
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "path": "group2/index.html"
+    },
+    {
+      "group": 2,
+      "state": "duplicate",
+      "label": "Pilota duplicato",
+      "inventory": [
+        "12"
+      ],
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "path": "group2/index.html"
+    },
+    {
+      "group": 2,
+      "state": "overBudget",
+      "label": "Crediti insufficienti",
+      "inventory": [
+        "12"
+      ],
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "path": "group2/index.html"
+    },
+    {
+      "group": 2,
+      "state": "twoChanges",
+      "label": "Due nuovi piloti",
+      "inventory": [
+        "12"
+      ],
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "path": "group2/index.html"
+    },
+    {
+      "group": 2,
+      "state": "tooManyChanges",
+      "label": "Tre nuovi piloti",
+      "inventory": [
+        "12"
+      ],
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "path": "group2/index.html"
+    },
+    {
+      "group": 2,
+      "state": "noBaseline",
+      "label": "Formazione precedente assente",
+      "inventory": [
+        "12"
+      ],
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "path": "group2/index.html"
+    },
+    {
+      "group": 2,
+      "state": "saving",
+      "label": "Salvataggio in corso",
+      "inventory": [
+        "12"
+      ],
+      "evidence": "P scenario dimostrativo di esito; nessuna richiesta backend effettuata",
+      "path": "group2/index.html"
+    },
+    {
+      "group": 2,
+      "state": "saved",
+      "label": "Salvataggio confermato",
+      "inventory": [
+        "12"
+      ],
+      "evidence": "P scenario dimostrativo di esito; nessuna richiesta backend effettuata",
+      "path": "group2/index.html"
+    },
+    {
+      "group": 2,
+      "state": "rejected",
+      "label": "Salvataggio rifiutato",
+      "inventory": [
+        "12"
+      ],
+      "evidence": "P scenario dimostrativo di esito; nessuna richiesta backend effettuata",
+      "path": "group2/index.html"
+    },
+    {
+      "group": 2,
+      "state": "unknown",
+      "label": "Esito non verificato",
+      "inventory": [
+        "12"
+      ],
+      "evidence": "P scenario dimostrativo di esito; nessuna richiesta backend effettuata",
+      "path": "group2/index.html"
+    },
+    {
+      "group": 2,
+      "state": "result",
+      "label": "Dettaglio ultimo GP",
+      "inventory": [
+        "23"
+      ],
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "path": "group2/index.html"
+    },
+    {
+      "group": 2,
+      "state": "stats2026",
+      "label": "Statistiche 2026",
+      "inventory": [
+        "24"
+      ],
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "path": "group2/index.html"
+    },
+    {
+      "group": 2,
+      "state": "stats2025",
+      "label": "Selezione stagione 2025",
+      "inventory": [
+        "24"
+      ],
+      "evidence": "R opzione2025 osservata; P caricamento, dati2025 non osservati",
+      "path": "group2/index.html"
+    },
+    {
+      "group": 2,
+      "state": "statsOnly",
+      "label": "Statistiche dal selettore",
+      "inventory": [
+        "24"
+      ],
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "path": "group2/index.html"
+    },
+    {
+      "group": 2,
+      "state": "statsError",
+      "label": "Errore statistiche",
+      "inventory": [
+        "24"
+      ],
+      "evidence": "C regole da sorgente; R roster/costi; P rappresentazione dello stato",
+      "path": "group2/index.html"
+    },
+    {
+      "group": 2,
+      "state": "statsEmpty",
+      "label": "Statistiche senza risultati",
+      "inventory": [
+        "24"
+      ],
+      "evidence": "P esempio risposta vuota, non stato reale della stagione2026",
+      "path": "group2/index.html"
+    },
+    {
+      "group": 2,
+      "state": "statsDemo",
+      "label": "Statistiche: esempio grafici popolati",
+      "inventory": [
+        "24"
+      ],
+      "evidence": "P dataset interamente sintetico6GP; tipi grafico C; non statistiche reali di Izan",
+      "path": "group2/index.html"
+    },
+    {
+      "group": 3,
+      "state": "classic",
+      "label": "Classifica generale",
+      "inventory": [
+        "18"
+      ],
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "path": "group3/index.html"
+    },
+    {
+      "group": 3,
+      "state": "lastGp",
+      "label": "Risultati ultimo GP",
+      "inventory": [
+        "19"
+      ],
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "path": "group3/index.html"
+    },
+    {
+      "group": 3,
+      "state": "classicEmpty",
+      "label": "classic · empty",
+      "inventory": [
+        "18"
+      ],
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "path": "group3/index.html"
+    },
+    {
+      "group": 3,
+      "state": "classicLoading",
+      "label": "classic · loading",
+      "inventory": [
+        "18"
+      ],
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "path": "group3/index.html"
+    },
+    {
+      "group": 3,
+      "state": "classicError",
+      "label": "classic · error",
+      "inventory": [
+        "18"
+      ],
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "path": "group3/index.html"
+    },
+    {
+      "group": 3,
+      "state": "lastGpEmpty",
+      "label": "lastGp · empty",
+      "inventory": [
+        "19"
+      ],
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "path": "group3/index.html"
+    },
+    {
+      "group": 3,
+      "state": "lastGpLoading",
+      "label": "lastGp · loading",
+      "inventory": [
+        "19"
+      ],
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "path": "group3/index.html"
+    },
+    {
+      "group": 3,
+      "state": "lastGpError",
+      "label": "lastGp · error",
+      "inventory": [
+        "19"
+      ],
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "path": "group3/index.html"
+    },
+    {
+      "group": 3,
+      "state": "classicOtherLeague",
+      "label": "Classifica altra lega",
+      "inventory": [
+        "18"
+      ],
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "path": "group3/index.html"
+    },
+    {
+      "group": 3,
+      "state": "leaguePicker",
+      "label": "Seleziona lega",
+      "inventory": [
+        "18",
+        "19",
+        "21"
+      ],
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "path": "group3/index.html"
+    },
+    {
+      "group": 3,
+      "state": "latecomer",
+      "label": "Squadra entrata durante GP",
+      "inventory": [
+        "19"
+      ],
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "path": "group3/index.html"
+    },
+    {
+      "group": 3,
+      "state": "teamPoints",
+      "label": "teamPoints",
+      "inventory": [
+        "20"
+      ],
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "path": "group3/index.html"
+    },
+    {
+      "group": 3,
+      "state": "teamPointsEmpty",
+      "label": "teamPoints · empty",
+      "inventory": [
+        "20"
+      ],
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "path": "group3/index.html"
+    },
+    {
+      "group": 3,
+      "state": "teamPointsLoading",
+      "label": "teamPoints · loading",
+      "inventory": [
+        "20"
+      ],
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "path": "group3/index.html"
+    },
+    {
+      "group": 3,
+      "state": "teamPointsError",
+      "label": "teamPoints · error",
+      "inventory": [
+        "20"
+      ],
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "path": "group3/index.html"
+    },
+    {
+      "group": 3,
+      "state": "teams",
+      "label": "teams",
+      "inventory": [
+        "21"
+      ],
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "path": "group3/index.html"
+    },
+    {
+      "group": 3,
+      "state": "teamsEmpty",
+      "label": "teams · empty",
+      "inventory": [
+        "21"
+      ],
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "path": "group3/index.html"
+    },
+    {
+      "group": 3,
+      "state": "teamsLoading",
+      "label": "teams · loading",
+      "inventory": [
+        "21"
+      ],
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "path": "group3/index.html"
+    },
+    {
+      "group": 3,
+      "state": "teamsError",
+      "label": "teams · error",
+      "inventory": [
+        "21"
+      ],
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "path": "group3/index.html"
+    },
+    {
+      "group": 3,
+      "state": "roster",
+      "label": "roster",
+      "inventory": [
+        "22"
+      ],
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "path": "group3/index.html"
+    },
+    {
+      "group": 3,
+      "state": "rosterEmpty",
+      "label": "roster · empty",
+      "inventory": [
+        "22"
+      ],
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "path": "group3/index.html"
+    },
+    {
+      "group": 3,
+      "state": "rosterLoading",
+      "label": "roster · loading",
+      "inventory": [
+        "22"
+      ],
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "path": "group3/index.html"
+    },
+    {
+      "group": 3,
+      "state": "rosterError",
+      "label": "roster · error",
+      "inventory": [
+        "22"
+      ],
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "path": "group3/index.html"
+    },
+    {
+      "group": 3,
+      "state": "emptyTeam",
+      "label": "Squadra senza piloti",
+      "inventory": [
+        "21",
+        "22"
+      ],
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "path": "group3/index.html"
+    },
+    {
+      "group": 3,
+      "state": "winner",
+      "label": "Vittoria campionato",
+      "inventory": [
+        "37"
+      ],
+      "evidence": "C trigger; P vittoria dimostrativa, non esito reale",
+      "path": "group3/index.html"
+    },
+    {
+      "group": 3,
+      "state": "winnerNotEligible",
+      "label": "Flag vittoria non soddisfatti",
+      "inventory": [
+        "18",
+        "37"
+      ],
+      "evidence": "C regole sorgente; P dati e presentazione",
+      "path": "group3/index.html"
+    },
+    {
+      "group": 4,
+      "state": "splash",
+      "label": "splash",
+      "inventory": [
+        "01"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "bootstrap",
+      "label": "bootstrap",
+      "inventory": [
+        "01"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "updateRequired",
+      "label": "updateRequired",
+      "inventory": [
+        "01"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "bootstrapError",
+      "label": "bootstrapError",
+      "inventory": [
+        "01"
+      ],
+      "evidence": "P recupero errore; non sostituisce catch versione che prosegue",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "login",
+      "label": "login",
+      "inventory": [
+        "02"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "loginKeyboard",
+      "label": "loginKeyboard",
+      "inventory": [
+        "02"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "loginLoading",
+      "label": "loginLoading",
+      "inventory": [
+        "02"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "loginError",
+      "label": "loginError",
+      "inventory": [
+        "02"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "signup",
+      "label": "signup",
+      "inventory": [
+        "03"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "signupKeyboard",
+      "label": "signupKeyboard",
+      "inventory": [
+        "03"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "signupInvalidPassword",
+      "label": "signupInvalidPassword",
+      "inventory": [
+        "03"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "signupLoading",
+      "label": "signupLoading",
+      "inventory": [
+        "03"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "signupError",
+      "label": "signupError",
+      "inventory": [
+        "03"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "recovery",
+      "label": "recovery",
+      "inventory": [
+        "04"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "recoveryLoading",
+      "label": "recoveryLoading",
+      "inventory": [
+        "04"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "recoverySuccess",
+      "label": "recoverySuccess",
+      "inventory": [
+        "04"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "recoveryError",
+      "label": "recoveryError",
+      "inventory": [
+        "04"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "verifyEmailSent",
+      "label": "verifyEmailSent",
+      "inventory": [
+        "05"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "emailUnverified",
+      "label": "emailUnverified",
+      "inventory": [
+        "05"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "verificationSendError",
+      "label": "verificationSendError",
+      "inventory": [
+        "05"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "appleSystem",
+      "label": "appleSystem",
+      "inventory": [
+        "02"
+      ],
+      "evidence": "C entry AuthenticationServices; P superficie sistema illustrativa, nessuna autenticazione",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "appleCancelled",
+      "label": "appleCancelled",
+      "inventory": [
+        "02"
+      ],
+      "evidence": "P rappresentazione annullamento; callback custom errore/cancel assente dal sorgente",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "appleError",
+      "label": "appleError",
+      "inventory": [
+        "02"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "chooseLeague",
+      "label": "chooseLeague",
+      "inventory": [
+        "06"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "chooseLeagueStarted",
+      "label": "chooseLeagueStarted",
+      "inventory": [
+        "06"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "createLeagueOnboarding",
+      "label": "createLeagueOnboarding",
+      "inventory": [
+        "07"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "createLeagueOnboardingLoading",
+      "label": "createLeagueOnboardingLoading",
+      "inventory": [
+        "07"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "createLeagueOnboardingError",
+      "label": "createLeagueOnboardingError",
+      "inventory": [
+        "07"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "joinLeagueOnboarding",
+      "label": "joinLeagueOnboarding",
+      "inventory": [
+        "08"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "joinLeagueOnboardingLoading",
+      "label": "joinLeagueOnboardingLoading",
+      "inventory": [
+        "08"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "joinLeagueOnboardingError",
+      "label": "joinLeagueOnboardingError",
+      "inventory": [
+        "08"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "createLeagueFromLeagues",
+      "label": "createLeagueFromLeagues",
+      "inventory": [
+        "07"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "createLeagueFromLeaguesLoading",
+      "label": "createLeagueFromLeaguesLoading",
+      "inventory": [
+        "07"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "createLeagueFromLeaguesError",
+      "label": "createLeagueFromLeaguesError",
+      "inventory": [
+        "07"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "joinLeagueFromLeagues",
+      "label": "joinLeagueFromLeagues",
+      "inventory": [
+        "08"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "joinLeagueFromLeaguesLoading",
+      "label": "joinLeagueFromLeaguesLoading",
+      "inventory": [
+        "08"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "joinLeagueFromLeaguesError",
+      "label": "joinLeagueFromLeaguesError",
+      "inventory": [
+        "08"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "createLeagueInvalid",
+      "label": "createLeagueInvalid",
+      "inventory": [
+        "07"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "createLeagueCopied",
+      "label": "createLeagueCopied",
+      "inventory": [
+        "07"
+      ],
+      "evidence": "C copia valori presenti prima di creare; P conferma locale senza clipboardreale",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "createTeam",
+      "label": "createTeam",
+      "inventory": [
+        "09"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "createTeamKeyboard",
+      "label": "createTeamKeyboard",
+      "inventory": [
+        "09"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "createTeamInvalid",
+      "label": "createTeamInvalid",
+      "inventory": [
+        "09"
+      ],
+      "evidence": "C struttura/regole; P rappresentazione e dati demo",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "photoPermission",
+      "label": "photoPermission",
+      "inventory": [
+        "09"
+      ],
+      "evidence": "C PhotoLibrary e limite5MiB; P copy/superficie sistema senza permessireali",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "photoPicker",
+      "label": "photoPicker",
+      "inventory": [
+        "09"
+      ],
+      "evidence": "C PhotoLibrary e limite5MiB; P copy/superficie sistema senza permessireali",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "photoDenied",
+      "label": "photoDenied",
+      "inventory": [
+        "09"
+      ],
+      "evidence": "C PhotoLibrary e limite5MiB; P copy/superficie sistema senza permessireali",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "photoCancelled",
+      "label": "photoCancelled",
+      "inventory": [
+        "09"
+      ],
+      "evidence": "C PhotoLibrary e limite5MiB; P copy/superficie sistema senza permessireali",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 4,
+      "state": "photoTooLarge",
+      "label": "photoTooLarge",
+      "inventory": [
+        "09"
+      ],
+      "evidence": "C PhotoLibrary e limite5MiB; P copy/superficie sistema senza permessireali",
+      "path": "group4/index.html"
+    },
+    {
+      "group": 5,
+      "state": "news",
+      "label": "News",
+      "inventory": [
+        "25"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "newsLoading",
+      "label": "Caricamento notizie",
+      "inventory": [
+        "25"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "newsEmpty",
+      "label": "Nessuna notizia",
+      "inventory": [
+        "25"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "newsError",
+      "label": "Errore feed",
+      "inventory": [
+        "25"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "article",
+      "label": "Articolo esterno",
+      "inventory": [
+        "26"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "articleLoading",
+      "label": "Articolo in caricamento",
+      "inventory": [
+        "26"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "articleError",
+      "label": "Articolo non disponibile",
+      "inventory": [
+        "26"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "settings",
+      "label": "Impostazioni",
+      "inventory": [
+        "27"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "settingsLoading",
+      "label": "Profilo in caricamento",
+      "inventory": [
+        "27"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "settingsError",
+      "label": "Errore profilo",
+      "inventory": [
+        "27"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "profilePhoto",
+      "label": "Foto profilo · sistema",
+      "inventory": [
+        "27"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "profilePhotoDenied",
+      "label": "Foto profilo · permesso negato",
+      "inventory": [
+        "27"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "profilePhotoSaving",
+      "label": "Aggiornamento foto profilo",
+      "inventory": [
+        "27"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "profilePhotoError",
+      "label": "Errore aggiornamento foto",
+      "inventory": [
+        "27"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "myTeams",
+      "label": "Le mie squadre",
+      "inventory": [
+        "28"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "myTeamsEmpty",
+      "label": "Mie squadre vuote",
+      "inventory": [
+        "28"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "myTeamsLoading",
+      "label": "Caricamento mie squadre",
+      "inventory": [
+        "28"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "myTeamSwipe",
+      "label": "Mia squadra · elimina",
+      "inventory": [
+        "28"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "editTeam",
+      "label": "Modifica squadra",
+      "inventory": [
+        "29"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "editNoChanges",
+      "label": "Nessuna modifica",
+      "inventory": [
+        "29"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "editInvalidName",
+      "label": "Nome non valido",
+      "inventory": [
+        "29"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "editImageTooLarge",
+      "label": "Immagine troppo grande",
+      "inventory": [
+        "29"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "editSaving",
+      "label": "Modifica in corso",
+      "inventory": [
+        "29"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "editError",
+      "label": "Modifica non riuscita",
+      "inventory": [
+        "29"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "editUnknown",
+      "label": "Esito modifica incerto",
+      "inventory": [
+        "29"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "teamPhoto",
+      "label": "Foto squadra · sistema",
+      "inventory": [
+        "29"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "motoSheet",
+      "label": "Colore moto",
+      "inventory": [
+        "30"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "editSuccess",
+      "label": "Modifica confermata · ritorno",
+      "inventory": [
+        "27",
+        "29"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "manageLeagues",
+      "label": "Gestisci leghe",
+      "inventory": [
+        "31"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "leagueMemberDenied",
+      "label": "Lega membro · accesso negato",
+      "inventory": [
+        "31"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "leagueSwipe",
+      "label": "Lega amministrata · elimina",
+      "inventory": [
+        "31"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "manageLeaguesEmpty",
+      "label": "Nessuna lega",
+      "inventory": [
+        "31"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "adminTeams",
+      "label": "Squadre amministrate",
+      "inventory": [
+        "32"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "adminTeamsLoading",
+      "label": "Caricamento squadre",
+      "inventory": [
+        "32"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "adminTeamsEmpty",
+      "label": "Lega senza squadre",
+      "inventory": [
+        "32"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "adminTeamsError",
+      "label": "Errore squadre",
+      "inventory": [
+        "32"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "adminTeamSwipe",
+      "label": "Squadra amministrata · elimina",
+      "inventory": [
+        "32"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "teamDeleting",
+      "label": "Eliminazione in corso · team",
+      "inventory": [
+        "28"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "teamDeleteError",
+      "label": "Eliminazione non riuscita · team",
+      "inventory": [
+        "28"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "teamDeleteUnknown",
+      "label": "Esito eliminazione incerto · team",
+      "inventory": [
+        "28"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "leagueDeleting",
+      "label": "Eliminazione in corso · league",
+      "inventory": [
+        "31"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "leagueDeleteError",
+      "label": "Eliminazione non riuscita · league",
+      "inventory": [
+        "31"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "leagueDeleteUnknown",
+      "label": "Esito eliminazione incerto · league",
+      "inventory": [
+        "31"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "info",
+      "label": "Informazioni",
+      "inventory": [
+        "33"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "credits",
+      "label": "Crediti risorse",
+      "inventory": [
+        "34"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "rules",
+      "label": "Regolamento",
+      "inventory": [
+        "35"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "privacy",
+      "label": "Privacy policy",
+      "inventory": [
+        "35"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "terms",
+      "label": "Termini e condizioni",
+      "inventory": [
+        "35"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "legalLoading",
+      "label": "Contenuto legale · caricamento",
+      "inventory": [
+        "35"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "legalError",
+      "label": "Contenuto legale non disponibile",
+      "inventory": [
+        "35"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "feedback",
+      "label": "Feedback · Mail sistema",
+      "inventory": [
+        "36"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "feedbackUnavailable",
+      "label": "Mail non disponibile",
+      "inventory": [
+        "36"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "logoutLoading",
+      "label": "Uscita in corso",
+      "inventory": [
+        "27"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "logoutError",
+      "label": "Uscita non riuscita",
+      "inventory": [
+        "27"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "deleteAccount",
+      "label": "Elimina account · conferma",
+      "inventory": [
+        "33"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "deleteAccountLoading",
+      "label": "Eliminazione account in corso",
+      "inventory": [
+        "33"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    },
+    {
+      "group": 5,
+      "state": "deleteAccountError",
+      "label": "Errore eliminazione account",
+      "inventory": [
+        "33"
+      ],
+      "evidence": "C: sorgente Swift; composizione grafica P; dati demo",
+      "path": "group5/index.html"
+    }
+  ]
+}

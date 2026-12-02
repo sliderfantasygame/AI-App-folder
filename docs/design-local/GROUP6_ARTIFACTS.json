@@ -1,0 +1,1088 @@
+{
+  "version": "2026-11-28",
+  "renderedAssets": [
+    {
+      "path": "assets/badges-drive-selected/chrono.png",
+      "bytes": 24506,
+      "sha256": "fe55b103f1cfc8c2a76ff0a9e8c8232c88c56eb0d946a68d80605297fbcac522",
+      "classification": "original"
+    },
+    {
+      "path": "assets/badges-drive-selected/crash.png",
+      "bytes": 23801,
+      "sha256": "1dfd67958db22588e77f1869c2c3ced37e081d5dfb1d1a30c592935d458460c1",
+      "classification": "original"
+    },
+    {
+      "path": "assets/badges-drive-selected/finished.png",
+      "bytes": 20653,
+      "sha256": "3a4a55a43bef87fbea5738e9bfd5eea9b7f90b2173c0d9182a47cfa2a0a0ee16",
+      "classification": "original"
+    },
+    {
+      "path": "assets/badges-drive-selected/motorcycle.png",
+      "bytes": 28540,
+      "sha256": "d685f5a97f6332a4afe82d97056b7830d826c72ce673250aaa207cbd8db5c59a",
+      "classification": "original"
+    },
+    {
+      "path": "assets/badges-drive-selected/overtake.png",
+      "bytes": 19590,
+      "sha256": "5e7a1fd0a75e473800e1893da8c594b7719132dfc42cb0ca3f1d257298e58ca4",
+      "classification": "original"
+    },
+    {
+      "path": "assets/badges-drive-selected/red-helmet.png",
+      "bytes": 21685,
+      "sha256": "2a94b6c530958b4f53b0cb95a0d9a0257886571aed8643fd877dcb0437b7ec12",
+      "classification": "original"
+    },
+    {
+      "path": "assets/brand/slider-logo-original.png",
+      "bytes": 838297,
+      "sha256": "5784514526342490b96c7eadeca04e3455b68c7779c4ae0cd4d2a8821e1f386f",
+      "classification": "original"
+    },
+    {
+      "path": "assets/circuits/slider-mandalika.png",
+      "bytes": 181529,
+      "sha256": "1244c12afed30e2223b01cc5777c914bc279354ee7f5dcc1ed4842d448076a61",
+      "classification": "original"
+    },
+    {
+      "path": "assets/circuits/slider-sepang.png",
+      "bytes": 25684,
+      "sha256": "a6e21d8e34c5f5a5b5780da54746838fd508f9de615d23377412d923f2de6aa4",
+      "classification": "original"
+    },
+    {
+      "path": "assets/design-proposals/helmet-blue-demo.png",
+      "bytes": 1635991,
+      "sha256": "cf55205aed6e0984a4b0b7f6afecc2b2130656af9b4bb604548f37e646816973",
+      "classification": "demo"
+    },
+    {
+      "path": "assets/design-proposals/helmet-orange-demo.png",
+      "bytes": 1380864,
+      "sha256": "412508ad4da34fc75bd66cf76be64438c35cbe47296140d5813cc2f53e3b333c",
+      "classification": "demo"
+    },
+    {
+      "path": "assets/design-proposals/helmet-red-demo.png",
+      "bytes": 1619194,
+      "sha256": "beddfcb6d46212f2dcdc6c31a986faf22d2557218085cdefdf3fd580c5aea88a",
+      "classification": "demo"
+    },
+    {
+      "path": "assets/design-proposals/helmet-yellow-demo.png",
+      "bytes": 1490770,
+      "sha256": "1241d591eab0cd8282a5b505b8d69a069148fb97bae23c65e0606d2dd9cf2df7",
+      "classification": "demo"
+    },
+    {
+      "path": "assets/design-proposals/home-race-bike-r2.png",
+      "bytes": 2137460,
+      "sha256": "710c6672905e1bf6699af2c670bcc08652d15788f300ad283c309bf4499bad74",
+      "classification": "demo"
+    },
+    {
+      "path": "assets/design-proposals/home-track-background-r2.png",
+      "bytes": 1651736,
+      "sha256": "77384fc3a7de42747d59455cd03234454720d7f2c488e1f86ddb570b6940266c",
+      "classification": "demo"
+    },
+    {
+      "path": "assets/design-proposals/team-mountain-demo.png",
+      "bytes": 1529435,
+      "sha256": "19a04bbcbb0c12472389472bcf7348b4f9701fbaa53c3039a9a6ec2a801a7f66",
+      "classification": "demo"
+    },
+    {
+      "path": "assets/flags/id.svg",
+      "bytes": 178,
+      "sha256": "5cd3acc4939dd7eae6318c8d75df8c0d1733f650e2504a2635b0dbf3dfabb040",
+      "classification": "third-party/reference"
+    },
+    {
+      "path": "assets/flags/my.svg",
+      "bytes": 1378,
+      "sha256": "bb30e84a099d2d9dc286ab091bdd40ae7a8e332eb49827f2df4f11803e613667",
+      "classification": "third-party/reference"
+    },
+    {
+      "path": "assets/native/credits/arrow-down.png",
+      "bytes": 17828,
+      "sha256": "13727c517aee0b0b637676b69af7f758b0f15945f358d587435f641518994891",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/credits/arrow-up.png",
+      "bytes": 20432,
+      "sha256": "cb373f6bf22144f63f1cde098a43207bda64e021701e2913d994f6ee249e8dba",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/credits/black-crown.png",
+      "bytes": 7001,
+      "sha256": "debb13b1c282696e73daabc79ebfe52a710590dc82616d89299f11d2422b0ca5",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/credits/chrono.png",
+      "bytes": 24506,
+      "sha256": "fe55b103f1cfc8c2a76ff0a9e8c8232c88c56eb0d946a68d80605297fbcac522",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/credits/crash.png",
+      "bytes": 23801,
+      "sha256": "1dfd67958db22588e77f1869c2c3ced37e081d5dfb1d1a30c592935d458460c1",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/credits/crown.png",
+      "bytes": 12560,
+      "sha256": "e8bb58624f7f4c8f72e48e83703208daca151d634197ec6082a59d80a26444c7",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/credits/edit-photo.png",
+      "bytes": 16989,
+      "sha256": "27ad276513050029bf5f2d88e6a053f06d9c1a957d49140e2de0b4d8e0fd44a8",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/credits/equal.png",
+      "bytes": 16812,
+      "sha256": "053ff313f23b263eff964bfd888d82a65beb607620ec971b7e5a4aa7e6ab0ee6",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/credits/finish-flag.png",
+      "bytes": 23062,
+      "sha256": "850ef3ca8945c4a801a69fb1e4b6c5ba320701a87768e59ccedcae5c91dbc848",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/credits/finished.png",
+      "bytes": 20653,
+      "sha256": "3a4a55a43bef87fbea5738e9bfd5eea9b7f90b2173c0d9182a47cfa2a0a0ee16",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/credits/garage.jpg",
+      "bytes": 76503,
+      "sha256": "b435e550eccf3facd8b916877ab1990e325229834407b41842ed26cc77a1f6fb",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/credits/hourglass.png",
+      "bytes": 19291,
+      "sha256": "b4b9e909c46dbda3e5a9e43f8b026e96ec62ee7dbba6b27c3f0fddca418b0738",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/credits/injured.png",
+      "bytes": 11332,
+      "sha256": "7c802bf6829ec05c3a1ecaf71df09f4ad9d596110752dcd9b140f86d3a2b2a84",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/credits/logout.png",
+      "bytes": 19375,
+      "sha256": "2481eba57cc679ae6c5f9e1c7ff6b8c8040ead631a0e96a01066a5e80c30b6cb",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/credits/mechanical-gears.png",
+      "bytes": 11354,
+      "sha256": "c994e97eb20604d4a1a26a609f3d3ee9ae68104c7f8d6e3f84ecf491b7e955c6",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/credits/moto-red.png",
+      "bytes": 29250,
+      "sha256": "a51b518f648ee5df11fad3d40f73e515bc5ce70df4b2dd037a5480fae42af8e9",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/credits/motorcycle.png",
+      "bytes": 28540,
+      "sha256": "d685f5a97f6332a4afe82d97056b7830d826c72ce673250aaa207cbd8db5c59a",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/credits/multiple-users-silhouette.png",
+      "bytes": 8859,
+      "sha256": "e6ee774c61b4b81947c472d2e20eea20176ee4d1e88466819517117b99cf0b13",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/credits/overtake.png",
+      "bytes": 19590,
+      "sha256": "5e7a1fd0a75e473800e1893da8c594b7719132dfc42cb0ca3f1d257298e58ca4",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/credits/plus.png",
+      "bytes": 24300,
+      "sha256": "91727a6552737b27316783f430be92f70bc21df399f1b2033424910a701ae0f9",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/credits/podium.png",
+      "bytes": 8087,
+      "sha256": "3e13beaa6eb4dc5da2f4827b002c8af27a225871ac2c6ed5768c928b1a12e333",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/credits/pro-pic.png",
+      "bytes": 36696,
+      "sha256": "ce398ec0f061c06239ba41036a923daded409abb1403532fcef0ab390af17881",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/credits/racer-blue.png",
+      "bytes": 29688,
+      "sha256": "e82f63c5b4313f07f21d4f28cbeb53ac80123a23827b287ac7defe29f6015591",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/credits/red-helmet.png",
+      "bytes": 21685,
+      "sha256": "2a94b6c530958b4f53b0cb95a0d9a0257886571aed8643fd877dcb0437b7ec12",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/credits/track.jpeg",
+      "bytes": 146078,
+      "sha256": "b617a91055e4917c84e98a814f03fbcc39fdad7dd618ca1682577b80456d9b9d",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/credits/trophy.png",
+      "bytes": 17314,
+      "sha256": "4a70c7f33c789f8955b8256ec9ee29b6898fa716c7cc228fdcdfeb5e62480915",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/credits/warning.png",
+      "bytes": 12560,
+      "sha256": "0fb393d86f8575527de8c1265f03cfab30dc5b27129f7b907dfa3e6ce5ac1422",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/moto-blue.png",
+      "bytes": 29197,
+      "sha256": "628fa9a435d1675e2c29258e6a0204e41b74fba97aed24f26e9f418052ce80d0",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/moto-green.png",
+      "bytes": 29039,
+      "sha256": "2fcb6ab8ff702bdc0d87be501075c473d5b47da1567040c10514bbbf33c2029a",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/moto-orange.png",
+      "bytes": 28674,
+      "sha256": "1f38ceaf288698c03cbc2fe4a9d67c1ef2532d944bcd130f35827e8e4ea9f72c",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/moto-red.png",
+      "bytes": 29250,
+      "sha256": "a51b518f648ee5df11fad3d40f73e515bc5ce70df4b2dd037a5480fae42af8e9",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/moto-yellow.png",
+      "bytes": 29070,
+      "sha256": "352cd74cb0ca677525bb61e1a43cc8386f70ff5ff4055b6d55751a527e771aa6",
+      "classification": "original"
+    },
+    {
+      "path": "assets/native/podium.png",
+      "bytes": 8087,
+      "sha256": "3e13beaa6eb4dc5da2f4827b002c8af27a225871ac2c6ed5768c928b1a12e333",
+      "classification": "original"
+    }
+  ],
+  "designFiles": [
+    {
+      "path": "design/components.js",
+      "sha256": "bda04b41ac4d6e47ac464fd6ac7980722d201817337afa3183aba756b5f9ad93"
+    },
+    {
+      "path": "design/fixtures.json",
+      "sha256": "3cb6a9f8a3973fb8498ec4e240ff4a130e03170dae488b8f2fa17b3edd92113d"
+    },
+    {
+      "path": "design/gallery-final.css",
+      "sha256": "31cfb36fd452b58628be5603184f276843fce9572e7ce15d46969d1fc72f8bc3"
+    },
+    {
+      "path": "design/gallery-final.js",
+      "sha256": "5f1a4e9920768c6e81cfb6fb2571d4a27033529f05a99b9e4d6706f31dbc2d94"
+    },
+    {
+      "path": "design/gallery.css",
+      "sha256": "cdadefdee4aa79a41466f90db2f14a1f6fc00b553a5118371463e1af501c87db"
+    },
+    {
+      "path": "design/gallery.html",
+      "sha256": "74c5cf23124cb823ed2b0b7a37e432e698bf8ff9dc3e57cf6c71826754190a6a"
+    },
+    {
+      "path": "design/group2/components.js",
+      "sha256": "1089ab1678a23a2b0db022ae8558d91ed9859799114687c042461827cbce062f"
+    },
+    {
+      "path": "design/group2/fixtures.json",
+      "sha256": "57767969d7dbe8d08c0ea5c026c5d7ac03cd495e21ccac5bdf76b11e83db9f8e"
+    },
+    {
+      "path": "design/group2/group2.css",
+      "sha256": "d8bf7c32be32627fce499fe636b7e7e1f03ceadf398154bf85f1315a7999ab57"
+    },
+    {
+      "path": "design/group2/index.html",
+      "sha256": "bf915d0cb140b772d17aeebb3732d2315fd72e7cc5ad51c1f722b9764c4fb370"
+    },
+    {
+      "path": "design/group3/components.js",
+      "sha256": "f8714b8b89c7faa6d8fcc866a6f2994fd90387c1b7046050b1ddcc4712fc2f51"
+    },
+    {
+      "path": "design/group3/fixtures.json",
+      "sha256": "a8d9ef48d4b1d35e9b670efcae8c6d516322b5311141720519ecaf254b3d6870"
+    },
+    {
+      "path": "design/group3/group3.css",
+      "sha256": "79a15330b276a669d0eaec6ba7bc25aead7c825c750da21ff8ba5b6da61093a7"
+    },
+    {
+      "path": "design/group3/index.html",
+      "sha256": "4794c38ea03941b4d2c3ce696d14307b11bb1dcdcf85e03136d0df383d6311ab"
+    },
+    {
+      "path": "design/group4/components.js",
+      "sha256": "a1eb7ee07eb091cf65ddb996b91f067de4735f47ef6ecdd7e34d151ff3c3d7c2"
+    },
+    {
+      "path": "design/group4/fixtures.json",
+      "sha256": "2da142ec0fa4d328bbdca63ee118cf59b8166be1fd57dbc58568220fa01504ff"
+    },
+    {
+      "path": "design/group4/group4.css",
+      "sha256": "33e3ab24629173a0d8460fe780d4d084998aa8471e17ee6819e89c4e8910b81e"
+    },
+    {
+      "path": "design/group4/index.html",
+      "sha256": "b5b626dcaef191b8afc1ad8fa35592ae7c990f67cdc8737d2783f92ad786402f"
+    },
+    {
+      "path": "design/group5/components.js",
+      "sha256": "f27f4015bfe97829712bdf77dc3d6f1697a438020982916d5f4c4f163cd0736c"
+    },
+    {
+      "path": "design/group5/fixtures.json",
+      "sha256": "7a5abde58c1a2454ff2f01d90c5dbf39cefb725a80707446bc4880a94115e078"
+    },
+    {
+      "path": "design/group5/group5.css",
+      "sha256": "84022b94bd214913fb9494abaacdda53d061bc991b646c1f4908ec9d8f8163a7"
+    },
+    {
+      "path": "design/group5/index.html",
+      "sha256": "0ff1f18232abfe5a25052ccf73c49bb8d9ab379be487ed23f74737086bf94a97"
+    },
+    {
+      "path": "design/home.css",
+      "sha256": "b9afa0986131f8976244c877b7e4fe9209f9bb4ff3d7303bc9881ce0ec3adefb"
+    },
+    {
+      "path": "design/icons.js",
+      "sha256": "ab41e17d9e5c4605b70e71fe01d732527a222b6fcff79796a299234e1e138c54"
+    },
+    {
+      "path": "design/index.html",
+      "sha256": "5077cebcd573957db534d0e63cdeb7bf05a82ddb291bf3dc134927a704aace96"
+    },
+    {
+      "path": "design/review/gallery-index.json",
+      "sha256": "0bf4fce4005be2acc684df88010eb1d2c9dfef0d602c252ca812ebedbff1f73e"
+    },
+    {
+      "path": "design/review/proposed-en.json",
+      "sha256": "a25f2cc063151e2a848558dee2c53801ff5cf3aaf9297895f51c9e37b4adf90a"
+    },
+    {
+      "path": "design/review/stress-adapter.js",
+      "sha256": "799a824635c0ade92ca4934b05a62bd173f2501a0a568d398b392a1e37d139de"
+    },
+    {
+      "path": "design/review/stress-data.json",
+      "sha256": "ef68ac193afeb5470ff05838578d0fb11697a71226aca82d3447441b137e8ed8"
+    },
+    {
+      "path": "design/tokens.css",
+      "sha256": "de1f3a90e4415c724f296a389e9e5df0fec7516309b92dc0f67d0193cc2c0540"
+    },
+    {
+      "path": "design/tokens.json",
+      "sha256": "13305930471a97b5a711426a5394d213b2fa8a8bf401408024ce12b6ef63530a"
+    }
+  ],
+  "brandSource": "assets/brand/colors.json",
+  "fontStatus": "CSS stack preserved; actual rendered font not certified",
+  "localColorsToMapToFlutterRoles": {
+    "#000": [
+      "design/home.css"
+    ],
+    "#f6faff": [
+      "design/home.css",
+      "design/group3/group3.css",
+      "design/group2/group2.css"
+    ],
+    "#0b1220": [
+      "design/home.css",
+      "design/tokens.css"
+    ],
+    "#fcfdff00": [
+      "design/home.css"
+    ],
+    "#f8fbff": [
+      "design/home.css",
+      "design/group5/group5.css"
+    ],
+    "#44516a": [
+      "design/home.css"
+    ],
+    "#ffffff66": [
+      "design/home.css"
+    ],
+    "#586982": [
+      "design/home.css"
+    ],
+    "#dae3ef": [
+      "design/home.css"
+    ],
+    "#526d8c05": [
+      "design/home.css"
+    ],
+    "#152b4726": [
+      "design/home.css"
+    ],
+    "#edf2f8": [
+      "design/home.css",
+      "design/group5/group5.css"
+    ],
+    "#9baec4": [
+      "design/home.css"
+    ],
+    "#ffffffed": [
+      "design/home.css"
+    ],
+    "#eaf0f6": [
+      "design/home.css"
+    ],
+    "#fff": [
+      "design/home.css",
+      "design/gallery-final.css",
+      "design/gallery.css",
+      "design/group3/group3.css",
+      "design/group4/group4.css",
+      "design/group5/group5.css",
+      "design/group2/group2.css"
+    ],
+    "#fcfdff": [
+      "design/home.css",
+      "design/tokens.css",
+      "design/group4/group4.css"
+    ],
+    "#fff0": [
+      "design/home.css"
+    ],
+    "#17325222": [
+      "design/home.css"
+    ],
+    "#f3eaff": [
+      "design/gallery-final.css"
+    ],
+    "#006bb6": [
+      "design/gallery-final.css",
+      "design/group5/group5.css"
+    ],
+    "#f1eaff": [
+      "design/gallery-final.css",
+      "design/group4/group4.css"
+    ],
+    "#eaf0f8": [
+      "design/gallery-final.css"
+    ],
+    "#b592ec": [
+      "design/gallery-final.css"
+    ],
+    "#edf2f9": [
+      "design/gallery-final.css"
+    ],
+    "#c7d4e4": [
+      "design/gallery-final.css"
+    ],
+    "#0065ac": [
+      "design/gallery-final.css"
+    ],
+    "#e8f5ff": [
+      "design/gallery-final.css"
+    ],
+    "#f4f7fc": [
+      "design/gallery-final.css"
+    ],
+    "#b8cde4": [
+      "design/gallery.css",
+      "design/group2/group2.css"
+    ],
+    "#e8eef5": [
+      "design/gallery.css"
+    ],
+    "#bdcadb": [
+      "design/gallery.css",
+      "design/group3/group3.css",
+      "design/group4/group4.css",
+      "design/group2/group2.css"
+    ],
+    "#07589e": [
+      "design/gallery.css",
+      "design/group3/group3.css",
+      "design/group4/group4.css",
+      "design/group2/group2.css"
+    ],
+    "#164b85": [
+      "design/gallery.css",
+      "design/group3/group3.css",
+      "design/group4/group4.css",
+      "design/group2/group2.css"
+    ],
+    "#edf4fc": [
+      "design/gallery.css",
+      "design/group4/group4.css",
+      "design/group5/group5.css",
+      "design/group2/group2.css"
+    ],
+    "#087a35": [
+      "design/tokens.css"
+    ],
+    "#e0eaf5": [
+      "design/tokens.css"
+    ],
+    "#eff6fd": [
+      "design/tokens.css"
+    ],
+    "#e8edf4": [
+      "design/tokens.css"
+    ],
+    "#53617e": [
+      "design/tokens.css"
+    ],
+    "#eaf0f7": [
+      "design/group3/group3.css",
+      "design/group4/group4.css",
+      "design/group2/group2.css"
+    ],
+    "#f8f5ff": [
+      "design/group3/group3.css",
+      "design/group5/group5.css",
+      "design/group2/group2.css"
+    ],
+    "#e8e6dd": [
+      "design/group3/group3.css"
+    ],
+    "#31496b": [
+      "design/group3/group3.css"
+    ],
+    "#152239": [
+      "design/group3/group3.css",
+      "design/group4/group4.css",
+      "design/group2/group2.css"
+    ],
+    "#edb084": [
+      "design/group3/group3.css"
+    ],
+    "#10213670": [
+      "design/group3/group3.css",
+      "design/group4/group4.css"
+    ],
+    "#0075cb": [
+      "design/group3/group3.css",
+      "design/group2/group2.css"
+    ],
+    "#eee7ff": [
+      "design/group3/group3.css"
+    ],
+    "#ebe3fc": [
+      "design/group3/group3.css"
+    ],
+    "#eaf3ff": [
+      "design/group3/group3.css"
+    ],
+    "#9c7117": [
+      "design/group3/group3.css"
+    ],
+    "#c6bade": [
+      "design/group3/group3.css"
+    ],
+    "#ddcfff": [
+      "design/group3/group3.css"
+    ],
+    "#d6ae4c": [
+      "design/group3/group3.css"
+    ],
+    "#f0f7ff": [
+      "design/group3/group3.css",
+      "design/group2/group2.css"
+    ],
+    "#765311": [
+      "design/group3/group3.css"
+    ],
+    "#d7ae49": [
+      "design/group3/group3.css"
+    ],
+    "#b7944330": [
+      "design/group3/group3.css"
+    ],
+    "#cdb8ef": [
+      "design/group3/group3.css"
+    ],
+    "#69809c": [
+      "design/group3/group3.css"
+    ],
+    "#143b621c": [
+      "design/group3/group3.css",
+      "design/group4/group4.css",
+      "design/group2/group2.css"
+    ],
+    "#10213630": [
+      "design/group3/group3.css",
+      "design/group4/group4.css"
+    ],
+    "#f5efff": [
+      "design/group3/group3.css",
+      "design/group5/group5.css"
+    ],
+    "#eaddfc": [
+      "design/group3/group3.css"
+    ],
+    "#fff8e6": [
+      "design/group3/group3.css"
+    ],
+    "#dceafe": [
+      "design/group3/group3.css"
+    ],
+    "#fffdfa": [
+      "design/group3/group3.css"
+    ],
+    "#ffdb70": [
+      "design/group3/group3.css"
+    ],
+    "#e9eff7": [
+      "design/group3/group3.css"
+    ],
+    "#fff4cf": [
+      "design/group3/group3.css"
+    ],
+    "#e0e3e8": [
+      "design/group3/group3.css"
+    ],
+    "#a785e9": [
+      "design/group3/group3.css"
+    ],
+    "#f5f1ff": [
+      "design/group3/group3.css"
+    ],
+    "#e9e2ff": [
+      "design/group3/group3.css"
+    ],
+    "#006ab7": [
+      "design/group3/group3.css"
+    ],
+    "#f1f7fe": [
+      "design/group3/group3.css"
+    ],
+    "#edf5ff": [
+      "design/group3/group3.css",
+      "design/group4/group4.css",
+      "design/group5/group5.css",
+      "design/group2/group2.css"
+    ],
+    "#f2edff": [
+      "design/group3/group3.css"
+    ],
+    "#f4f7fb": [
+      "design/group3/group3.css",
+      "design/group2/group2.css"
+    ],
+    "#f0f3f8": [
+      "design/group3/group3.css"
+    ],
+    "#ebd69b": [
+      "design/group3/group3.css"
+    ],
+    "#644e20": [
+      "design/group3/group3.css"
+    ],
+    "#46536a": [
+      "design/group3/group3.css"
+    ],
+    "#ecf4ff": [
+      "design/group4/group4.css"
+    ],
+    "#8797ac": [
+      "design/group4/group4.css"
+    ],
+    "#f9f6ff": [
+      "design/group4/group4.css"
+    ],
+    "#f9fcff": [
+      "design/group4/group4.css"
+    ],
+    "#eee8ff": [
+      "design/group4/group4.css"
+    ],
+    "#74819a": [
+      "design/group4/group4.css"
+    ],
+    "#7851bc": [
+      "design/group4/group4.css"
+    ],
+    "#0001": [
+      "design/group4/group4.css"
+    ],
+    "#a7bad0": [
+      "design/group4/group4.css",
+      "design/group5/group5.css"
+    ],
+    "#557499": [
+      "design/group4/group4.css"
+    ],
+    "#a0273b": [
+      "design/group4/group4.css"
+    ],
+    "#526781": [
+      "design/group4/group4.css",
+      "design/group5/group5.css"
+    ],
+    "#34465e": [
+      "design/group4/group4.css",
+      "design/group5/group5.css"
+    ],
+    "#cfddec": [
+      "design/group4/group4.css",
+      "design/group5/group5.css"
+    ],
+    "#167bca": [
+      "design/group4/group4.css"
+    ],
+    "#006bb3": [
+      "design/group4/group4.css"
+    ],
+    "#ecc8cd": [
+      "design/group4/group4.css",
+      "design/group5/group5.css",
+      "design/group2/group2.css"
+    ],
+    "#edf8f0": [
+      "design/group4/group4.css",
+      "design/group5/group5.css",
+      "design/group2/group2.css"
+    ],
+    "#35516e": [
+      "design/group4/group4.css",
+      "design/group5/group5.css",
+      "design/group2/group2.css"
+    ],
+    "#e4d5ff": [
+      "design/group4/group4.css"
+    ],
+    "#e9f0f8": [
+      "design/group4/group4.css"
+    ],
+    "#694399": [
+      "design/group4/group4.css"
+    ],
+    "#eee3ff": [
+      "design/group4/group4.css"
+    ],
+    "#e2e6ec": [
+      "design/group4/group4.css"
+    ],
+    "#9ab4d330": [
+      "design/group4/group4.css"
+    ],
+    "#f0f5fc": [
+      "design/group4/group4.css",
+      "design/group2/group2.css"
+    ],
+    "#fff0f0": [
+      "design/group4/group4.css",
+      "design/group5/group5.css",
+      "design/group2/group2.css"
+    ],
+    "#ffffffc9": [
+      "design/group4/group4.css"
+    ],
+    "#637c99": [
+      "design/group4/group4.css"
+    ],
+    "#167bca15": [
+      "design/group4/group4.css"
+    ],
+    "#dce7f3": [
+      "design/group4/group4.css"
+    ],
+    "#253d60": [
+      "design/group4/group4.css"
+    ],
+    "#f6f8fc": [
+      "design/group4/group4.css",
+      "design/group5/group5.css"
+    ],
+    "#e0d1f5": [
+      "design/group4/group4.css"
+    ],
+    "#d2deed": [
+      "design/group4/group4.css",
+      "design/group5/group5.css",
+      "design/group2/group2.css"
+    ],
+    "#c6e3ce": [
+      "design/group4/group4.css",
+      "design/group5/group5.css",
+      "design/group2/group2.css"
+    ],
+    "#60728e": [
+      "design/group4/group4.css"
+    ],
+    "#101010": [
+      "design/group4/group4.css"
+    ],
+    "#b8394c": [
+      "design/group4/group4.css"
+    ],
+    "#8d2939": [
+      "design/group4/group4.css",
+      "design/group5/group5.css"
+    ],
+    "#e7f2ff": [
+      "design/group4/group4.css"
+    ],
+    "#d5e2f1": [
+      "design/group4/group4.css"
+    ],
+    "#0071bd": [
+      "design/group4/group4.css"
+    ],
+    "#0077ce": [
+      "design/group4/group4.css"
+    ],
+    "#c5ccd7": [
+      "design/group4/group4.css"
+    ],
+    "#4e5b70": [
+      "design/group4/group4.css"
+    ],
+    "#eceef2": [
+      "design/group5/group5.css"
+    ],
+    "#f0f4fa": [
+      "design/group5/group5.css"
+    ],
+    "#ab2940": [
+      "design/group5/group5.css"
+    ],
+    "#f5f8fc": [
+      "design/group5/group5.css"
+    ],
+    "#ecf5ff": [
+      "design/group5/group5.css"
+    ],
+    "#28384d": [
+      "design/group5/group5.css"
+    ],
+    "#e5daf7": [
+      "design/group5/group5.css"
+    ],
+    "#6d5a93": [
+      "design/group5/group5.css"
+    ],
+    "#10213660": [
+      "design/group5/group5.css"
+    ],
+    "#f6f7fa": [
+      "design/group5/group5.css"
+    ],
+    "#a52b3e": [
+      "design/group5/group5.css"
+    ],
+    "#7652aa": [
+      "design/group5/group5.css"
+    ],
+    "#fff0f2": [
+      "design/group5/group5.css"
+    ],
+    "#eef5ff": [
+      "design/group5/group5.css"
+    ],
+    "#f0eaff": [
+      "design/group5/group5.css"
+    ],
+    "#576e88": [
+      "design/group5/group5.css"
+    ],
+    "#eee6ff": [
+      "design/group5/group5.css"
+    ],
+    "#0066aa": [
+      "design/group5/group5.css"
+    ],
+    "#0069b2": [
+      "design/group5/group5.css"
+    ],
+    "#79869a": [
+      "design/group5/group5.css"
+    ],
+    "#ddd0f1": [
+      "design/group5/group5.css"
+    ],
+    "#68748a": [
+      "design/group5/group5.css"
+    ],
+    "#56718e": [
+      "design/group5/group5.css"
+    ],
+    "#a02a3d": [
+      "design/group5/group5.css"
+    ],
+    "#536982": [
+      "design/group5/group5.css"
+    ],
+    "#f7faff": [
+      "design/group5/group5.css"
+    ],
+    "#b69cde": [
+      "design/group5/group5.css"
+    ],
+    "#faf8ff": [
+      "design/group2/group2.css"
+    ],
+    "#e8eff7": [
+      "design/group2/group2.css"
+    ],
+    "#b87333": [
+      "design/group2/group2.css"
+    ],
+    "#cddded": [
+      "design/group2/group2.css"
+    ],
+    "#e6f1fe": [
+      "design/group2/group2.css"
+    ],
+    "#0065af": [
+      "design/group2/group2.css"
+    ],
+    "#00a4fa": [
+      "design/group2/group2.css"
+    ],
+    "#f3f5f9": [
+      "design/group2/group2.css"
+    ],
+    "#008de9": [
+      "design/group2/group2.css"
+    ],
+    "#fcfdfff5": [
+      "design/group2/group2.css"
+    ],
+    "#f0dfbb": [
+      "design/group2/group2.css"
+    ],
+    "#f6f8ff": [
+      "design/group2/group2.css"
+    ],
+    "#eaf4ff": [
+      "design/group2/group2.css"
+    ],
+    "#dceafb": [
+      "design/group2/group2.css"
+    ],
+    "#c9ddef": [
+      "design/group2/group2.css"
+    ],
+    "#c92534": [
+      "design/group2/group2.css"
+    ],
+    "#fff7e9": [
+      "design/group2/group2.css"
+    ],
+    "#f5f9ff": [
+      "design/group2/group2.css"
+    ],
+    "#929ba7": [
+      "design/group2/group2.css"
+    ],
+    "#005c9e": [
+      "design/group2/group2.css"
+    ],
+    "#35617d": [
+      "design/group2/group2.css"
+    ],
+    "#ef3d47": [
+      "design/group2/group2.css"
+    ],
+    "#dce6f3": [
+      "design/group2/group2.css"
+    ],
+    "#df3546": [
+      "design/group2/group2.css"
+    ],
+    "#ebf4ff": [
+      "design/group2/group2.css"
+    ],
+    "#14517b": [
+      "design/group2/group2.css"
+    ],
+    "#f3edff": [
+      "design/group2/group2.css"
+    ],
+    "#eeedff": [
+      "design/group2/group2.css"
+    ],
+    "#b8a1f0": [
+      "design/group2/group2.css"
+    ],
+    "#007ed8": [
+      "design/group2/group2.css"
+    ],
+    "#edf3fc": [
+      "design/group2/group2.css"
+    ],
+    "#233e77": [
+      "design/group2/group2.css"
+    ],
+    "#d6a514": [
+      "design/group2/group2.css"
+    ],
+    "#f3f7fc": [
+      "design/group2/group2.css"
+    ],
+    "#0878ca": [
+      "design/group2/group2.css"
+    ],
+    "#0077c8": [
+      "design/group2/group2.css"
+    ],
+    "#a892ef": [
+      "design/group2/group2.css"
+    ]
+  },
+  "licenseNote": "Provenance is not a legal license certification; see manifests and credits."
+}
